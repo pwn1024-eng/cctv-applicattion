@@ -1,0 +1,542 @@
+2026-12-26T17:03:55.093+05:30   DEBUG HPCom [0x000005b0] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={B9DF055C-1933-426b-9BDF-39EB47F783DA}
+2026-12-26T17:03:55.108+05:30   INFO HPCom [0x000005b0] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1112
+2026-12-26T17:03:55.110+05:30   INFO HPCom [0x00005c1c] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xff2508] socket=1112
+2026-12-26T17:03:55.110+05:30   ERROR HPCom [0x00005c1c] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:03:55.117+05:30   ERROR HPCom [0x00005c1c] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":0,"transform":1},"subCmd":"startPreview"},"pid":15980,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:03:55.117+05:30   INFO HPCom [0x00005c1c] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:03:56.480+05:30   DEBUG HPCom [0x00002bf4] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:03:56.543+05:30   INFO HPCom [0x00002bf4] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1440
+2026-12-26T17:03:56.543+05:30   INFO HPCom [0x00002bf4] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x10183f8] start, m_dataClient addr[0x1018410]
+2026-12-26T17:03:56.544+05:30   DEBUG HPCom [0x00002bf4] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x10183f8], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[0]
+2026-12-26T17:03:56.558+05:30   INFO HPCom [0x00002d78] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x1018410] socket=1440
+2026-12-26T17:03:59.928+05:30   DEBUG HPCom [0x000035f4] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:03:59.935+05:30   ERROR HPCom [0x000035f4] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:04:00.048+05:30   INFO HPCom [0x000052d0] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{69A7EE5B-630E-4a1e-9AE2-C68F9ABF00A3}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:04:00.049+05:30   DEBUG HPCom [0x00002bf4] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{69A7EE5B-630E-4a1e-9AE2-C68F9ABF00A3}]
+2026-12-26T17:04:00.050+05:30   INFO HPCom [0x00002bf4] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:04:00.059+05:30   INFO HPCom [0x000052d0] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{69A7EE5B-630E-4a1e-9AE2-C68F9ABF00A3}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:04:00.060+05:30   INFO HPCom [0x000052d0] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{69A7EE5B-630E-4a1e-9AE2-C68F9ABF00A3}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:04:00.262+05:30   ERROR HPCom [0x00005c1c] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"handle":1},"subCmd":"stopPreview"},"pid":15980,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:04:00.262+05:30   INFO HPCom [0x00005c1c] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:04:00.263+05:30   ERROR HPCom [0x00002d78] [HPStreamCom::CTCPClient::recvDataThread(167)] HPR_Recv error [0]socket[1440]
+2026-12-26T17:04:00.263+05:30   INFO HPCom [0x00002bf4] [HPStreamCom::CPreviewSession::stop(448)] CPreviewSession::session[0x10183f8] stop, Handle[1], serialNo[L52242588], channel[2], m_ESHandle[0x0], session[{69A7EE5B-630E-4a1e-9AE2-C68F9ABF00A3}]
+2026-12-26T17:04:00.263+05:30   INFO HPCom [0x00002d78] [HPStreamCom::CTCPClient::recvDataThread(203)] CTCPClient::recvDataThread pThis[0x1018410] exit socket=1440
+2026-12-26T17:04:00.270+05:30   INFO HPCom [0x00002bf4] [HPStreamCom::CSessionBase::stop(60)] CSessionBase::session[0x10183f8] stop, m_dataClient addr[0x1018410]
+2026-12-26T17:04:00.271+05:30   ERROR HPCom [0x00005c1c] [HPStreamCom::CTCPClient::recvDataThread(167)] HPR_Recv error [0]socket[1112]
+2026-12-26T17:04:00.271+05:30   INFO HPCom [0x00005c1c] [HPStreamCom::CTCPClient::recvDataThread(199)] CTCPClient::recvDataThread call disconnect cb
+2026-12-26T17:04:00.372+05:30   INFO HPCom [0x00005c1c] [HPStreamCom::CTCPClient::recvDataThread(203)] CTCPClient::recvDataThread pThis[0xff2508] exit socket=1112
+2026-12-26T17:04:00.399+05:30   INFO HPCom [0x000052d0] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{69A7EE5B-630E-4a1e-9AE2-C68F9ABF00A3}],iMsgType[4],iErrorCode[0]
+2026-12-26T17:04:00.486+05:30   DEBUG HPCom [0x00002bf4] [HPStreamCom::CPreviewSession::stop(539)] stop preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:04.273+05:30   DEBUG HPCom [0x0000661c] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={04ACAEF1-69A8-4a5c-BBED-D48F4B7512F4}
+2026-12-26T17:04:04.300+05:30   INFO HPCom [0x0000661c] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:04:04.336+05:30   INFO HPCom [0x000032ec] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x1578fd8] socket=1048
+2026-12-26T17:04:04.345+05:30   ERROR HPCom [0x000032ec] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:04:04.346+05:30   ERROR HPCom [0x000032ec] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":1244,"uuid":"PREVIEW_2"}
+ 
+2026-12-26T17:04:04.346+05:30   INFO HPCom [0x000032ec] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:04:04.810+05:30   DEBUG HPCom [0x00006248] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:04:04.819+05:30   INFO HPCom [0x00006248] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1384
+2026-12-26T17:04:04.819+05:30   INFO HPCom [0x00006248] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x15c39e0] start, m_dataClient addr[0x15c39f8]
+2026-12-26T17:04:04.820+05:30   DEBUG HPCom [0x00006248] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x15c39e0], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:04:04.823+05:30   INFO HPCom [0x00004804] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x15c39f8] socket=1384
+2026-12-26T17:04:07.678+05:30   DEBUG HPCom [0x00004534] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:04:07.679+05:30   ERROR HPCom [0x00004534] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:04:07.789+05:30   INFO HPCom [0x00003e74] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{CA6BEF8B-C5AA-4ea7-A11D-A4B004C1E5DB}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:04:07.789+05:30   DEBUG HPCom [0x00006248] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{CA6BEF8B-C5AA-4ea7-A11D-A4B004C1E5DB}]
+2026-12-26T17:04:07.790+05:30   INFO HPCom [0x00006248] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:04:07.792+05:30   INFO HPCom [0x00003e74] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{CA6BEF8B-C5AA-4ea7-A11D-A4B004C1E5DB}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:04:07.793+05:30   INFO HPCom [0x00003e74] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{CA6BEF8B-C5AA-4ea7-A11D-A4B004C1E5DB}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:04:07.923+05:30   ERROR HPCom [0x000032ec] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"handle":1},"subCmd":"stopPreview"},"pid":1244,"uuid":"PREVIEW_2"}
+ 
+2026-12-26T17:04:07.923+05:30   INFO HPCom [0x000032ec] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:04:07.924+05:30   ERROR HPCom [0x00004804] [HPStreamCom::CTCPClient::recvDataThread(167)] HPR_Recv error [10053]socket[1384]
+2026-12-26T17:04:07.924+05:30   INFO HPCom [0x00004804] [HPStreamCom::CTCPClient::recvDataThread(203)] CTCPClient::recvDataThread pThis[0x15c39f8] exit socket=1384
+2026-12-26T17:04:07.925+05:30   INFO HPCom [0x00006248] [HPStreamCom::CPreviewSession::stop(448)] CPreviewSession::session[0x15c39e0] stop, Handle[1], serialNo[L52242588], channel[2], m_ESHandle[0x0], session[{CA6BEF8B-C5AA-4ea7-A11D-A4B004C1E5DB}]
+2026-12-26T17:04:07.930+05:30   ERROR HPCom [0x000032ec] [HPStreamCom::CTCPClient::recvDataThread(167)] HPR_Recv error [0]socket[1048]
+2026-12-26T17:04:07.930+05:30   INFO HPCom [0x000032ec] [HPStreamCom::CTCPClient::recvDataThread(199)] CTCPClient::recvDataThread call disconnect cb
+2026-12-26T17:04:07.931+05:30   INFO HPCom [0x00006248] [HPStreamCom::CSessionBase::stop(60)] CSessionBase::session[0x15c39e0] stop, m_dataClient addr[0x15c39f8]
+2026-12-26T17:04:08.031+05:30   INFO HPCom [0x000032ec] [HPStreamCom::CTCPClient::recvDataThread(203)] CTCPClient::recvDataThread pThis[0x1578fd8] exit socket=1048
+2026-12-26T17:04:08.049+05:30   INFO HPCom [0x00003e74] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{CA6BEF8B-C5AA-4ea7-A11D-A4B004C1E5DB}],iMsgType[4],iErrorCode[0]
+2026-12-26T17:04:08.142+05:30   DEBUG HPCom [0x00006248] [HPStreamCom::CPreviewSession::stop(539)] stop preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:22.365+05:30   DEBUG HPCom [0x000067d4] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={0A6EF373-474E-46b3-85D8-0C2F88EA51D1}
+2026-12-26T17:04:22.388+05:30   INFO HPCom [0x000067d4] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:04:22.390+05:30   INFO HPCom [0x00004a98] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x965da8] socket=1048
+2026-12-26T17:04:22.391+05:30   ERROR HPCom [0x00004a98] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:04:22.439+05:30   ERROR HPCom [0x00004a98] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":0,"transform":1},"subCmd":"startPreview"},"pid":7796,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:04:22.440+05:30   INFO HPCom [0x00004a98] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:04:22.946+05:30   DEBUG HPCom [0x00004764] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:04:22.966+05:30   INFO HPCom [0x00004764] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1360
+2026-12-26T17:04:22.966+05:30   INFO HPCom [0x00004764] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x981ec8] start, m_dataClient addr[0x981ee0]
+2026-12-26T17:04:22.967+05:30   DEBUG HPCom [0x00004764] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x981ec8], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[0]
+2026-12-26T17:04:22.968+05:30   INFO HPCom [0x000052e0] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x981ee0] socket=1360
+2026-12-26T17:04:26.002+05:30   DEBUG HPCom [0x00003c84] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:04:26.003+05:30   ERROR HPCom [0x00003c84] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:04:26.116+05:30   INFO HPCom [0x00005974] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{1AEE26BE-2901-421b-9A26-8DA7D695BB2F}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:04:26.116+05:30   DEBUG HPCom [0x00004764] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{1AEE26BE-2901-421b-9A26-8DA7D695BB2F}]
+2026-12-26T17:04:26.116+05:30   INFO HPCom [0x00004764] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:04:26.121+05:30   INFO HPCom [0x00005974] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{1AEE26BE-2901-421b-9A26-8DA7D695BB2F}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:04:26.121+05:30   INFO HPCom [0x00005974] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{1AEE26BE-2901-421b-9A26-8DA7D695BB2F}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:04:26.480+05:30   ERROR HPCom [0x00004a98] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"handle":1},"subCmd":"stopPreview"},"pid":7796,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:04:26.480+05:30   INFO HPCom [0x00004a98] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:04:26.481+05:30   ERROR HPCom [0x000052e0] [HPStreamCom::CTCPClient::recvDataThread(167)] HPR_Recv error [0]socket[1360]
+2026-12-26T17:04:26.481+05:30   INFO HPCom [0x000052e0] [HPStreamCom::CTCPClient::recvDataThread(203)] CTCPClient::recvDataThread pThis[0x981ee0] exit socket=1360
+2026-12-26T17:04:26.481+05:30   INFO HPCom [0x00004764] [HPStreamCom::CPreviewSession::stop(448)] CPreviewSession::session[0x981ec8] stop, Handle[1], serialNo[L52242588], channel[2], m_ESHandle[0x0], session[{1AEE26BE-2901-421b-9A26-8DA7D695BB2F}]
+2026-12-26T17:04:26.487+05:30   ERROR HPCom [0x00004a98] [HPStreamCom::CTCPClient::recvDataThread(167)] HPR_Recv error [0]socket[1048]
+2026-12-26T17:04:26.487+05:30   INFO HPCom [0x00004a98] [HPStreamCom::CTCPClient::recvDataThread(199)] CTCPClient::recvDataThread call disconnect cb
+2026-12-26T17:04:26.487+05:30   INFO HPCom [0x00004764] [HPStreamCom::CSessionBase::stop(60)] CSessionBase::session[0x981ec8] stop, m_dataClient addr[0x981ee0]
+2026-12-26T17:04:26.588+05:30   INFO HPCom [0x00004a98] [HPStreamCom::CTCPClient::recvDataThread(203)] CTCPClient::recvDataThread pThis[0x965da8] exit socket=1048
+2026-12-26T17:04:26.609+05:30   INFO HPCom [0x00005974] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{1AEE26BE-2901-421b-9A26-8DA7D695BB2F}],iMsgType[4],iErrorCode[0]
+2026-12-26T17:04:26.703+05:30   DEBUG HPCom [0x00004764] [HPStreamCom::CPreviewSession::stop(539)] stop preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:30.533+05:30   DEBUG HPCom [0x0000036c] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={F325B069-12CE-4387-9805-0A1F1E223933}
+2026-12-26T17:04:30.568+05:30   INFO HPCom [0x0000036c] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:04:30.571+05:30   INFO HPCom [0x000030ec] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xcd13b0] socket=1048
+2026-12-26T17:04:30.571+05:30   ERROR HPCom [0x000030ec] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:04:30.637+05:30   ERROR HPCom [0x000030ec] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":21704,"uuid":"PREVIEW_2"}
+ 
+2026-12-26T17:04:30.637+05:30   INFO HPCom [0x000030ec] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:04:31.004+05:30   DEBUG HPCom [0x00002454] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:04:31.014+05:30   INFO HPCom [0x00002454] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1372
+2026-12-26T17:04:31.015+05:30   INFO HPCom [0x00002454] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0xd1c178] start, m_dataClient addr[0xd1c190]
+2026-12-26T17:04:31.015+05:30   DEBUG HPCom [0x00002454] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0xd1c178], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:04:31.017+05:30   INFO HPCom [0x00004728] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xd1c190] socket=1372
+2026-12-26T17:04:34.173+05:30   DEBUG HPCom [0x0000421c] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:04:34.174+05:30   ERROR HPCom [0x0000421c] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:04:34.285+05:30   INFO HPCom [0x00003a48] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{9F3E1E4D-1FEF-4137-8BC5-063B53550528}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:04:34.286+05:30   DEBUG HPCom [0x00002454] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{9F3E1E4D-1FEF-4137-8BC5-063B53550528}]
+2026-12-26T17:04:34.286+05:30   INFO HPCom [0x00002454] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:04:34.294+05:30   INFO HPCom [0x00003a48] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{9F3E1E4D-1FEF-4137-8BC5-063B53550528}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:04:34.294+05:30   INFO HPCom [0x00003a48] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{9F3E1E4D-1FEF-4137-8BC5-063B53550528}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:04:34.309+05:30   ERROR HPCom [0x000030ec] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"handle":1},"subCmd":"stopPreview"},"pid":21704,"uuid":"PREVIEW_2"}
+ 
+2026-12-26T17:04:34.311+05:30   INFO HPCom [0x000030ec] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:04:34.311+05:30   ERROR HPCom [0x00004728] [HPStreamCom::CTCPClient::recvDataThread(167)] HPR_Recv error [0]socket[1372]
+2026-12-26T17:04:34.311+05:30   INFO HPCom [0x00004728] [HPStreamCom::CTCPClient::recvDataThread(203)] CTCPClient::recvDataThread pThis[0xd1c190] exit socket=1372
+2026-12-26T17:04:34.312+05:30   INFO HPCom [0x00002454] [HPStreamCom::CPreviewSession::stop(448)] CPreviewSession::session[0xd1c178] stop, Handle[1], serialNo[L52242588], channel[2], m_ESHandle[0x0], session[{9F3E1E4D-1FEF-4137-8BC5-063B53550528}]
+2026-12-26T17:04:34.317+05:30   ERROR HPCom [0x000030ec] [HPStreamCom::CTCPClient::recvDataThread(167)] HPR_Recv error [0]socket[1048]
+2026-12-26T17:04:34.317+05:30   INFO HPCom [0x000030ec] [HPStreamCom::CTCPClient::recvDataThread(199)] CTCPClient::recvDataThread call disconnect cb
+2026-12-26T17:04:34.318+05:30   INFO HPCom [0x00002454] [HPStreamCom::CSessionBase::stop(60)] CSessionBase::session[0xd1c178] stop, m_dataClient addr[0xd1c190]
+2026-12-26T17:04:34.417+05:30   INFO HPCom [0x000030ec] [HPStreamCom::CTCPClient::recvDataThread(203)] CTCPClient::recvDataThread pThis[0xcd13b0] exit socket=1048
+2026-12-26T17:04:34.448+05:30   INFO HPCom [0x00003a48] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{9F3E1E4D-1FEF-4137-8BC5-063B53550528}],iMsgType[4],iErrorCode[0]
+2026-12-26T17:04:34.540+05:30   DEBUG HPCom [0x00002454] [HPStreamCom::CPreviewSession::stop(539)] stop preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:53.627+05:30   DEBUG HPCom [0x00002cb8] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={9097ECB7-8D7C-4867-BDB4-6A09E31A6039}
+2026-12-26T17:04:53.637+05:30   INFO HPCom [0x00002cb8] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:04:53.639+05:30   INFO HPCom [0x00006208] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x988b68] socket=1048
+2026-12-26T17:04:53.641+05:30   ERROR HPCom [0x00006208] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:04:53.656+05:30   ERROR HPCom [0x00006208] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":2388,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:04:53.656+05:30   INFO HPCom [0x00006208] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:04:54.168+05:30   DEBUG HPCom [0x000040b8] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:04:54.185+05:30   INFO HPCom [0x000040b8] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1376
+2026-12-26T17:04:54.186+05:30   INFO HPCom [0x000040b8] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x9caad8] start, m_dataClient addr[0x9caaf0]
+2026-12-26T17:04:54.186+05:30   DEBUG HPCom [0x000040b8] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x9caad8], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:04:54.208+05:30   INFO HPCom [0x00003060] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x9caaf0] socket=1376
+2026-12-26T17:04:55.981+05:30   DEBUG HPCom [0x000024e8] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24446;DataPort=24447;LogID=0;hprocesCmdLine:;pid=0;guid={BDCF4113-23F6-48dd-B570-0CF0DCAD7FDE}
+2026-12-26T17:04:55.989+05:30   INFO HPCom [0x000024e8] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:04:55.989+05:30   INFO HPCom [0x000025d0] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x7b3c28] socket=1048
+2026-12-26T17:04:55.990+05:30   ERROR HPCom [0x000025d0] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:04:56.004+05:30   ERROR HPCom [0x000025d0] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":0,"transform":1},"subCmd":"startPreview"},"pid":24680,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:04:56.005+05:30   INFO HPCom [0x000025d0] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:04:56.255+05:30   DEBUG HPCom [0x0000264c] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:04:56.271+05:30   INFO HPCom [0x0000264c] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1220
+2026-12-26T17:04:56.271+05:30   INFO HPCom [0x0000264c] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x7f9070] start, m_dataClient addr[0x7f9088]
+2026-12-26T17:04:56.273+05:30   DEBUG HPCom [0x0000264c] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x7f9070], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[0]
+2026-12-26T17:04:56.275+05:30   INFO HPCom [0x00001e1c] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x7f9088] socket=1220
+2026-12-26T17:04:57.392+05:30   DEBUG HPCom [0x000067f8] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:04:57.393+05:30   ERROR HPCom [0x000067f8] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:04:57.518+05:30   INFO HPCom [0x00005dbc] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{1E67E233-F5EE-4daf-BEEB-5C514B46C97F}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:04:57.518+05:30   DEBUG HPCom [0x000040b8] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{1E67E233-F5EE-4daf-BEEB-5C514B46C97F}]
+2026-12-26T17:04:57.518+05:30   INFO HPCom [0x000040b8] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:04:57.526+05:30   INFO HPCom [0x00005dbc] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{1E67E233-F5EE-4daf-BEEB-5C514B46C97F}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:04:57.526+05:30   INFO HPCom [0x00005dbc] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{1E67E233-F5EE-4daf-BEEB-5C514B46C97F}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:04:59.369+05:30   DEBUG HPCom [0x00003ae8] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:04:59.371+05:30   ERROR HPCom [0x00003ae8] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:04:59.486+05:30   INFO HPCom [0x00004fa8] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{7DC08B85-F673-4919-86DE-64E1DC0B08E2}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:04:59.487+05:30   DEBUG HPCom [0x0000264c] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{7DC08B85-F673-4919-86DE-64E1DC0B08E2}]
+2026-12-26T17:04:59.487+05:30   INFO HPCom [0x0000264c] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:04:59.501+05:30   INFO HPCom [0x00004fa8] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{7DC08B85-F673-4919-86DE-64E1DC0B08E2}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:04:59.502+05:30   INFO HPCom [0x00004fa8] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{7DC08B85-F673-4919-86DE-64E1DC0B08E2}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:05:24.362+05:30   DEBUG HPCom [0x00003b24] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={A871451C-F6AF-4252-8BF5-CB12D1EF6CFE}
+2026-12-26T17:05:24.370+05:30   INFO HPCom [0x00003b24] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:05:24.376+05:30   INFO HPCom [0x00006254] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xc3d450] socket=1048
+2026-12-26T17:05:24.377+05:30   ERROR HPCom [0x00006254] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:05:24.387+05:30   ERROR HPCom [0x00006254] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":17288,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:05:24.388+05:30   INFO HPCom [0x00006254] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:05:24.739+05:30   DEBUG HPCom [0x00005dac] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:05:24.748+05:30   INFO HPCom [0x00005dac] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1396
+2026-12-26T17:05:24.748+05:30   INFO HPCom [0x00005dac] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0xc60c98] start, m_dataClient addr[0xc60cb0]
+2026-12-26T17:05:24.748+05:30   DEBUG HPCom [0x00005dac] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0xc60c98], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:05:24.751+05:30   INFO HPCom [0x0000526c] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xc60cb0] socket=1396
+2026-12-26T17:05:27.711+05:30   DEBUG HPCom [0x000063f4] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:05:27.713+05:30   ERROR HPCom [0x000063f4] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:05:36.343+05:30   INFO HPCom [0x00006048] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{C425837E-5A9A-4c6d-B7AB-71F96BFD2252}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:05:36.345+05:30   DEBUG HPCom [0x00005dac] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{C425837E-5A9A-4c6d-B7AB-71F96BFD2252}]
+2026-12-26T17:05:36.346+05:30   INFO HPCom [0x00005dac] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:05:36.692+05:30   INFO HPCom [0x00006048] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{C425837E-5A9A-4c6d-B7AB-71F96BFD2252}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:05:36.748+05:30   INFO HPCom [0x00006048] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{C425837E-5A9A-4c6d-B7AB-71F96BFD2252}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:05:51.221+05:30   DEBUG HPCom [0x000036b8] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={D04065FB-A66B-4213-AF09-1B38ACA5D57C}
+2026-12-26T17:05:51.225+05:30   INFO HPCom [0x000036b8] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:05:51.226+05:30   INFO HPCom [0x000049a8] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x1488c40] socket=1048
+2026-12-26T17:05:51.226+05:30   ERROR HPCom [0x000049a8] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:05:51.254+05:30   ERROR HPCom [0x000049a8] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":13376,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:05:51.254+05:30   INFO HPCom [0x000049a8] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:05:51.423+05:30   DEBUG HPCom [0x000054bc] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:05:51.429+05:30   INFO HPCom [0x000054bc] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1396
+2026-12-26T17:05:51.429+05:30   INFO HPCom [0x000054bc] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x14a0020] start, m_dataClient addr[0x14a0038]
+2026-12-26T17:05:51.430+05:30   DEBUG HPCom [0x000054bc] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x14a0020], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:05:51.431+05:30   INFO HPCom [0x00006ad4] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x14a0038] socket=1396
+2026-12-26T17:05:54.274+05:30   DEBUG HPCom [0x00005e84] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:05:54.275+05:30   ERROR HPCom [0x00005e84] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:05:54.383+05:30   INFO HPCom [0x00002900] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{8A2D1D52-42B8-4178-94DA-BBC7EC2349A3}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:05:54.384+05:30   DEBUG HPCom [0x000054bc] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{8A2D1D52-42B8-4178-94DA-BBC7EC2349A3}]
+2026-12-26T17:05:54.384+05:30   INFO HPCom [0x000054bc] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:05:54.387+05:30   INFO HPCom [0x00002900] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{8A2D1D52-42B8-4178-94DA-BBC7EC2349A3}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:05:54.387+05:30   INFO HPCom [0x00002900] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{8A2D1D52-42B8-4178-94DA-BBC7EC2349A3}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:06:06.754+05:30   DEBUG HPCom [0x00003dc0] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={62A9DA4E-677B-40f5-BDCB-B6EA3385879F}
+2026-12-26T17:06:06.759+05:30   INFO HPCom [0x00003dc0] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:06:06.759+05:30   INFO HPCom [0x00002180] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x11eddc0] socket=1048
+2026-12-26T17:06:06.759+05:30   ERROR HPCom [0x00002180] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:06:06.799+05:30   ERROR HPCom [0x00002180] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":21308,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:06:06.799+05:30   INFO HPCom [0x00002180] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:06:06.925+05:30   DEBUG HPCom [0x0000540c] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:06:06.929+05:30   INFO HPCom [0x0000540c] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1328
+2026-12-26T17:06:06.929+05:30   INFO HPCom [0x0000540c] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x1210b50] start, m_dataClient addr[0x1210b68]
+2026-12-26T17:06:06.930+05:30   DEBUG HPCom [0x0000540c] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x1210b50], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:06:06.931+05:30   INFO HPCom [0x00004cbc] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x1210b68] socket=1328
+2026-12-26T17:06:09.835+05:30   DEBUG HPCom [0x00004cc0] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:06:09.836+05:30   ERROR HPCom [0x00004cc0] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:06:09.941+05:30   INFO HPCom [0x0000460c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{5873E1FD-7927-4ea5-B636-A48AA9663FC2}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:06:09.941+05:30   DEBUG HPCom [0x0000540c] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{5873E1FD-7927-4ea5-B636-A48AA9663FC2}]
+2026-12-26T17:06:09.941+05:30   INFO HPCom [0x0000540c] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:06:09.942+05:30   INFO HPCom [0x0000460c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{5873E1FD-7927-4ea5-B636-A48AA9663FC2}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:06:09.943+05:30   INFO HPCom [0x0000460c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{5873E1FD-7927-4ea5-B636-A48AA9663FC2}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:06:19.675+05:30   DEBUG HPCom [0x00003b94] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={7C464C72-7C03-43b5-9F0D-4C3D775478E4}
+2026-12-26T17:06:19.677+05:30   INFO HPCom [0x00003b94] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:06:19.678+05:30   INFO HPCom [0x00001f30] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xae7bd8] socket=1048
+2026-12-26T17:06:19.678+05:30   ERROR HPCom [0x00001f30] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:06:19.728+05:30   ERROR HPCom [0x00001f30] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":16508,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:06:19.728+05:30   INFO HPCom [0x00001f30] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:06:19.796+05:30   DEBUG HPCom [0x00004aac] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:06:19.808+05:30   INFO HPCom [0x00004aac] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1312
+2026-12-26T17:06:19.808+05:30   INFO HPCom [0x00004aac] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0xb2a918] start, m_dataClient addr[0xb2a930]
+2026-12-26T17:06:19.809+05:30   DEBUG HPCom [0x00004aac] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0xb2a918], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:06:19.809+05:30   INFO HPCom [0x00003dd0] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xb2a930] socket=1312
+2026-12-26T17:06:22.482+05:30   DEBUG HPCom [0x00004e84] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:06:22.483+05:30   ERROR HPCom [0x00004e84] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:06:22.588+05:30   INFO HPCom [0x0000499c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{025D3EAE-732A-42bf-9217-F631EE65C60E}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:06:22.588+05:30   DEBUG HPCom [0x00004aac] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{025D3EAE-732A-42bf-9217-F631EE65C60E}]
+2026-12-26T17:06:22.588+05:30   INFO HPCom [0x00004aac] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:06:22.590+05:30   INFO HPCom [0x0000499c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{025D3EAE-732A-42bf-9217-F631EE65C60E}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:06:22.591+05:30   INFO HPCom [0x0000499c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{025D3EAE-732A-42bf-9217-F631EE65C60E}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:06:31.399+05:30   DEBUG HPCom [0x000002d0] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={6EA55C2A-AC84-42e1-8496-4D5EE40EE906}
+2026-12-26T17:06:31.401+05:30   INFO HPCom [0x000002d0] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:06:31.401+05:30   INFO HPCom [0x00006844] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x1512bf8] socket=1048
+2026-12-26T17:06:31.401+05:30   ERROR HPCom [0x00006844] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:06:31.448+05:30   ERROR HPCom [0x00006844] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":22152,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:06:31.448+05:30   INFO HPCom [0x00006844] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:06:31.545+05:30   DEBUG HPCom [0x00003118] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:06:31.557+05:30   INFO HPCom [0x00003118] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1376
+2026-12-26T17:06:31.557+05:30   INFO HPCom [0x00003118] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x157abe0] start, m_dataClient addr[0x157abf8]
+2026-12-26T17:06:31.557+05:30   DEBUG HPCom [0x00003118] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x157abe0], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:06:31.557+05:30   INFO HPCom [0x00006244] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x157abf8] socket=1376
+2026-12-26T17:06:34.709+05:30   DEBUG HPCom [0x00006878] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:06:34.710+05:30   ERROR HPCom [0x00006878] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:06:34.816+05:30   INFO HPCom [0x00003bb8] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{9FDD70CC-3489-492c-AD16-B7B84955385C}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:06:34.816+05:30   DEBUG HPCom [0x00003118] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{9FDD70CC-3489-492c-AD16-B7B84955385C}]
+2026-12-26T17:06:34.816+05:30   INFO HPCom [0x00003118] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:06:34.818+05:30   INFO HPCom [0x00003bb8] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{9FDD70CC-3489-492c-AD16-B7B84955385C}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:06:34.819+05:30   INFO HPCom [0x00003bb8] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{9FDD70CC-3489-492c-AD16-B7B84955385C}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:06:49.885+05:30   DEBUG HPCom [0x000007e8] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={E09ABDAA-82C7-4432-8188-8A45B856063A}
+2026-12-26T17:06:49.893+05:30   INFO HPCom [0x000007e8] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:06:49.895+05:30   INFO HPCom [0x000018e4] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xa76a18] socket=1048
+2026-12-26T17:06:49.895+05:30   ERROR HPCom [0x000018e4] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:06:49.909+05:30   ERROR HPCom [0x000018e4] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":25316,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:06:49.909+05:30   INFO HPCom [0x000018e4] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:06:50.200+05:30   DEBUG HPCom [0x00002a28] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:06:50.208+05:30   INFO HPCom [0x00002a28] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1364
+2026-12-26T17:06:50.209+05:30   INFO HPCom [0x00002a28] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0xa95218] start, m_dataClient addr[0xa95230]
+2026-12-26T17:06:50.209+05:30   DEBUG HPCom [0x00002a28] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0xa95218], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:06:50.210+05:30   INFO HPCom [0x00003e54] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xa95230] socket=1364
+2026-12-26T17:06:53.030+05:30   DEBUG HPCom [0x00003014] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:06:53.031+05:30   ERROR HPCom [0x00003014] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:06:53.138+05:30   INFO HPCom [0x00004d10] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{A14D71B8-1017-4f50-8670-2E3B791D23F3}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:06:53.138+05:30   DEBUG HPCom [0x00002a28] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{A14D71B8-1017-4f50-8670-2E3B791D23F3}]
+2026-12-26T17:06:53.139+05:30   INFO HPCom [0x00002a28] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:06:53.144+05:30   INFO HPCom [0x00004d10] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{A14D71B8-1017-4f50-8670-2E3B791D23F3}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:06:53.144+05:30   INFO HPCom [0x00004d10] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{A14D71B8-1017-4f50-8670-2E3B791D23F3}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:07:04.536+05:30   DEBUG HPCom [0x0000118c] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={41A9056C-8606-432c-B80E-6E1DF6E69972}
+2026-12-26T17:07:04.539+05:30   INFO HPCom [0x0000118c] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:07:04.539+05:30   INFO HPCom [0x00005ccc] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xc3bd08] socket=1048
+2026-12-26T17:07:04.539+05:30   ERROR HPCom [0x00005ccc] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:07:04.585+05:30   ERROR HPCom [0x00005ccc] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":11164,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:07:04.585+05:30   INFO HPCom [0x00005ccc] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:07:04.670+05:30   DEBUG HPCom [0x00004018] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:07:04.673+05:30   INFO HPCom [0x00004018] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1364
+2026-12-26T17:07:04.673+05:30   INFO HPCom [0x00004018] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0xc66480] start, m_dataClient addr[0xc66498]
+2026-12-26T17:07:04.673+05:30   DEBUG HPCom [0x00004018] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0xc66480], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:07:04.674+05:30   INFO HPCom [0x00003540] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xc66498] socket=1364
+2026-12-26T17:07:07.513+05:30   DEBUG HPCom [0x00003844] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:07:07.514+05:30   ERROR HPCom [0x00003844] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:07:07.627+05:30   INFO HPCom [0x00003d5c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{2CE7095A-EF26-4fcb-87D1-757D89D113F0}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:07:07.627+05:30   DEBUG HPCom [0x00004018] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{2CE7095A-EF26-4fcb-87D1-757D89D113F0}]
+2026-12-26T17:07:07.627+05:30   INFO HPCom [0x00004018] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:07:07.629+05:30   INFO HPCom [0x00003d5c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{2CE7095A-EF26-4fcb-87D1-757D89D113F0}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:07:07.631+05:30   INFO HPCom [0x00003d5c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{2CE7095A-EF26-4fcb-87D1-757D89D113F0}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:07:18.860+05:30   DEBUG HPCom [0x00003f30] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={334031A3-6A8C-4119-9522-C60802997AA4}
+2026-12-26T17:07:18.866+05:30   INFO HPCom [0x00003f30] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:07:18.867+05:30   INFO HPCom [0x00001fc4] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x909f48] socket=1048
+2026-12-26T17:07:18.868+05:30   ERROR HPCom [0x00001fc4] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:07:18.878+05:30   ERROR HPCom [0x00001fc4] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":22452,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:07:18.879+05:30   INFO HPCom [0x00001fc4] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:07:19.132+05:30   DEBUG HPCom [0x00006a68] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:07:19.138+05:30   INFO HPCom [0x00006a68] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1364
+2026-12-26T17:07:19.138+05:30   INFO HPCom [0x00006a68] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x951df8] start, m_dataClient addr[0x951e10]
+2026-12-26T17:07:19.139+05:30   DEBUG HPCom [0x00006a68] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x951df8], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:07:19.140+05:30   INFO HPCom [0x000057d8] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x951e10] socket=1364
+2026-12-26T17:07:21.978+05:30   DEBUG HPCom [0x0000564c] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:07:21.978+05:30   ERROR HPCom [0x0000564c] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:07:22.085+05:30   INFO HPCom [0x00001188] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{5550F36F-E78E-4072-9C2D-3DF394A0CE4D}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:07:22.085+05:30   DEBUG HPCom [0x00006a68] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{5550F36F-E78E-4072-9C2D-3DF394A0CE4D}]
+2026-12-26T17:07:22.085+05:30   INFO HPCom [0x00006a68] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:07:22.089+05:30   INFO HPCom [0x00001188] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{5550F36F-E78E-4072-9C2D-3DF394A0CE4D}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:07:22.089+05:30   INFO HPCom [0x00001188] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{5550F36F-E78E-4072-9C2D-3DF394A0CE4D}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:07:35.486+05:30   DEBUG HPCom [0x00002b84] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={4E436CC7-F63B-4bb6-953B-C8BBF2E6FBBF}
+2026-12-26T17:07:35.491+05:30   INFO HPCom [0x00002b84] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:07:35.492+05:30   INFO HPCom [0x000057d0] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x158c348] socket=1048
+2026-12-26T17:07:35.493+05:30   ERROR HPCom [0x000057d0] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:07:35.531+05:30   ERROR HPCom [0x000057d0] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":18644,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:07:35.532+05:30   INFO HPCom [0x000057d0] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:07:35.713+05:30   DEBUG HPCom [0x00005eb0] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:07:35.727+05:30   INFO HPCom [0x00005eb0] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1376
+2026-12-26T17:07:35.727+05:30   INFO HPCom [0x00005eb0] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x15afb08] start, m_dataClient addr[0x15afb20]
+2026-12-26T17:07:35.728+05:30   DEBUG HPCom [0x00005eb0] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x15afb08], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:07:35.731+05:30   INFO HPCom [0x00003a74] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x15afb20] socket=1376
+2026-12-26T17:07:38.640+05:30   DEBUG HPCom [0x0000368c] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:07:38.645+05:30   ERROR HPCom [0x0000368c] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:07:38.830+05:30   INFO HPCom [0x00004828] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{4BCD64BA-6418-4b79-8DF8-859835EFE00E}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:07:38.830+05:30   DEBUG HPCom [0x00005eb0] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{4BCD64BA-6418-4b79-8DF8-859835EFE00E}]
+2026-12-26T17:07:38.830+05:30   INFO HPCom [0x00005eb0] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:07:38.845+05:30   INFO HPCom [0x00004828] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{4BCD64BA-6418-4b79-8DF8-859835EFE00E}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:07:38.847+05:30   INFO HPCom [0x00004828] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{4BCD64BA-6418-4b79-8DF8-859835EFE00E}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:07:54.195+05:30   DEBUG HPCom [0x00002cd4] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={56D41DBF-8531-4cc8-A964-7D8471FA88A2}
+2026-12-26T17:07:54.204+05:30   INFO HPCom [0x00002cd4] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:07:54.209+05:30   INFO HPCom [0x000031ec] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x9f4f48] socket=1048
+2026-12-26T17:07:54.210+05:30   ERROR HPCom [0x000031ec] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:07:54.241+05:30   ERROR HPCom [0x000031ec] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":24736,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:07:54.241+05:30   INFO HPCom [0x000031ec] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:07:54.764+05:30   DEBUG HPCom [0x00000828] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:07:54.773+05:30   INFO HPCom [0x00000828] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1364
+2026-12-26T17:07:54.773+05:30   INFO HPCom [0x00000828] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0xa1dd20] start, m_dataClient addr[0xa1dd38]
+2026-12-26T17:07:54.774+05:30   DEBUG HPCom [0x00000828] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0xa1dd20], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:07:54.777+05:30   INFO HPCom [0x00001aa0] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xa1dd38] socket=1364
+2026-12-26T17:07:58.101+05:30   DEBUG HPCom [0x0000427c] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:07:58.103+05:30   ERROR HPCom [0x0000427c] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:07:58.215+05:30   INFO HPCom [0x00005998] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{2DF1E083-B082-47fc-866E-671651EDC890}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:07:58.215+05:30   DEBUG HPCom [0x00000828] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{2DF1E083-B082-47fc-866E-671651EDC890}]
+2026-12-26T17:07:58.215+05:30   INFO HPCom [0x00000828] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:07:58.219+05:30   INFO HPCom [0x00005998] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{2DF1E083-B082-47fc-866E-671651EDC890}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:07:58.219+05:30   INFO HPCom [0x00005998] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{2DF1E083-B082-47fc-866E-671651EDC890}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:08:10.990+05:30   DEBUG HPCom [0x000053a4] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={4DBF70A9-5063-407c-84F4-41EE7ADA438B}
+2026-12-26T17:08:10.993+05:30   INFO HPCom [0x000053a4] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:08:10.994+05:30   INFO HPCom [0x0000661c] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x96dcd8] socket=1048
+2026-12-26T17:08:10.994+05:30   ERROR HPCom [0x0000661c] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:08:11.025+05:30   ERROR HPCom [0x0000661c] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":15920,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:08:11.026+05:30   INFO HPCom [0x0000661c] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:08:11.140+05:30   DEBUG HPCom [0x00003e74] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:08:11.153+05:30   INFO HPCom [0x00003e74] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1388
+2026-12-26T17:08:11.153+05:30   INFO HPCom [0x00003e74] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x988688] start, m_dataClient addr[0x9886a0]
+2026-12-26T17:08:11.153+05:30   DEBUG HPCom [0x00003e74] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x988688], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:08:11.154+05:30   INFO HPCom [0x00003c48] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x9886a0] socket=1388
+2026-12-26T17:08:13.839+05:30   DEBUG HPCom [0x00005740] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:08:13.840+05:30   ERROR HPCom [0x00005740] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:08:13.943+05:30   INFO HPCom [0x000026d0] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{08925108-B62D-4399-9E13-1B3879C57E4E}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:08:13.943+05:30   DEBUG HPCom [0x00003e74] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{08925108-B62D-4399-9E13-1B3879C57E4E}]
+2026-12-26T17:08:13.943+05:30   INFO HPCom [0x00003e74] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:08:13.944+05:30   INFO HPCom [0x000026d0] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{08925108-B62D-4399-9E13-1B3879C57E4E}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:08:13.944+05:30   INFO HPCom [0x000026d0] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{08925108-B62D-4399-9E13-1B3879C57E4E}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:08:27.683+05:30   DEBUG HPCom [0x00004c8c] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={10D96A51-60E7-4e4c-ABBF-3DDB6D4D4028}
+2026-12-26T17:08:27.688+05:30   INFO HPCom [0x00004c8c] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:08:27.689+05:30   INFO HPCom [0x0000490c] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x7f38f8] socket=1048
+2026-12-26T17:08:27.690+05:30   ERROR HPCom [0x0000490c] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:08:27.698+05:30   ERROR HPCom [0x0000490c] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":24788,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:08:27.699+05:30   INFO HPCom [0x0000490c] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:08:27.905+05:30   DEBUG HPCom [0x00001d40] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:08:27.922+05:30   INFO HPCom [0x00001d40] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1380
+2026-12-26T17:08:27.922+05:30   INFO HPCom [0x00001d40] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x81c0d0] start, m_dataClient addr[0x81c0e8]
+2026-12-26T17:08:27.922+05:30   DEBUG HPCom [0x00001d40] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x81c0d0], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:08:27.923+05:30   INFO HPCom [0x000017c4] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x81c0e8] socket=1380
+2026-12-26T17:08:30.910+05:30   DEBUG HPCom [0x000002c4] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:08:30.911+05:30   ERROR HPCom [0x000002c4] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:08:31.019+05:30   INFO HPCom [0x00001938] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{D0D233B2-F06C-4512-929D-0D1CBF0BE26D}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:08:31.020+05:30   DEBUG HPCom [0x00001d40] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{D0D233B2-F06C-4512-929D-0D1CBF0BE26D}]
+2026-12-26T17:08:31.020+05:30   INFO HPCom [0x00001d40] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:08:31.023+05:30   INFO HPCom [0x00001938] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{D0D233B2-F06C-4512-929D-0D1CBF0BE26D}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:08:31.023+05:30   INFO HPCom [0x00001938] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{D0D233B2-F06C-4512-929D-0D1CBF0BE26D}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:08:46.059+05:30   DEBUG HPCom [0x00004e08] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={97B78551-F681-4a2a-88D5-5753558A5D14}
+2026-12-26T17:08:46.070+05:30   INFO HPCom [0x00004e08] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1052
+2026-12-26T17:08:46.074+05:30   INFO HPCom [0x000045d8] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xe77960] socket=1052
+2026-12-26T17:08:46.080+05:30   ERROR HPCom [0x000045d8] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:08:46.104+05:30   ERROR HPCom [0x000045d8] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":15676,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:08:46.104+05:30   INFO HPCom [0x000045d8] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:08:46.594+05:30   DEBUG HPCom [0x00002b18] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:08:46.607+05:30   INFO HPCom [0x00002b18] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1376
+2026-12-26T17:08:46.607+05:30   INFO HPCom [0x00002b18] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0xec2300] start, m_dataClient addr[0xec2318]
+2026-12-26T17:08:46.608+05:30   DEBUG HPCom [0x00002b18] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0xec2300], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:08:46.668+05:30   INFO HPCom [0x0000421c] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xec2318] socket=1376
+2026-12-26T17:08:49.894+05:30   DEBUG HPCom [0x000058d8] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:08:49.895+05:30   ERROR HPCom [0x000058d8] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:08:50.056+05:30   INFO HPCom [0x000002d0] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{FBAAB7BA-4A5F-4139-8206-D5740CE0BBA4}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:08:50.059+05:30   DEBUG HPCom [0x00002b18] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{FBAAB7BA-4A5F-4139-8206-D5740CE0BBA4}]
+2026-12-26T17:08:50.059+05:30   INFO HPCom [0x00002b18] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:08:50.067+05:30   INFO HPCom [0x000002d0] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{FBAAB7BA-4A5F-4139-8206-D5740CE0BBA4}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:08:50.079+05:30   INFO HPCom [0x000002d0] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{FBAAB7BA-4A5F-4139-8206-D5740CE0BBA4}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:09:10.916+05:30   DEBUG HPCom [0x00004614] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={717B2311-1C64-46be-B2A3-1071C89E7A91}
+2026-12-26T17:09:10.927+05:30   INFO HPCom [0x00004614] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:09:10.950+05:30   INFO HPCom [0x00003410] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x833260] socket=1048
+2026-12-26T17:09:10.951+05:30   ERROR HPCom [0x00003410] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:09:11.022+05:30   ERROR HPCom [0x00003410] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":1188,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:09:11.023+05:30   INFO HPCom [0x00003410] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:09:11.673+05:30   DEBUG HPCom [0x00005cf0] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:09:11.689+05:30   INFO HPCom [0x00005cf0] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1400
+2026-12-26T17:09:11.689+05:30   INFO HPCom [0x00005cf0] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x87eae0] start, m_dataClient addr[0x87eaf8]
+2026-12-26T17:09:11.690+05:30   DEBUG HPCom [0x00005cf0] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x87eae0], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:09:11.721+05:30   INFO HPCom [0x00005cbc] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x87eaf8] socket=1400
+2026-12-26T17:09:14.863+05:30   DEBUG HPCom [0x00001ec0] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:09:14.864+05:30   ERROR HPCom [0x00001ec0] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:09:15.036+05:30   INFO HPCom [0x000006a0] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{DB69DB08-BF34-4ded-9759-8A751C5C600C}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:09:15.036+05:30   DEBUG HPCom [0x00005cf0] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{DB69DB08-BF34-4ded-9759-8A751C5C600C}]
+2026-12-26T17:09:15.036+05:30   INFO HPCom [0x00005cf0] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:09:15.038+05:30   INFO HPCom [0x000006a0] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{DB69DB08-BF34-4ded-9759-8A751C5C600C}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:09:15.038+05:30   INFO HPCom [0x000006a0] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{DB69DB08-BF34-4ded-9759-8A751C5C600C}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:09:25.680+05:30   DEBUG HPCom [0x00001bac] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={7391C554-3206-4430-A36B-26840192B70B}
+2026-12-26T17:09:25.683+05:30   INFO HPCom [0x00001bac] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:09:25.683+05:30   INFO HPCom [0x00003f6c] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x17e72f0] socket=1048
+2026-12-26T17:09:25.684+05:30   ERROR HPCom [0x00003f6c] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:09:25.707+05:30   ERROR HPCom [0x00003f6c] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":15600,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:09:25.707+05:30   INFO HPCom [0x00003f6c] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:09:25.806+05:30   DEBUG HPCom [0x00000ec0] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:09:25.820+05:30   INFO HPCom [0x00000ec0] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1372
+2026-12-26T17:09:25.820+05:30   INFO HPCom [0x00000ec0] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x1829168] start, m_dataClient addr[0x1829180]
+2026-12-26T17:09:25.820+05:30   DEBUG HPCom [0x00000ec0] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x1829168], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:09:25.825+05:30   INFO HPCom [0x0000518c] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x1829180] socket=1372
+2026-12-26T17:09:28.625+05:30   DEBUG HPCom [0x00000ab8] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:09:28.625+05:30   ERROR HPCom [0x00000ab8] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:09:28.731+05:30   INFO HPCom [0x00000a9c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{DC0F214B-45CF-4ad0-9A09-A09325CD751B}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:09:28.731+05:30   DEBUG HPCom [0x00000ec0] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{DC0F214B-45CF-4ad0-9A09-A09325CD751B}]
+2026-12-26T17:09:28.731+05:30   INFO HPCom [0x00000ec0] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:09:28.732+05:30   INFO HPCom [0x00000a9c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{DC0F214B-45CF-4ad0-9A09-A09325CD751B}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:09:28.733+05:30   INFO HPCom [0x00000a9c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{DC0F214B-45CF-4ad0-9A09-A09325CD751B}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:09:39.736+05:30   DEBUG HPCom [0x00005c54] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={C3E750D8-BC95-4d44-BF84-91A99F23E009}
+2026-12-26T17:09:39.741+05:30   INFO HPCom [0x00005c54] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:09:39.742+05:30   INFO HPCom [0x0000093c] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xc53980] socket=1048
+2026-12-26T17:09:39.742+05:30   ERROR HPCom [0x0000093c] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:09:39.744+05:30   ERROR HPCom [0x0000093c] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":18856,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:09:39.744+05:30   INFO HPCom [0x0000093c] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:09:39.970+05:30   DEBUG HPCom [0x000054e0] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:09:39.976+05:30   INFO HPCom [0x000054e0] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1368
+2026-12-26T17:09:39.977+05:30   INFO HPCom [0x000054e0] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0xc98b68] start, m_dataClient addr[0xc98b80]
+2026-12-26T17:09:39.977+05:30   DEBUG HPCom [0x000054e0] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0xc98b68], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:09:39.978+05:30   INFO HPCom [0x00002a5c] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xc98b80] socket=1368
+2026-12-26T17:09:43.803+05:30   DEBUG HPCom [0x000041ec] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:09:43.805+05:30   ERROR HPCom [0x000041ec] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:09:43.923+05:30   INFO HPCom [0x00001d18] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{93B89E78-E9BB-4d39-9D1B-CCDA7C140E70}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:09:43.923+05:30   DEBUG HPCom [0x000054e0] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{93B89E78-E9BB-4d39-9D1B-CCDA7C140E70}]
+2026-12-26T17:09:43.924+05:30   INFO HPCom [0x000054e0] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:09:43.942+05:30   INFO HPCom [0x00001d18] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{93B89E78-E9BB-4d39-9D1B-CCDA7C140E70}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:09:43.943+05:30   INFO HPCom [0x00001d18] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{93B89E78-E9BB-4d39-9D1B-CCDA7C140E70}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:09:58.016+05:30   DEBUG HPCom [0x000046d4] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={2B09401F-9567-4a65-96DD-A4EA0B8D0223}
+2026-12-26T17:09:58.040+05:30   INFO HPCom [0x000046d4] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:09:58.052+05:30   INFO HPCom [0x00003248] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xae8cb8] socket=1048
+2026-12-26T17:09:58.053+05:30   ERROR HPCom [0x00003248] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:09:58.072+05:30   ERROR HPCom [0x00003248] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":19464,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:09:58.072+05:30   INFO HPCom [0x00003248] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:09:58.454+05:30   DEBUG HPCom [0x00003740] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:09:58.461+05:30   INFO HPCom [0x00003740] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1356
+2026-12-26T17:09:58.461+05:30   INFO HPCom [0x00003740] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0xaae9b8] start, m_dataClient addr[0xaae9d0]
+2026-12-26T17:09:58.462+05:30   DEBUG HPCom [0x00003740] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0xaae9b8], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:09:58.469+05:30   INFO HPCom [0x00003b50] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xaae9d0] socket=1356
+2026-12-26T17:10:01.333+05:30   DEBUG HPCom [0x000048e4] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:10:01.335+05:30   ERROR HPCom [0x000048e4] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:10:01.440+05:30   INFO HPCom [0x00005d5c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{ECCBE5E4-6DC2-420b-B4B4-74215A90C7A1}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:10:01.441+05:30   DEBUG HPCom [0x00003740] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{ECCBE5E4-6DC2-420b-B4B4-74215A90C7A1}]
+2026-12-26T17:10:01.441+05:30   INFO HPCom [0x00003740] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:10:01.443+05:30   INFO HPCom [0x00005d5c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{ECCBE5E4-6DC2-420b-B4B4-74215A90C7A1}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:10:01.444+05:30   INFO HPCom [0x00005d5c] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{ECCBE5E4-6DC2-420b-B4B4-74215A90C7A1}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:10:11.945+05:30   DEBUG HPCom [0x00004420] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={06FCFF2B-7538-40c1-BB6D-BF88057567CC}
+2026-12-26T17:10:11.948+05:30   INFO HPCom [0x00004420] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:10:11.948+05:30   INFO HPCom [0x00002c60] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x176e718] socket=1048
+2026-12-26T17:10:11.948+05:30   ERROR HPCom [0x00002c60] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:10:11.953+05:30   ERROR HPCom [0x00002c60] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":15492,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:10:11.953+05:30   INFO HPCom [0x00002c60] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:10:12.030+05:30   DEBUG HPCom [0x00005370] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:10:12.042+05:30   INFO HPCom [0x00005370] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1388
+2026-12-26T17:10:12.042+05:30   INFO HPCom [0x00005370] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x17a8638] start, m_dataClient addr[0x17a8650]
+2026-12-26T17:10:12.043+05:30   DEBUG HPCom [0x00005370] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x17a8638], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:10:12.043+05:30   INFO HPCom [0x00003760] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x17a8650] socket=1388
+2026-12-26T17:10:14.811+05:30   DEBUG HPCom [0x00000094] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:10:14.812+05:30   ERROR HPCom [0x00000094] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:10:14.918+05:30   INFO HPCom [0x00003890] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{A5EF57C1-5092-4788-8AC3-90311E324C79}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:10:14.918+05:30   DEBUG HPCom [0x00005370] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{A5EF57C1-5092-4788-8AC3-90311E324C79}]
+2026-12-26T17:10:14.918+05:30   INFO HPCom [0x00005370] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:10:14.921+05:30   INFO HPCom [0x00003890] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{A5EF57C1-5092-4788-8AC3-90311E324C79}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:10:14.921+05:30   INFO HPCom [0x00003890] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{A5EF57C1-5092-4788-8AC3-90311E324C79}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:10:24.750+05:30   DEBUG HPCom [0x00001554] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={7DADE728-C43B-474f-8B6A-927AEA8F152E}
+2026-12-26T17:10:24.753+05:30   INFO HPCom [0x00001554] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:10:24.754+05:30   INFO HPCom [0x00004534] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x10fa728] socket=1048
+2026-12-26T17:10:24.754+05:30   ERROR HPCom [0x00004534] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:10:24.763+05:30   ERROR HPCom [0x00004534] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":27380,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:10:24.763+05:30   INFO HPCom [0x00004534] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:10:24.873+05:30   DEBUG HPCom [0x000040ec] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:10:24.887+05:30   INFO HPCom [0x000040ec] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1356
+2026-12-26T17:10:24.887+05:30   INFO HPCom [0x000040ec] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x1167b08] start, m_dataClient addr[0x1167b20]
+2026-12-26T17:10:24.887+05:30   DEBUG HPCom [0x000040ec] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x1167b08], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:10:24.890+05:30   INFO HPCom [0x0000077c] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x1167b20] socket=1356
+2026-12-26T17:10:27.589+05:30   DEBUG HPCom [0x000051f0] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:10:27.590+05:30   ERROR HPCom [0x000051f0] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:10:27.694+05:30   INFO HPCom [0x00005580] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{32629BFE-8C95-4e3a-AA03-B0847B2DA4C7}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:10:27.694+05:30   DEBUG HPCom [0x000040ec] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{32629BFE-8C95-4e3a-AA03-B0847B2DA4C7}]
+2026-12-26T17:10:27.694+05:30   INFO HPCom [0x000040ec] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:10:27.695+05:30   INFO HPCom [0x00005580] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{32629BFE-8C95-4e3a-AA03-B0847B2DA4C7}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:10:27.695+05:30   INFO HPCom [0x00005580] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{32629BFE-8C95-4e3a-AA03-B0847B2DA4C7}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:10:36.763+05:30   DEBUG HPCom [0x00004e74] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={29C4DE9E-7627-4438-85ED-652E9DAEDCA7}
+2026-12-26T17:10:36.767+05:30   INFO HPCom [0x00004e74] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1048
+2026-12-26T17:10:36.768+05:30   INFO HPCom [0x00001f80] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x10a84b8] socket=1048
+2026-12-26T17:10:36.768+05:30   ERROR HPCom [0x00001f80] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:10:36.775+05:30   ERROR HPCom [0x00001f80] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":14128,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:10:36.775+05:30   INFO HPCom [0x00001f80] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:10:36.865+05:30   DEBUG HPCom [0x00004d58] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:10:36.878+05:30   INFO HPCom [0x00004d58] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1388
+2026-12-26T17:10:36.878+05:30   INFO HPCom [0x00004d58] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x11227e8] start, m_dataClient addr[0x1122800]
+2026-12-26T17:10:36.878+05:30   DEBUG HPCom [0x00004d58] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x11227e8], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:10:36.878+05:30   INFO HPCom [0x00002694] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x1122800] socket=1388
+2026-12-26T17:10:40.570+05:30   DEBUG HPCom [0x00001fd0] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:10:40.571+05:30   ERROR HPCom [0x00001fd0] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:10:40.677+05:30   INFO HPCom [0x00003844] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{6003F6F0-F53A-4268-88F9-AAEF6A775B05}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:10:40.677+05:30   DEBUG HPCom [0x00004d58] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{6003F6F0-F53A-4268-88F9-AAEF6A775B05}]
+2026-12-26T17:10:40.677+05:30   INFO HPCom [0x00004d58] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:10:40.678+05:30   INFO HPCom [0x00003844] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{6003F6F0-F53A-4268-88F9-AAEF6A775B05}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:10:40.678+05:30   INFO HPCom [0x00003844] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{6003F6F0-F53A-4268-88F9-AAEF6A775B05}],iMsgType[116],iErrorCode[0]

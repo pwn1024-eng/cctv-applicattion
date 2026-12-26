@@ -52961,3 +52961,55 @@ CLIENT).
 [ 12/25/26 22:25:07 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
 [ 12/25/26 22:25:08 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
 [ 12/25/26 22:25:08 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:03:53 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:03:53 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:04:03 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:04:03 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:04:21 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:04:21 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:04:29 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:04:29 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:04:52 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:04:52 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:04:55 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:04:55 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:05:23 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:05:23 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:05:50 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:05:50 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:06:06 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:06:06 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:06:19 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:06:19 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:06:31 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:06:31 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:06:49 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:06:49 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:07:04 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:07:04 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:07:18 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:07:18 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:07:35 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:07:35 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:07:53 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:07:53 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:08:10 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:08:10 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:08:27 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:08:27 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:08:45 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:08:45 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:09:09 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:09:09 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:09:25 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:09:25 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:09:39 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:09:39 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:09:56 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:09:56 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:10:11 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:10:11 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:10:24 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:10:24 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.
+[ 12/26/26 17:10:36 ..\src\main\cpp\hierarchy.cpp 114 ] No appender could be found for logger (HPROCESS_CLIENT).
+[ 12/26/26 17:10:36 ..\src\main\cpp\hierarchy.cpp 115 ] Please initialize the log4cxx system properly.

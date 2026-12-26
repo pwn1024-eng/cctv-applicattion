@@ -141,7 +141,7 @@ Use both Compose files for later operations too. Permit TCP 18554 only from the 
 
 ### Public static IP (temporary HTTP)
 
-For the current port-81 HTTP setup, set `PUBLIC_HOST` in the project-root `.env` to the public static IP and create router forwards: TCP 81 to the server LAN address on port 81, and UDP 8189 to that server on port 8189. Allow those ports in the host/provider firewall. Test from outside the office network (for example, a phone with Wi-Fi disabled) at `http://<public-ip>:81`. Do not forward database, backend, or MediaMTX API ports. HTTP is unencrypted and exposes sign-in/session traffic; use Tailscale for private access or configure HTTPS on an available host port 443 before public use. Recreate MediaMTX after changing `PUBLIC_HOST`.
+For the current port-81 HTTP setup, set the project-root `.env` to `PUBLIC_HOST=49.207.184.81`, `HTTP_PORT=81`, and `SITE_ADDRESS=:80`; set `COOKIE_SECURE=false` and `CORS_ORIGINS=http://49.207.184.81:81` in `backend/.env`. Create router forwards: TCP 81 to the server LAN address on port 81, and UDP 8189 to that server on port 8189. Allow those ports in the host/provider firewall. Test from outside the office network (for example, a phone with Wi-Fi disabled) at `http://49.207.184.81:81`. Do not forward database, backend, or MediaMTX API ports. HTTP is unencrypted and exposes sign-in/session traffic; use Tailscale for private access or configure HTTPS on a domain before public use. Recreate MediaMTX after changing `PUBLIC_HOST`.
 
 ## Firewall example
 

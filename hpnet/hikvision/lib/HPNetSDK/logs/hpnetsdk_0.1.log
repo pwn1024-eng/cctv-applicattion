@@ -1,0 +1,961 @@
+2026-12-26T17:03:51.089+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:03:51.265+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:03:51.329+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:03:51.329+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:03:51.330+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:03:51.330+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:03:51.347+05:30   ERROR HPNetSDK [0x000047cc] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:03:51.928+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:03:51.929+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:03:51.946+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:03:51.946+05:30   ERROR HPNetSDK [0x000047cc] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:03:52.306+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:03:52.331+05:30   INFO HPNetSDK [0x000047cc] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:03:52.338+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371082072]
+2026-12-26T17:03:52.339+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:03:52.717+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:03:52.717+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:03:52.717+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:03:52.740+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:03:52.742+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:03:52.742+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:03:52.794+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:03:52.795+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:03:52.795+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:03:52.795+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:03:52.795+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:03:55.105+05:30   DEBUG HPNetSDK [0x0000638c] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1364, iClientHandle:0
+2026-12-26T17:03:55.109+05:30   DEBUG HPNetSDK [0x00004e90] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":15980}
+],length[43]
+2026-12-26T17:03:55.116+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[45]
+2026-12-26T17:03:55.117+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:03:56.529+05:30   DEBUG HPNetSDK [0x00003d68] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1388, iClientHandle:0
+2026-12-26T17:04:00.051+05:30   DEBUG HPNetSDK [0x00004e90] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":15980,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:04:00.052+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:00.260+05:30   INFO HPNetSDK [0x000047cc] [HPNet_StopRealPlay(480)] HPNet_StopRealPlay, iRealPlayHandle: [1]
+2026-12-26T17:04:00.262+05:30   ERROR HPNetSDK [0x000047cc] [HPNetSDK::CStreamSessionBase::sendStopCmd(265)] sendCmd sessionType=0 failed, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:00.263+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::delBusSession(399)] delBusSession start,iHandle[0],uid[PREVIEW_1]
+2026-12-26T17:04:00.263+05:30   INFO HPNetSDK [0x000042bc] [CTransServerLinkTCP::TCPLinkProc(585)] TCP recv thread exit! Listen handle = -1, iClientHandle:0 , socket=1388
+2026-12-26T17:04:00.270+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessSession::delBusSession(129)] del session,Hpid[0],uid[PREVIEW_1],bus session num[0]
+2026-12-26T17:04:00.270+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::delBusSession(417)] delBusSession success,iHandle[0],uid[PREVIEW_1]
+2026-12-26T17:04:00.270+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::getSessionCount(489)] iHandle[0],current count[0]
+2026-12-26T17:04:00.270+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::destroyProcess(360)] destroyProcess start,iHandle[0]
+2026-12-26T17:04:00.278+05:30   ERROR HPNetSDK [0x00004e90] [CTransServerLinkTCP::TCPLinkProc(531)] HPR_Recv error [10038]socket[1364]
+2026-12-26T17:04:00.278+05:30   INFO HPNetSDK [0x00004e90] [CTransServerLinkTCP::TCPLinkProc(585)] TCP recv thread exit! Listen handle = -1, iClientHandle:0 , socket=1364
+2026-12-26T17:04:02.333+05:30   DEBUG HPNetSDK [0x00002a34] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:04:03.285+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::destroyProcess(377)] destroyProcess success ,iHandle[0]
+2026-12-26T17:04:03.287+05:30   INFO HPNetSDK [0x000047cc] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:04:03.287+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371093021]
+2026-12-26T17:04:03.287+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[2], serialNo[L52242588], channel[2]
+2026-12-26T17:04:03.287+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[2],serial[L52242588],channel[2]
+2026-12-26T17:04:03.288+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:04:03.288+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:04:03.288+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[2],serial[L52242588],channel[2]
+2026-12-26T17:04:03.289+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_2],bus session num[1]
+2026-12-26T17:04:03.289+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[2],serial[L52242588],channel[2]
+2026-12-26T17:04:04.296+05:30   DEBUG HPNetSDK [0x0000638c] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1452, iClientHandle:1
+2026-12-26T17:04:04.313+05:30   DEBUG HPNetSDK [0x000058bc] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":1244}
+],length[42]
+2026-12-26T17:04:04.345+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[2],serial[L52242588],channel[2],count[21]
+2026-12-26T17:04:04.346+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[2], serialNo[L52242588], channel[2]
+2026-12-26T17:04:04.819+05:30   DEBUG HPNetSDK [0x00003d68] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1272, iClientHandle:1
+2026-12-26T17:04:07.790+05:30   DEBUG HPNetSDK [0x000058bc] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":1244,"uuid":"PREVIEW_2"}
+],length[123]
+2026-12-26T17:04:07.791+05:30   DEBUG HPNetSDK [0x000047cc] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[2], serialNo[L52242588], channel[2]
+2026-12-26T17:04:07.922+05:30   INFO HPNetSDK [0x000047cc] [HPNet_StopRealPlay(480)] HPNet_StopRealPlay, iRealPlayHandle: [2]
+2026-12-26T17:04:07.923+05:30   ERROR HPNetSDK [0x000047cc] [HPNetSDK::CStreamSessionBase::sendStopCmd(265)] sendCmd sessionType=0 failed, Handle[2], serialNo[L52242588], channel[2]
+2026-12-26T17:04:07.923+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::delBusSession(399)] delBusSession start,iHandle[0],uid[PREVIEW_2]
+2026-12-26T17:04:07.924+05:30   ERROR HPNetSDK [0x000038d4] [CTransServerLinkTCP::TCPLinkProc(552)] HPR_Recv return error
+2026-12-26T17:04:07.924+05:30   INFO HPNetSDK [0x000038d4] [CTransServerLinkTCP::TCPLinkProc(585)] TCP recv thread exit! Listen handle = -1, iClientHandle:1 , socket=1272
+2026-12-26T17:04:07.930+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessSession::delBusSession(129)] del session,Hpid[0],uid[PREVIEW_2],bus session num[0]
+2026-12-26T17:04:07.930+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::delBusSession(417)] delBusSession success,iHandle[0],uid[PREVIEW_2]
+2026-12-26T17:04:07.930+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::getSessionCount(489)] iHandle[0],current count[0]
+2026-12-26T17:04:07.930+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::destroyProcess(360)] destroyProcess start,iHandle[0]
+2026-12-26T17:04:07.936+05:30   ERROR HPNetSDK [0x000058bc] [CTransServerLinkTCP::TCPLinkProc(531)] HPR_Recv error [10038]socket[1452]
+2026-12-26T17:04:07.936+05:30   INFO HPNetSDK [0x000058bc] [CTransServerLinkTCP::TCPLinkProc(585)] TCP recv thread exit! Listen handle = -1, iClientHandle:1 , socket=1452
+2026-12-26T17:04:10.939+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CProcessMgr::destroyProcess(377)] destroyProcess success ,iHandle[0]
+2026-12-26T17:04:10.940+05:30   INFO HPNetSDK [0x000047cc] [HPNetSDK::CGlobalMgr::clearAllResource(293)] Start to clear resources!
+2026-12-26T17:04:10.967+05:30   DEBUG HPNetSDK [0x00003d68] [CTransServerLinkTCP::ListenProcess(445)] ListenProcess exit, listen handle=-1
+2026-12-26T17:04:10.998+05:30   DEBUG HPNetSDK [0x0000638c] [CTransServerLinkTCP::ListenProcess(445)] ListenProcess exit, listen handle=-1
+2026-12-26T17:04:19.777+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:04:19.845+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:04:19.884+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:04:19.884+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:04:19.884+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:04:19.884+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:04:19.885+05:30   ERROR HPNetSDK [0x00002744] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:04:20.349+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:04:20.349+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:04:20.357+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:04:20.357+05:30   ERROR HPNetSDK [0x00002744] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:04:20.718+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:04:20.734+05:30   INFO HPNetSDK [0x00002744] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:04:20.741+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371110475]
+2026-12-26T17:04:20.741+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:21.115+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:04:21.116+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:04:21.116+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:04:21.125+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:04:21.125+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:04:21.125+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:04:21.157+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:04:21.157+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:04:21.158+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:04:21.158+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:04:21.158+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:04:22.387+05:30   DEBUG HPNetSDK [0x00002294] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1360, iClientHandle:0
+2026-12-26T17:04:22.390+05:30   DEBUG HPNetSDK [0x000026c8] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":7796}
+],length[42]
+2026-12-26T17:04:22.438+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[25]
+2026-12-26T17:04:22.439+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:22.966+05:30   DEBUG HPNetSDK [0x00002ff0] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1320, iClientHandle:0
+2026-12-26T17:04:26.118+05:30   DEBUG HPNetSDK [0x000026c8] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":7796,"uuid":"PREVIEW_1"}
+],length[123]
+2026-12-26T17:04:26.118+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:26.478+05:30   INFO HPNetSDK [0x00002744] [HPNet_StopRealPlay(480)] HPNet_StopRealPlay, iRealPlayHandle: [1]
+2026-12-26T17:04:26.480+05:30   ERROR HPNetSDK [0x00002744] [HPNetSDK::CStreamSessionBase::sendStopCmd(265)] sendCmd sessionType=0 failed, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:26.480+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::delBusSession(399)] delBusSession start,iHandle[0],uid[PREVIEW_1]
+2026-12-26T17:04:26.482+05:30   ERROR HPNetSDK [0x00002ec4] [CTransServerLinkTCP::TCPLinkProc(552)] HPR_Recv return error
+2026-12-26T17:04:26.483+05:30   INFO HPNetSDK [0x00002ec4] [CTransServerLinkTCP::TCPLinkProc(585)] TCP recv thread exit! Listen handle = -1, iClientHandle:0 , socket=1320
+2026-12-26T17:04:26.486+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessSession::delBusSession(129)] del session,Hpid[0],uid[PREVIEW_1],bus session num[0]
+2026-12-26T17:04:26.486+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::delBusSession(417)] delBusSession success,iHandle[0],uid[PREVIEW_1]
+2026-12-26T17:04:26.487+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::getSessionCount(489)] iHandle[0],current count[0]
+2026-12-26T17:04:26.487+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::destroyProcess(360)] destroyProcess start,iHandle[0]
+2026-12-26T17:04:26.492+05:30   ERROR HPNetSDK [0x000026c8] [CTransServerLinkTCP::TCPLinkProc(531)] HPR_Recv error [10038]socket[1360]
+2026-12-26T17:04:26.493+05:30   INFO HPNetSDK [0x000026c8] [CTransServerLinkTCP::TCPLinkProc(585)] TCP recv thread exit! Listen handle = -1, iClientHandle:0 , socket=1360
+2026-12-26T17:04:29.508+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::destroyProcess(377)] destroyProcess success ,iHandle[0]
+2026-12-26T17:04:29.510+05:30   INFO HPNetSDK [0x00002744] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:04:29.510+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371119244]
+2026-12-26T17:04:29.510+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[2], serialNo[L52242588], channel[2]
+2026-12-26T17:04:29.510+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[2],serial[L52242588],channel[2]
+2026-12-26T17:04:29.511+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:04:29.511+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:04:29.511+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[2],serial[L52242588],channel[2]
+2026-12-26T17:04:29.512+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_2],bus session num[1]
+2026-12-26T17:04:29.512+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[2],serial[L52242588],channel[2]
+2026-12-26T17:04:30.546+05:30   DEBUG HPNetSDK [0x00002294] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1372, iClientHandle:1
+2026-12-26T17:04:30.570+05:30   DEBUG HPNetSDK [0x00000a68] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":21704}
+],length[43]
+2026-12-26T17:04:30.620+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[2],serial[L52242588],channel[2],count[22]
+2026-12-26T17:04:30.637+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[2], serialNo[L52242588], channel[2]
+2026-12-26T17:04:31.014+05:30   DEBUG HPNetSDK [0x00002ff0] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1324, iClientHandle:1
+2026-12-26T17:04:34.286+05:30   DEBUG HPNetSDK [0x00000a68] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":21704,"uuid":"PREVIEW_2"}
+],length[124]
+2026-12-26T17:04:34.287+05:30   DEBUG HPNetSDK [0x00002744] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[2], serialNo[L52242588], channel[2]
+2026-12-26T17:04:34.309+05:30   INFO HPNetSDK [0x00002744] [HPNet_StopRealPlay(480)] HPNet_StopRealPlay, iRealPlayHandle: [2]
+2026-12-26T17:04:34.309+05:30   ERROR HPNetSDK [0x00002744] [HPNetSDK::CStreamSessionBase::sendStopCmd(265)] sendCmd sessionType=0 failed, Handle[2], serialNo[L52242588], channel[2]
+2026-12-26T17:04:34.309+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::delBusSession(399)] delBusSession start,iHandle[0],uid[PREVIEW_2]
+2026-12-26T17:04:34.311+05:30   ERROR HPNetSDK [0x00003498] [CTransServerLinkTCP::TCPLinkProc(552)] HPR_Recv return error
+2026-12-26T17:04:34.311+05:30   INFO HPNetSDK [0x00003498] [CTransServerLinkTCP::TCPLinkProc(585)] TCP recv thread exit! Listen handle = -1, iClientHandle:1 , socket=1324
+2026-12-26T17:04:34.316+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessSession::delBusSession(129)] del session,Hpid[0],uid[PREVIEW_2],bus session num[0]
+2026-12-26T17:04:34.316+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::delBusSession(417)] delBusSession success,iHandle[0],uid[PREVIEW_2]
+2026-12-26T17:04:34.316+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::getSessionCount(489)] iHandle[0],current count[0]
+2026-12-26T17:04:34.316+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::destroyProcess(360)] destroyProcess start,iHandle[0]
+2026-12-26T17:04:34.323+05:30   ERROR HPNetSDK [0x00000a68] [CTransServerLinkTCP::TCPLinkProc(531)] HPR_Recv error [10038]socket[1372]
+2026-12-26T17:04:34.323+05:30   INFO HPNetSDK [0x00000a68] [CTransServerLinkTCP::TCPLinkProc(585)] TCP recv thread exit! Listen handle = -1, iClientHandle:1 , socket=1372
+2026-12-26T17:04:35.737+05:30   DEBUG HPNetSDK [0x00002b58] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:04:37.334+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CProcessMgr::destroyProcess(377)] destroyProcess success ,iHandle[0]
+2026-12-26T17:04:37.336+05:30   INFO HPNetSDK [0x00002744] [HPNetSDK::CGlobalMgr::clearAllResource(293)] Start to clear resources!
+2026-12-26T17:04:37.349+05:30   DEBUG HPNetSDK [0x00002ff0] [CTransServerLinkTCP::ListenProcess(445)] ListenProcess exit, listen handle=-1
+2026-12-26T17:04:37.363+05:30   DEBUG HPNetSDK [0x00002294] [CTransServerLinkTCP::ListenProcess(445)] ListenProcess exit, listen handle=-1
+2026-12-26T17:04:50.395+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:04:50.480+05:30   DEBUG HPNetSDK [0x00002dd0] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:04:50.535+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:04:50.535+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:04:50.535+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:04:50.535+05:30   DEBUG HPNetSDK [0x00002dd0] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:04:50.537+05:30   ERROR HPNetSDK [0x00002dd0] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:04:50.980+05:30   DEBUG HPNetSDK [0x00002dd0] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:04:50.980+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:04:50.992+05:30   DEBUG HPNetSDK [0x00002dd0] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:04:50.993+05:30   ERROR HPNetSDK [0x00002dd0] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:04:51.384+05:30   DEBUG HPNetSDK [0x00002dd0] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:04:51.416+05:30   INFO HPNetSDK [0x00002dd0] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:04:51.422+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371141156]
+2026-12-26T17:04:51.423+05:30   DEBUG HPNetSDK [0x00002dd0] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:51.856+05:30   DEBUG HPNetSDK [0x00002dd0] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:04:51.857+05:30   DEBUG HPNetSDK [0x00002dd0] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:04:51.857+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:04:51.925+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:04:51.926+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:04:51.929+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:04:52.105+05:30   DEBUG HPNetSDK [0x00002dd0] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:04:52.105+05:30   DEBUG HPNetSDK [0x00002dd0] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:04:52.105+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:04:52.106+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:04:52.106+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:04:53.379+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:04:53.526+05:30   DEBUG HPNetSDK [0x0000092c] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:04:53.586+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:04:53.586+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:04:53.586+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:04:53.586+05:30   DEBUG HPNetSDK [0x0000092c] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:04:53.588+05:30   ERROR HPNetSDK [0x0000092c] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:04:53.637+05:30   DEBUG HPNetSDK [0x00006898] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1388, iClientHandle:0
+2026-12-26T17:04:53.639+05:30   DEBUG HPNetSDK [0x0000315c] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":2388}
+],length[42]
+2026-12-26T17:04:53.655+05:30   INFO HPNetSDK [0x00002dd0] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[28]
+2026-12-26T17:04:53.657+05:30   DEBUG HPNetSDK [0x00002dd0] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:54.003+05:30   DEBUG HPNetSDK [0x0000092c] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:04:54.007+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:04:54.072+05:30   DEBUG HPNetSDK [0x0000092c] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:04:54.072+05:30   ERROR HPNetSDK [0x0000092c] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:04:54.185+05:30   DEBUG HPNetSDK [0x00001c78] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1436, iClientHandle:0
+2026-12-26T17:04:54.563+05:30   DEBUG HPNetSDK [0x0000092c] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:04:54.602+05:30   INFO HPNetSDK [0x0000092c] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:04:54.621+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371144355]
+2026-12-26T17:04:54.621+05:30   DEBUG HPNetSDK [0x0000092c] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:55.087+05:30   DEBUG HPNetSDK [0x0000092c] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:04:55.088+05:30   DEBUG HPNetSDK [0x0000092c] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:04:55.088+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:04:55.111+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24446]succ
+2026-12-26T17:04:55.112+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CProcessMgr::init(265)] listen data port[24447]succ
+2026-12-26T17:04:55.113+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:04:55.135+05:30   DEBUG HPNetSDK [0x0000092c] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24446;DataPort=24447;LogID=0;
+2026-12-26T17:04:55.135+05:30   DEBUG HPNetSDK [0x0000092c] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:04:55.135+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:04:55.135+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:04:55.136+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:04:55.988+05:30   DEBUG HPNetSDK [0x00005298] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1400, iClientHandle:0
+2026-12-26T17:04:55.989+05:30   DEBUG HPNetSDK [0x00000878] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":24680}
+],length[43]
+2026-12-26T17:04:56.004+05:30   INFO HPNetSDK [0x0000092c] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[18]
+2026-12-26T17:04:56.004+05:30   DEBUG HPNetSDK [0x0000092c] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:56.261+05:30   DEBUG HPNetSDK [0x00004ab0] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1416, iClientHandle:0
+2026-12-26T17:04:57.519+05:30   DEBUG HPNetSDK [0x0000315c] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":2388,"uuid":"PREVIEW_1"}
+],length[123]
+2026-12-26T17:04:57.520+05:30   DEBUG HPNetSDK [0x00002dd0] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:59.489+05:30   DEBUG HPNetSDK [0x00000878] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":24680,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:04:59.491+05:30   DEBUG HPNetSDK [0x0000092c] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:04:59.619+05:30   DEBUG HPNetSDK [0x00004cb8] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:05:14.804+05:30   DEBUG HPNetSDK [0x00004cb8] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:05:15.051+05:30   DEBUG HPNetSDK [0x00002270] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:05:21.748+05:30   INFO HPNetSDK [0x000068f4] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:05:21.783+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:05:21.847+05:30   DEBUG HPNetSDK [0x000068f4] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:05:21.875+05:30   DEBUG HPNetSDK [0x000064a0] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:05:21.894+05:30   INFO HPNetSDK [0x000068f4] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:05:21.895+05:30   INFO HPNetSDK [0x000068f4] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:05:21.895+05:30   INFO HPNetSDK [0x000068f4] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:05:21.895+05:30   DEBUG HPNetSDK [0x000068f4] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:05:21.896+05:30   ERROR HPNetSDK [0x000068f4] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:05:21.922+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:05:21.922+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:05:21.922+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:05:21.922+05:30   DEBUG HPNetSDK [0x000064a0] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:05:21.924+05:30   ERROR HPNetSDK [0x000064a0] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:05:22.403+05:30   DEBUG HPNetSDK [0x000064a0] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:05:22.404+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:05:22.418+05:30   DEBUG HPNetSDK [0x000064a0] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:05:22.418+05:30   ERROR HPNetSDK [0x000064a0] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:05:22.780+05:30   DEBUG HPNetSDK [0x000064a0] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:05:22.813+05:30   INFO HPNetSDK [0x000064a0] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:05:22.819+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371172553]
+2026-12-26T17:05:22.819+05:30   DEBUG HPNetSDK [0x000064a0] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:05:23.184+05:30   DEBUG HPNetSDK [0x000064a0] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:05:23.185+05:30   DEBUG HPNetSDK [0x000064a0] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:05:23.186+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:05:23.198+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:05:23.199+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:05:23.199+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:05:23.230+05:30   DEBUG HPNetSDK [0x000064a0] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:05:23.230+05:30   DEBUG HPNetSDK [0x000064a0] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:05:23.230+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:05:23.230+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:05:23.230+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:05:24.370+05:30   DEBUG HPNetSDK [0x00003404] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1396, iClientHandle:0
+2026-12-26T17:05:24.375+05:30   DEBUG HPNetSDK [0x00004678] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":17288}
+],length[43]
+2026-12-26T17:05:24.386+05:30   INFO HPNetSDK [0x000064a0] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[23]
+2026-12-26T17:05:24.387+05:30   DEBUG HPNetSDK [0x000064a0] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:05:24.748+05:30   DEBUG HPNetSDK [0x00004ff0] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1404, iClientHandle:0
+2026-12-26T17:05:36.347+05:30   DEBUG HPNetSDK [0x00004678] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":17288,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:05:36.355+05:30   DEBUG HPNetSDK [0x000064a0] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:05:37.820+05:30   DEBUG HPNetSDK [0x00005108] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:05:43.739+05:30   DEBUG HPNetSDK [0x00005108] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:05:49.536+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:05:49.582+05:30   DEBUG HPNetSDK [0x00001ea0] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:05:49.608+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:05:49.608+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:05:49.608+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:05:49.608+05:30   DEBUG HPNetSDK [0x00001ea0] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:05:49.609+05:30   ERROR HPNetSDK [0x00001ea0] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:05:50.054+05:30   DEBUG HPNetSDK [0x00001ea0] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:05:50.054+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:05:50.059+05:30   DEBUG HPNetSDK [0x00001ea0] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:05:50.059+05:30   ERROR HPNetSDK [0x00001ea0] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:05:50.423+05:30   DEBUG HPNetSDK [0x00001ea0] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:05:50.433+05:30   INFO HPNetSDK [0x00001ea0] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:05:50.439+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371200173]
+2026-12-26T17:05:50.439+05:30   DEBUG HPNetSDK [0x00001ea0] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:05:50.783+05:30   DEBUG HPNetSDK [0x00001ea0] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:05:50.783+05:30   DEBUG HPNetSDK [0x00001ea0] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:05:50.783+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:05:50.786+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:05:50.786+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:05:50.787+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:05:50.798+05:30   DEBUG HPNetSDK [0x00001ea0] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:05:50.798+05:30   DEBUG HPNetSDK [0x00001ea0] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:05:50.798+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:05:50.798+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:05:50.798+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:05:51.225+05:30   DEBUG HPNetSDK [0x00004334] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1396, iClientHandle:0
+2026-12-26T17:05:51.226+05:30   DEBUG HPNetSDK [0x00006554] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":13376}
+],length[43]
+2026-12-26T17:05:51.254+05:30   INFO HPNetSDK [0x00001ea0] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[10]
+2026-12-26T17:05:51.254+05:30   DEBUG HPNetSDK [0x00001ea0] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:05:51.429+05:30   DEBUG HPNetSDK [0x0000281c] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1404, iClientHandle:0
+2026-12-26T17:05:54.385+05:30   DEBUG HPNetSDK [0x00006554] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":13376,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:05:54.385+05:30   DEBUG HPNetSDK [0x00001ea0] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:05:59.518+05:30   DEBUG HPNetSDK [0x000039c4] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:06:05.150+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:06:05.171+05:30   DEBUG HPNetSDK [0x00004bac] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:06:05.182+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:06:05.182+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:06:05.182+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:06:05.182+05:30   DEBUG HPNetSDK [0x00004bac] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:06:05.183+05:30   ERROR HPNetSDK [0x00004bac] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:06:05.621+05:30   DEBUG HPNetSDK [0x00004bac] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:06:05.621+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:06:05.626+05:30   DEBUG HPNetSDK [0x00004bac] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:06:05.626+05:30   ERROR HPNetSDK [0x00004bac] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:06:05.976+05:30   DEBUG HPNetSDK [0x00004bac] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:06:05.987+05:30   INFO HPNetSDK [0x00004bac] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:06:05.992+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371215726]
+2026-12-26T17:06:05.992+05:30   DEBUG HPNetSDK [0x00004bac] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:06:06.332+05:30   DEBUG HPNetSDK [0x00004bac] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:06:06.332+05:30   DEBUG HPNetSDK [0x00004bac] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:06:06.332+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:06:06.336+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:06:06.336+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:06:06.336+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:06:06.344+05:30   DEBUG HPNetSDK [0x00004bac] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:06:06.344+05:30   DEBUG HPNetSDK [0x00004bac] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:06:06.344+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:06:06.344+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:06:06.344+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:06:06.759+05:30   DEBUG HPNetSDK [0x000034b8] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1380, iClientHandle:0
+2026-12-26T17:06:06.759+05:30   DEBUG HPNetSDK [0x00005b90] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":21308}
+],length[43]
+2026-12-26T17:06:06.799+05:30   INFO HPNetSDK [0x00004bac] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[10]
+2026-12-26T17:06:06.799+05:30   DEBUG HPNetSDK [0x00004bac] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:06:06.929+05:30   DEBUG HPNetSDK [0x000026bc] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1308, iClientHandle:0
+2026-12-26T17:06:09.942+05:30   DEBUG HPNetSDK [0x00005b90] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":21308,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:06:09.942+05:30   DEBUG HPNetSDK [0x00004bac] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:06:12.627+05:30   DEBUG HPNetSDK [0x000012a4] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:06:18.170+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:06:18.188+05:30   DEBUG HPNetSDK [0x00004f1c] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:06:18.197+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:06:18.197+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:06:18.197+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:06:18.197+05:30   DEBUG HPNetSDK [0x00004f1c] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:06:18.198+05:30   ERROR HPNetSDK [0x00004f1c] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:06:18.606+05:30   DEBUG HPNetSDK [0x00004f1c] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:06:18.607+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:06:18.609+05:30   DEBUG HPNetSDK [0x00004f1c] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:06:18.609+05:30   ERROR HPNetSDK [0x00004f1c] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:06:18.998+05:30   DEBUG HPNetSDK [0x00004f1c] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:06:19.006+05:30   INFO HPNetSDK [0x00004f1c] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:06:19.011+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371228745]
+2026-12-26T17:06:19.011+05:30   DEBUG HPNetSDK [0x00004f1c] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:06:19.366+05:30   DEBUG HPNetSDK [0x00004f1c] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:06:19.366+05:30   DEBUG HPNetSDK [0x00004f1c] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:06:19.366+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:06:19.369+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:06:19.369+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:06:19.369+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:06:19.374+05:30   DEBUG HPNetSDK [0x00004f1c] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:06:19.374+05:30   DEBUG HPNetSDK [0x00004f1c] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:06:19.375+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:06:19.375+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:06:19.375+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:06:19.677+05:30   DEBUG HPNetSDK [0x000063f0] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1396, iClientHandle:0
+2026-12-26T17:06:19.678+05:30   DEBUG HPNetSDK [0x00006744] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":16508}
+],length[43]
+2026-12-26T17:06:19.728+05:30   INFO HPNetSDK [0x00004f1c] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[8]
+2026-12-26T17:06:19.728+05:30   DEBUG HPNetSDK [0x00004f1c] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:06:19.798+05:30   DEBUG HPNetSDK [0x00003d88] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1348, iClientHandle:0
+2026-12-26T17:06:22.589+05:30   DEBUG HPNetSDK [0x00006744] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":16508,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:06:22.590+05:30   DEBUG HPNetSDK [0x00004f1c] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:06:24.479+05:30   DEBUG HPNetSDK [0x00003428] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:06:29.995+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:06:30.011+05:30   DEBUG HPNetSDK [0x00005dd8] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:06:30.020+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:06:30.020+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:06:30.020+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:06:30.020+05:30   DEBUG HPNetSDK [0x00005dd8] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:06:30.021+05:30   ERROR HPNetSDK [0x00005dd8] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:06:30.438+05:30   DEBUG HPNetSDK [0x00005dd8] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:06:30.439+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:06:30.442+05:30   DEBUG HPNetSDK [0x00005dd8] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:06:30.442+05:30   ERROR HPNetSDK [0x00005dd8] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:06:30.803+05:30   DEBUG HPNetSDK [0x00005dd8] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:06:30.808+05:30   INFO HPNetSDK [0x00005dd8] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:06:30.814+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371240548]
+2026-12-26T17:06:30.814+05:30   DEBUG HPNetSDK [0x00005dd8] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:06:31.183+05:30   DEBUG HPNetSDK [0x00005dd8] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:06:31.183+05:30   DEBUG HPNetSDK [0x00005dd8] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:06:31.184+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:06:31.187+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:06:31.188+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:06:31.188+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:06:31.196+05:30   DEBUG HPNetSDK [0x00005dd8] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:06:31.196+05:30   DEBUG HPNetSDK [0x00005dd8] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:06:31.196+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:06:31.196+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:06:31.196+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:06:31.401+05:30   DEBUG HPNetSDK [0x00003f94] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1372, iClientHandle:0
+2026-12-26T17:06:31.401+05:30   DEBUG HPNetSDK [0x00003c2c] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":22152}
+],length[43]
+2026-12-26T17:06:31.448+05:30   INFO HPNetSDK [0x00005dd8] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[6]
+2026-12-26T17:06:31.448+05:30   DEBUG HPNetSDK [0x00005dd8] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:06:31.546+05:30   DEBUG HPNetSDK [0x00003bd8] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1388, iClientHandle:0
+2026-12-26T17:06:34.817+05:30   DEBUG HPNetSDK [0x00003c2c] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":22152,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:06:34.817+05:30   DEBUG HPNetSDK [0x00005dd8] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:06:41.956+05:30   DEBUG HPNetSDK [0x000041f8] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:06:47.917+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:06:47.977+05:30   DEBUG HPNetSDK [0x00003624] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:06:48.006+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:06:48.006+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:06:48.006+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:06:48.006+05:30   DEBUG HPNetSDK [0x00003624] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:06:48.009+05:30   ERROR HPNetSDK [0x00003624] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:06:48.451+05:30   DEBUG HPNetSDK [0x00003624] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:06:48.452+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:06:48.458+05:30   DEBUG HPNetSDK [0x00003624] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:06:48.458+05:30   ERROR HPNetSDK [0x00003624] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:06:48.799+05:30   DEBUG HPNetSDK [0x00003624] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:06:48.819+05:30   INFO HPNetSDK [0x00003624] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:06:48.827+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371258561]
+2026-12-26T17:06:48.827+05:30   DEBUG HPNetSDK [0x00003624] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:06:49.180+05:30   DEBUG HPNetSDK [0x00003624] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:06:49.180+05:30   DEBUG HPNetSDK [0x00003624] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:06:49.180+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:06:49.185+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:06:49.185+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:06:49.185+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:06:49.199+05:30   DEBUG HPNetSDK [0x00003624] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:06:49.199+05:30   DEBUG HPNetSDK [0x00003624] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:06:49.199+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:06:49.199+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:06:49.199+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:06:49.893+05:30   DEBUG HPNetSDK [0x00004260] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1308, iClientHandle:0
+2026-12-26T17:06:49.894+05:30   DEBUG HPNetSDK [0x0000145c] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":25316}
+],length[43]
+2026-12-26T17:06:49.908+05:30   INFO HPNetSDK [0x00003624] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[15]
+2026-12-26T17:06:49.909+05:30   DEBUG HPNetSDK [0x00003624] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:06:50.208+05:30   DEBUG HPNetSDK [0x000051bc] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1360, iClientHandle:0
+2026-12-26T17:06:53.140+05:30   DEBUG HPNetSDK [0x0000145c] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":25316,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:06:53.141+05:30   DEBUG HPNetSDK [0x00003624] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:06:57.593+05:30   DEBUG HPNetSDK [0x000011a4] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:07:03.151+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:07:03.171+05:30   DEBUG HPNetSDK [0x00003ae8] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:07:03.180+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:07:03.180+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:07:03.180+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:07:03.180+05:30   DEBUG HPNetSDK [0x00003ae8] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:07:03.181+05:30   ERROR HPNetSDK [0x00003ae8] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:07:03.611+05:30   DEBUG HPNetSDK [0x00003ae8] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:07:03.611+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:07:03.612+05:30   DEBUG HPNetSDK [0x00003ae8] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:07:03.612+05:30   ERROR HPNetSDK [0x00003ae8] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:07:03.958+05:30   DEBUG HPNetSDK [0x00003ae8] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:07:03.965+05:30   INFO HPNetSDK [0x00003ae8] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:07:03.970+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371273704]
+2026-12-26T17:07:03.970+05:30   DEBUG HPNetSDK [0x00003ae8] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:07:04.325+05:30   DEBUG HPNetSDK [0x00003ae8] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:07:04.325+05:30   DEBUG HPNetSDK [0x00003ae8] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:07:04.325+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:07:04.327+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:07:04.327+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:07:04.327+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:07:04.332+05:30   DEBUG HPNetSDK [0x00003ae8] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:07:04.332+05:30   DEBUG HPNetSDK [0x00003ae8] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:07:04.332+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:07:04.332+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:07:04.332+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:07:04.539+05:30   DEBUG HPNetSDK [0x00000630] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1288, iClientHandle:0
+2026-12-26T17:07:04.539+05:30   DEBUG HPNetSDK [0x00005b78] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":11164}
+],length[43]
+2026-12-26T17:07:04.585+05:30   INFO HPNetSDK [0x00003ae8] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[6]
+2026-12-26T17:07:04.585+05:30   DEBUG HPNetSDK [0x00003ae8] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:07:04.673+05:30   DEBUG HPNetSDK [0x000069b8] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1324, iClientHandle:0
+2026-12-26T17:07:07.628+05:30   DEBUG HPNetSDK [0x00005b78] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":11164,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:07:07.630+05:30   DEBUG HPNetSDK [0x00003ae8] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:07:10.900+05:30   DEBUG HPNetSDK [0x0000560c] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:07:16.770+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:07:16.837+05:30   DEBUG HPNetSDK [0x00003868] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:07:16.871+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:07:16.871+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:07:16.871+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:07:16.871+05:30   DEBUG HPNetSDK [0x00003868] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:07:16.872+05:30   ERROR HPNetSDK [0x00003868] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:07:17.325+05:30   DEBUG HPNetSDK [0x00003868] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:07:17.325+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:07:17.332+05:30   DEBUG HPNetSDK [0x00003868] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:07:17.333+05:30   ERROR HPNetSDK [0x00003868] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:07:17.691+05:30   DEBUG HPNetSDK [0x00003868] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:07:17.712+05:30   INFO HPNetSDK [0x00003868] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:07:17.718+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371287452]
+2026-12-26T17:07:17.718+05:30   DEBUG HPNetSDK [0x00003868] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:07:18.083+05:30   DEBUG HPNetSDK [0x00003868] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:07:18.084+05:30   DEBUG HPNetSDK [0x00003868] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:07:18.084+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:07:18.093+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:07:18.094+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:07:18.094+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:07:18.110+05:30   DEBUG HPNetSDK [0x00003868] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:07:18.110+05:30   DEBUG HPNetSDK [0x00003868] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:07:18.110+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:07:18.110+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:07:18.110+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:07:18.866+05:30   DEBUG HPNetSDK [0x00004f5c] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1388, iClientHandle:0
+2026-12-26T17:07:18.867+05:30   DEBUG HPNetSDK [0x00005514] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":22452}
+],length[43]
+2026-12-26T17:07:18.878+05:30   INFO HPNetSDK [0x00003868] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[16]
+2026-12-26T17:07:18.878+05:30   DEBUG HPNetSDK [0x00003868] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:07:19.138+05:30   DEBUG HPNetSDK [0x00004024] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1356, iClientHandle:0
+2026-12-26T17:07:22.086+05:30   DEBUG HPNetSDK [0x00005514] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":22452,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:07:22.087+05:30   DEBUG HPNetSDK [0x00003868] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:07:27.892+05:30   DEBUG HPNetSDK [0x00002814] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:07:33.680+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:07:33.723+05:30   DEBUG HPNetSDK [0x000011f0] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:07:33.746+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:07:33.746+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:07:33.746+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:07:33.746+05:30   DEBUG HPNetSDK [0x000011f0] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:07:33.747+05:30   ERROR HPNetSDK [0x000011f0] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:07:34.231+05:30   DEBUG HPNetSDK [0x000011f0] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:07:34.232+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:07:34.237+05:30   DEBUG HPNetSDK [0x000011f0] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:07:34.237+05:30   ERROR HPNetSDK [0x000011f0] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:07:34.599+05:30   DEBUG HPNetSDK [0x000011f0] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:07:34.612+05:30   INFO HPNetSDK [0x000011f0] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:07:34.618+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371304352]
+2026-12-26T17:07:34.618+05:30   DEBUG HPNetSDK [0x000011f0] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:07:34.957+05:30   DEBUG HPNetSDK [0x000011f0] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:07:34.957+05:30   DEBUG HPNetSDK [0x000011f0] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:07:34.957+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:07:34.961+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:07:34.961+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:07:34.961+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:07:34.973+05:30   DEBUG HPNetSDK [0x000011f0] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:07:34.973+05:30   DEBUG HPNetSDK [0x000011f0] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:07:34.973+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:07:34.973+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:07:34.973+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:07:35.491+05:30   DEBUG HPNetSDK [0x00001adc] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1380, iClientHandle:0
+2026-12-26T17:07:35.492+05:30   DEBUG HPNetSDK [0x000058c0] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":18644}
+],length[43]
+2026-12-26T17:07:35.530+05:30   INFO HPNetSDK [0x000011f0] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[12]
+2026-12-26T17:07:35.531+05:30   DEBUG HPNetSDK [0x000011f0] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:07:35.718+05:30   DEBUG HPNetSDK [0x00006384] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1392, iClientHandle:0
+2026-12-26T17:07:38.832+05:30   DEBUG HPNetSDK [0x000058c0] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":18644,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:07:38.832+05:30   DEBUG HPNetSDK [0x000011f0] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:07:39.613+05:30   DEBUG HPNetSDK [0x000048d8] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:07:45.505+05:30   DEBUG HPNetSDK [0x000048d8] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:07:51.785+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:07:51.915+05:30   DEBUG HPNetSDK [0x0000469c] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:07:51.991+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:07:51.991+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:07:51.991+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:07:51.991+05:30   DEBUG HPNetSDK [0x0000469c] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:07:51.993+05:30   ERROR HPNetSDK [0x0000469c] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:07:52.541+05:30   DEBUG HPNetSDK [0x0000469c] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:07:52.541+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:07:52.551+05:30   DEBUG HPNetSDK [0x0000469c] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:07:52.551+05:30   ERROR HPNetSDK [0x0000469c] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:07:52.932+05:30   DEBUG HPNetSDK [0x0000469c] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:07:52.949+05:30   INFO HPNetSDK [0x0000469c] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:07:52.956+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371322690]
+2026-12-26T17:07:52.956+05:30   DEBUG HPNetSDK [0x0000469c] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:07:53.356+05:30   DEBUG HPNetSDK [0x0000469c] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:07:53.357+05:30   DEBUG HPNetSDK [0x0000469c] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:07:53.357+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:07:53.365+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:07:53.366+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:07:53.366+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:07:53.410+05:30   DEBUG HPNetSDK [0x0000469c] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:07:53.410+05:30   DEBUG HPNetSDK [0x0000469c] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:07:53.411+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:07:53.411+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:07:53.411+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:07:54.204+05:30   DEBUG HPNetSDK [0x00001820] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1384, iClientHandle:0
+2026-12-26T17:07:54.208+05:30   DEBUG HPNetSDK [0x00000300] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":24736}
+],length[43]
+2026-12-26T17:07:54.240+05:30   INFO HPNetSDK [0x0000469c] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[17]
+2026-12-26T17:07:54.241+05:30   DEBUG HPNetSDK [0x0000469c] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:07:54.773+05:30   DEBUG HPNetSDK [0x000056e8] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1392, iClientHandle:0
+2026-12-26T17:07:58.216+05:30   DEBUG HPNetSDK [0x00000300] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":24736,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:07:58.217+05:30   DEBUG HPNetSDK [0x0000469c] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:08:03.721+05:30   DEBUG HPNetSDK [0x00005e20] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:08:09.304+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:08:09.325+05:30   DEBUG HPNetSDK [0x000032d0] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:08:09.336+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:08:09.336+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:08:09.336+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:08:09.336+05:30   DEBUG HPNetSDK [0x000032d0] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:08:09.336+05:30   ERROR HPNetSDK [0x000032d0] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:08:09.760+05:30   DEBUG HPNetSDK [0x000032d0] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:08:09.761+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:08:09.763+05:30   DEBUG HPNetSDK [0x000032d0] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:08:09.763+05:30   ERROR HPNetSDK [0x000032d0] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:08:10.194+05:30   DEBUG HPNetSDK [0x000032d0] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:08:10.202+05:30   INFO HPNetSDK [0x000032d0] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:08:10.208+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371339941]
+2026-12-26T17:08:10.208+05:30   DEBUG HPNetSDK [0x000032d0] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:08:10.562+05:30   DEBUG HPNetSDK [0x000032d0] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:08:10.562+05:30   DEBUG HPNetSDK [0x000032d0] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:08:10.562+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:08:10.564+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:08:10.564+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:08:10.564+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:08:10.570+05:30   DEBUG HPNetSDK [0x000032d0] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:08:10.570+05:30   DEBUG HPNetSDK [0x000032d0] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:08:10.570+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:08:10.570+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:08:10.570+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:08:10.993+05:30   DEBUG HPNetSDK [0x00002774] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1288, iClientHandle:0
+2026-12-26T17:08:10.994+05:30   DEBUG HPNetSDK [0x0000496c] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":15920}
+],length[43]
+2026-12-26T17:08:11.025+05:30   INFO HPNetSDK [0x000032d0] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[10]
+2026-12-26T17:08:11.025+05:30   DEBUG HPNetSDK [0x000032d0] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:08:11.143+05:30   DEBUG HPNetSDK [0x000023d8] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1312, iClientHandle:0
+2026-12-26T17:08:13.943+05:30   DEBUG HPNetSDK [0x0000496c] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":15920,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:08:13.943+05:30   DEBUG HPNetSDK [0x000032d0] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:08:19.681+05:30   DEBUG HPNetSDK [0x000010d0] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:08:25.713+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:08:25.781+05:30   DEBUG HPNetSDK [0x00002108] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:08:25.818+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:08:25.818+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:08:25.818+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:08:25.818+05:30   DEBUG HPNetSDK [0x00002108] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:08:25.820+05:30   ERROR HPNetSDK [0x00002108] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:08:26.350+05:30   DEBUG HPNetSDK [0x00002108] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:08:26.351+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:08:26.360+05:30   DEBUG HPNetSDK [0x00002108] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:08:26.360+05:30   ERROR HPNetSDK [0x00002108] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:08:26.701+05:30   DEBUG HPNetSDK [0x00002108] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:08:26.720+05:30   INFO HPNetSDK [0x00002108] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:08:26.726+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371356459]
+2026-12-26T17:08:26.726+05:30   DEBUG HPNetSDK [0x00002108] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:08:27.073+05:30   DEBUG HPNetSDK [0x00002108] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:08:27.074+05:30   DEBUG HPNetSDK [0x00002108] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:08:27.074+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:08:27.079+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:08:27.080+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:08:27.080+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:08:27.090+05:30   DEBUG HPNetSDK [0x00002108] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:08:27.090+05:30   DEBUG HPNetSDK [0x00002108] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:08:27.090+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:08:27.091+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:08:27.091+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:08:27.688+05:30   DEBUG HPNetSDK [0x00005cfc] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1304, iClientHandle:0
+2026-12-26T17:08:27.689+05:30   DEBUG HPNetSDK [0x00006498] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":24788}
+],length[43]
+2026-12-26T17:08:27.698+05:30   INFO HPNetSDK [0x00002108] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[13]
+2026-12-26T17:08:27.698+05:30   DEBUG HPNetSDK [0x00002108] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:08:27.912+05:30   DEBUG HPNetSDK [0x00003760] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1376, iClientHandle:0
+2026-12-26T17:08:31.020+05:30   DEBUG HPNetSDK [0x00006498] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":24788,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:08:31.021+05:30   DEBUG HPNetSDK [0x00002108] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:08:31.720+05:30   DEBUG HPNetSDK [0x00005008] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:08:42.616+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:08:42.784+05:30   DEBUG HPNetSDK [0x00002534] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:08:42.977+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:08:42.977+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:08:42.977+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:08:42.977+05:30   DEBUG HPNetSDK [0x00002534] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:08:42.979+05:30   ERROR HPNetSDK [0x00002534] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:08:43.465+05:30   DEBUG HPNetSDK [0x00002534] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:08:43.466+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:08:43.473+05:30   DEBUG HPNetSDK [0x00002534] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:08:43.474+05:30   ERROR HPNetSDK [0x00002534] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:08:43.819+05:30   DEBUG HPNetSDK [0x00002534] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:08:43.849+05:30   INFO HPNetSDK [0x00002534] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:08:43.854+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371373588]
+2026-12-26T17:08:43.854+05:30   DEBUG HPNetSDK [0x00002534] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:08:44.711+05:30   DEBUG HPNetSDK [0x00002534] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:08:44.711+05:30   DEBUG HPNetSDK [0x00002534] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:08:44.711+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:08:44.723+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:08:44.724+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:08:44.724+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:08:44.778+05:30   DEBUG HPNetSDK [0x00002534] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:08:44.778+05:30   DEBUG HPNetSDK [0x00002534] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:08:44.778+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:08:44.778+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:08:44.778+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:08:46.070+05:30   DEBUG HPNetSDK [0x00005bf8] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1356, iClientHandle:0
+2026-12-26T17:08:46.073+05:30   DEBUG HPNetSDK [0x00006240] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":15676}
+],length[43]
+2026-12-26T17:08:46.103+05:30   INFO HPNetSDK [0x00002534] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[25]
+2026-12-26T17:08:46.104+05:30   DEBUG HPNetSDK [0x00002534] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:08:46.609+05:30   DEBUG HPNetSDK [0x000055a0] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1396, iClientHandle:0
+2026-12-26T17:08:50.060+05:30   DEBUG HPNetSDK [0x00006240] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":15676,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:08:50.061+05:30   DEBUG HPNetSDK [0x00002534] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:09:00.315+05:30   DEBUG HPNetSDK [0x000052d8] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:09:06.186+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:09:06.245+05:30   DEBUG HPNetSDK [0x00002e50] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:09:06.288+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:09:06.288+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:09:06.288+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:09:06.288+05:30   DEBUG HPNetSDK [0x00002e50] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:09:06.290+05:30   ERROR HPNetSDK [0x00002e50] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:09:06.822+05:30   DEBUG HPNetSDK [0x00002e50] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:09:06.822+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:09:06.874+05:30   DEBUG HPNetSDK [0x00002e50] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:09:06.874+05:30   ERROR HPNetSDK [0x00002e50] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:09:07.406+05:30   DEBUG HPNetSDK [0x00002e50] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:09:07.457+05:30   INFO HPNetSDK [0x00002e50] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:09:07.636+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371397370]
+2026-12-26T17:09:07.636+05:30   DEBUG HPNetSDK [0x00002e50] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:09:08.193+05:30   DEBUG HPNetSDK [0x00002e50] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:09:08.193+05:30   DEBUG HPNetSDK [0x00002e50] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:09:08.194+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:09:08.249+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:09:08.251+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:09:08.251+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:09:08.409+05:30   DEBUG HPNetSDK [0x00002e50] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:09:08.409+05:30   DEBUG HPNetSDK [0x00002e50] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:09:08.409+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:09:08.409+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:09:08.409+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:09:10.928+05:30   DEBUG HPNetSDK [0x00006550] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1332, iClientHandle:0
+2026-12-26T17:09:10.942+05:30   DEBUG HPNetSDK [0x00002920] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":1188}
+],length[42]
+2026-12-26T17:09:11.021+05:30   INFO HPNetSDK [0x00002e50] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[38]
+2026-12-26T17:09:11.022+05:30   DEBUG HPNetSDK [0x00002e50] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:09:11.689+05:30   DEBUG HPNetSDK [0x00003014] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1336, iClientHandle:0
+2026-12-26T17:09:15.036+05:30   DEBUG HPNetSDK [0x00002920] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":1188,"uuid":"PREVIEW_1"}
+],length[123]
+2026-12-26T17:09:15.037+05:30   DEBUG HPNetSDK [0x00002e50] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:09:18.442+05:30   DEBUG HPNetSDK [0x0000227c] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:09:24.146+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:09:24.170+05:30   DEBUG HPNetSDK [0x00006b78] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:09:24.182+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:09:24.183+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:09:24.183+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:09:24.183+05:30   DEBUG HPNetSDK [0x00006b78] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:09:24.183+05:30   ERROR HPNetSDK [0x00006b78] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:09:24.610+05:30   DEBUG HPNetSDK [0x00006b78] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:09:24.610+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:09:24.613+05:30   DEBUG HPNetSDK [0x00006b78] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:09:24.614+05:30   ERROR HPNetSDK [0x00006b78] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:09:24.943+05:30   DEBUG HPNetSDK [0x00006b78] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:09:24.950+05:30   INFO HPNetSDK [0x00006b78] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:09:24.956+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371414690]
+2026-12-26T17:09:24.956+05:30   DEBUG HPNetSDK [0x00006b78] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:09:25.293+05:30   DEBUG HPNetSDK [0x00006b78] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:09:25.294+05:30   DEBUG HPNetSDK [0x00006b78] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:09:25.294+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:09:25.295+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:09:25.296+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:09:25.296+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:09:25.301+05:30   DEBUG HPNetSDK [0x00006b78] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:09:25.301+05:30   DEBUG HPNetSDK [0x00006b78] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:09:25.301+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:09:25.301+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:09:25.301+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:09:25.683+05:30   DEBUG HPNetSDK [0x00003778] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1304, iClientHandle:0
+2026-12-26T17:09:25.683+05:30   DEBUG HPNetSDK [0x0000055c] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":15600}
+],length[43]
+2026-12-26T17:09:25.707+05:30   INFO HPNetSDK [0x00006b78] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[9]
+2026-12-26T17:09:25.707+05:30   DEBUG HPNetSDK [0x00006b78] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:09:25.811+05:30   DEBUG HPNetSDK [0x00001c54] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1368, iClientHandle:0
+2026-12-26T17:09:28.731+05:30   DEBUG HPNetSDK [0x0000055c] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":15600,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:09:28.732+05:30   DEBUG HPNetSDK [0x00006b78] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:09:31.442+05:30   DEBUG HPNetSDK [0x000065a0] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:09:37.431+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:09:37.524+05:30   DEBUG HPNetSDK [0x0000481c] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:09:37.638+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:09:37.642+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:09:37.642+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:09:37.642+05:30   DEBUG HPNetSDK [0x0000481c] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:09:37.644+05:30   ERROR HPNetSDK [0x0000481c] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:09:38.251+05:30   DEBUG HPNetSDK [0x0000481c] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:09:38.252+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:09:38.262+05:30   DEBUG HPNetSDK [0x0000481c] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:09:38.262+05:30   ERROR HPNetSDK [0x0000481c] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:09:38.700+05:30   DEBUG HPNetSDK [0x0000481c] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:09:38.721+05:30   INFO HPNetSDK [0x0000481c] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:09:38.740+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371428474]
+2026-12-26T17:09:38.740+05:30   DEBUG HPNetSDK [0x0000481c] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:09:39.108+05:30   DEBUG HPNetSDK [0x0000481c] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:09:39.108+05:30   DEBUG HPNetSDK [0x0000481c] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:09:39.108+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:09:39.111+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:09:39.112+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:09:39.112+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:09:39.123+05:30   DEBUG HPNetSDK [0x0000481c] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:09:39.123+05:30   DEBUG HPNetSDK [0x0000481c] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:09:39.123+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:09:39.123+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:09:39.123+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:09:39.741+05:30   DEBUG HPNetSDK [0x00005cb8] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1348, iClientHandle:0
+2026-12-26T17:09:39.742+05:30   DEBUG HPNetSDK [0x000064f4] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":18856}
+],length[43]
+2026-12-26T17:09:39.743+05:30   INFO HPNetSDK [0x0000481c] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[11]
+2026-12-26T17:09:39.743+05:30   DEBUG HPNetSDK [0x0000481c] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:09:39.976+05:30   DEBUG HPNetSDK [0x00001a24] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1380, iClientHandle:0
+2026-12-26T17:09:43.925+05:30   DEBUG HPNetSDK [0x000064f4] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":18856,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:09:43.926+05:30   DEBUG HPNetSDK [0x0000481c] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:09:54.326+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:09:54.427+05:30   DEBUG HPNetSDK [0x00002680] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:09:54.619+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:09:54.619+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:09:54.619+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:09:54.620+05:30   DEBUG HPNetSDK [0x00002680] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:09:54.622+05:30   ERROR HPNetSDK [0x00002680] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:09:55.104+05:30   DEBUG HPNetSDK [0x00002680] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:09:55.105+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:09:55.111+05:30   DEBUG HPNetSDK [0x00002680] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:09:55.111+05:30   ERROR HPNetSDK [0x00002680] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:09:55.624+05:30   DEBUG HPNetSDK [0x00002680] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:09:55.657+05:30   INFO HPNetSDK [0x00002680] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:09:55.664+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371445398]
+2026-12-26T17:09:55.664+05:30   DEBUG HPNetSDK [0x00002680] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:09:56.036+05:30   DEBUG HPNetSDK [0x00002680] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:09:56.037+05:30   DEBUG HPNetSDK [0x00002680] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:09:56.038+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:09:56.047+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:09:56.048+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:09:56.048+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:09:56.076+05:30   DEBUG HPNetSDK [0x00002680] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:09:56.076+05:30   DEBUG HPNetSDK [0x00002680] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:09:56.076+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:09:56.076+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:09:56.076+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:09:58.040+05:30   DEBUG HPNetSDK [0x00000e6c] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1424, iClientHandle:0
+2026-12-26T17:09:58.045+05:30   DEBUG HPNetSDK [0x00006b54] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":19464}
+],length[43]
+2026-12-26T17:09:58.070+05:30   INFO HPNetSDK [0x00002680] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[32]
+2026-12-26T17:09:58.071+05:30   DEBUG HPNetSDK [0x00002680] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:09:58.462+05:30   DEBUG HPNetSDK [0x000068a0] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1432, iClientHandle:0
+2026-12-26T17:10:01.441+05:30   DEBUG HPNetSDK [0x00006b54] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":19464,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:10:01.442+05:30   DEBUG HPNetSDK [0x00002680] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:10:10.517+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:10:10.541+05:30   DEBUG HPNetSDK [0x00002fd0] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:10:10.551+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:10:10.551+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:10:10.551+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:10:10.551+05:30   DEBUG HPNetSDK [0x00002fd0] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:10:10.552+05:30   ERROR HPNetSDK [0x00002fd0] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:10:10.957+05:30   DEBUG HPNetSDK [0x00002fd0] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:10:10.957+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:10:10.960+05:30   DEBUG HPNetSDK [0x00002fd0] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:10:10.960+05:30   ERROR HPNetSDK [0x00002fd0] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:10:11.311+05:30   DEBUG HPNetSDK [0x00002fd0] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:10:11.318+05:30   INFO HPNetSDK [0x00002fd0] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:10:11.324+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371461058]
+2026-12-26T17:10:11.324+05:30   DEBUG HPNetSDK [0x00002fd0] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:10:11.737+05:30   DEBUG HPNetSDK [0x00002fd0] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:10:11.737+05:30   DEBUG HPNetSDK [0x00002fd0] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:10:11.737+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:10:11.741+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:10:11.742+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:10:11.742+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:10:11.751+05:30   DEBUG HPNetSDK [0x00002fd0] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:10:11.751+05:30   DEBUG HPNetSDK [0x00002fd0] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:10:11.751+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:10:11.751+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:10:11.751+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:10:11.948+05:30   DEBUG HPNetSDK [0x00003e48] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1284, iClientHandle:0
+2026-12-26T17:10:11.948+05:30   DEBUG HPNetSDK [0x00006088] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":15492}
+],length[43]
+2026-12-26T17:10:11.953+05:30   INFO HPNetSDK [0x00002fd0] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[5]
+2026-12-26T17:10:11.953+05:30   DEBUG HPNetSDK [0x00002fd0] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:10:12.032+05:30   DEBUG HPNetSDK [0x00000e30] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1324, iClientHandle:0
+2026-12-26T17:10:14.919+05:30   DEBUG HPNetSDK [0x00006088] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":15492,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:10:14.919+05:30   DEBUG HPNetSDK [0x00002fd0] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:10:17.441+05:30   DEBUG HPNetSDK [0x0000292c] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:10:23.075+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:10:23.113+05:30   DEBUG HPNetSDK [0x000045d8] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:10:23.130+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:10:23.130+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:10:23.130+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:10:23.130+05:30   DEBUG HPNetSDK [0x000045d8] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:10:23.131+05:30   ERROR HPNetSDK [0x000045d8] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:10:23.619+05:30   DEBUG HPNetSDK [0x000045d8] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:10:23.619+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:10:23.629+05:30   DEBUG HPNetSDK [0x000045d8] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:10:23.629+05:30   ERROR HPNetSDK [0x000045d8] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:10:24.077+05:30   DEBUG HPNetSDK [0x000045d8] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:10:24.087+05:30   INFO HPNetSDK [0x000045d8] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:10:24.093+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371473827]
+2026-12-26T17:10:24.093+05:30   DEBUG HPNetSDK [0x000045d8] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:10:24.447+05:30   DEBUG HPNetSDK [0x000045d8] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:10:24.447+05:30   DEBUG HPNetSDK [0x000045d8] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:10:24.447+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:10:24.450+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:10:24.450+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:10:24.450+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:10:24.459+05:30   DEBUG HPNetSDK [0x000045d8] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:10:24.459+05:30   DEBUG HPNetSDK [0x000045d8] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:10:24.459+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:10:24.459+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:10:24.459+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:10:24.753+05:30   DEBUG HPNetSDK [0x00005bf4] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1392, iClientHandle:0
+2026-12-26T17:10:24.754+05:30   DEBUG HPNetSDK [0x00002704] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":27380}
+],length[43]
+2026-12-26T17:10:24.763+05:30   INFO HPNetSDK [0x000045d8] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[7]
+2026-12-26T17:10:24.763+05:30   DEBUG HPNetSDK [0x000045d8] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:10:24.876+05:30   DEBUG HPNetSDK [0x00004930] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1360, iClientHandle:0
+2026-12-26T17:10:27.694+05:30   DEBUG HPNetSDK [0x00002704] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":27380,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:10:27.695+05:30   DEBUG HPNetSDK [0x000045d8] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:10:29.845+05:30   DEBUG HPNetSDK [0x0000356c] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
+2026-12-26T17:10:35.359+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CGlobalMgr::initAllResource(216)] Start to init resources!
+2026-12-26T17:10:35.379+05:30   DEBUG HPNetSDK [0x0000605c] [HPNetSDK::CLocalConfig::loadFile(80)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:10:35.390+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=0,IPv4=192.168.56.1]GetLocalIP.
+2026-12-26T17:10:35.390+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=1,IPv4=100.102.244.13]GetLocalIP.
+2026-12-26T17:10:35.390+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CLocalConfig::getAdapterInfo(742)] [No.=2,IPv4=192.168.1.106]GetLocalIP.
+2026-12-26T17:10:35.390+05:30   DEBUG HPNetSDK [0x0000605c] [HPNetSDK::CLocalConfig::init(53)] m_strIpAll[192.168.56.1;100.102.244.13;192.168.1.106]
+2026-12-26T17:10:35.390+05:30   ERROR HPNetSDK [0x0000605c] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:10:35.811+05:30   DEBUG HPNetSDK [0x0000605c] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:10:35.811+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CGlobalMgr::init(106)] Init success!Version : V1.5.0.2Build20251119
+2026-12-26T17:10:35.813+05:30   DEBUG HPNetSDK [0x0000605c] [HPNetSDK::CLocalConfig::setPlatformParam(451)] m_struPlatform.struHikProConnect.szAddr:[https://apiiind.hik-partner.com].
+2026-12-26T17:10:35.814+05:30   ERROR HPNetSDK [0x0000605c] [HPNetSDK::CAuthMgr::getConfluentToken(94)] getConfluentToken failed. m_szToken empty. Refresh confluent token
+2026-12-26T17:10:36.148+05:30   DEBUG HPNetSDK [0x0000605c] [HPNetSDK::CHProConnectPto::parseOpenAPIToken(1110)] Param OpenplatformToken token and expireTime succeed.
+2026-12-26T17:10:36.154+05:30   INFO HPNetSDK [0x0000605c] [HPNet_StartRealPlay(453)] HPNet_StartRealPlay, dev: [L52242588], channel: [2]
+2026-12-26T17:10:36.160+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CStreamMgrBase::checkStartInternal(33)] time[371485894]
+2026-12-26T17:10:36.160+05:30   DEBUG HPNetSDK [0x0000605c] [HPNetSDK::CPreviewServer::startRealPlay(149)] start preview, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:10:36.515+05:30   DEBUG HPNetSDK [0x0000605c] [HPNetSDK::CHProConnectPto::sendPassThroughReq(1708)] sendReq success!
+2026-12-26T17:10:36.515+05:30   DEBUG HPNetSDK [0x0000605c] [HPNetSDK::CHProConnectPto::parseEzvizAccessToken(1435)] Param HikProConnect EZVIZ_AUTH_INFO succeed.
+2026-12-26T17:10:36.515+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CHProConnectPto::getEzvizAccessToken(379)] parseEzvizAccessToken success.
+2026-12-26T17:10:36.517+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CProcessMgr::init(240)] listen cmd port[24444]succ
+2026-12-26T17:10:36.518+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CProcessMgr::init(265)] listen data port[24445]succ
+2026-12-26T17:10:36.518+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CStreamSessionBase::sendStartCmd(173)] start create new Process,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:10:36.522+05:30   DEBUG HPNetSDK [0x0000605c] [HPNetSDK::CProcessSession::createProcess(94)] create process succ hpid[0], cmd line:AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;
+2026-12-26T17:10:36.522+05:30   DEBUG HPNetSDK [0x0000605c] [HPNetSDK::CProcessMgr::createProcess(347)] process number is [1].
+2026-12-26T17:10:36.522+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CStreamSessionBase::sendStartCmd(185)] create new Process success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:10:36.522+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CProcessSession::addBusSession(118)] add session,Hpid[0],uid[PREVIEW_1],bus session num[1]
+2026-12-26T17:10:36.522+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CStreamSessionBase::sendStartCmd(190)] add BusSession success, HPid=0,handle[1],serial[L52242588],channel[2]
+2026-12-26T17:10:36.767+05:30   DEBUG HPNetSDK [0x00000fac] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1368, iClientHandle:0
+2026-12-26T17:10:36.768+05:30   DEBUG HPNetSDK [0x000065bc] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"hpid":0,"method":"register","pid":14128}
+],length[43]
+2026-12-26T17:10:36.774+05:30   INFO HPNetSDK [0x0000605c] [HPNetSDK::CStreamSessionBase::sendStartCmd(210)] send start cmd, Hpid[0],is ready[1],handle[1],serial[L52242588],channel[2],count[6]
+2026-12-26T17:10:36.775+05:30   DEBUG HPNetSDK [0x0000605c] [HPNetSDK::CPreviewServer::startRealPlay(177)] wait start preview result, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:10:36.868+05:30   DEBUG HPNetSDK [0x000027f8] [CTransServerLinkTCP::ListenProcess(415)] accept socket, sock=1204, iClientHandle:0
+2026-12-26T17:10:40.677+05:30   DEBUG HPNetSDK [0x000065bc] [HPNetSDK::CProcessMgr::CmdCallBack(26)] recv cmd [{"code":0,"hpid":0,"method":"cmdRet","params":{"data":{"handle":1},"subCmd":"startPreview"},"pid":14128,"uuid":"PREVIEW_1"}
+],length[124]
+2026-12-26T17:10:40.677+05:30   DEBUG HPNetSDK [0x0000605c] [HPNetSDK::CPreviewServer::startRealPlay(185)] start preview success, Handle[1], serialNo[L52242588], channel[2]
+2026-12-26T17:10:41.154+05:30   DEBUG HPNetSDK [0x00006b84] [HPNetSDK::CStreamControl::checkStreamTime(476)] continue!
