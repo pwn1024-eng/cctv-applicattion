@@ -6,7 +6,7 @@ This is the supported production deployment for a single Ubuntu host: Docker Com
 
 - Ubuntu Server 22.04 or 24.04, a static public IP, and a DNS `A` record for a domain pointing to that IP. Use a VPN instead of exposing an installation to the public Internet if it is for private/LAN use.
 - Docker Engine with the Compose v2 plugin, Git, and OpenSSL. The server must be able to reach the camera/NVR networks (normally through a site-to-site or client VPN); cameras do not need to be Internet-accessible.
-- Allow inbound TCP 81 and 443 and UDP 8189 in the host/cloud firewall. The proxy's host HTTP port defaults to 81 (`HTTP_PORT` in `.env`) and HTTPS uses 443; UDP 8189 carries WebRTC. Do not expose PostgreSQL, the API, or MediaMTX's control/API ports. RTMP/RTSP/SRT push-ingest ports are not published by default.
+- Allow inbound TCP 81 and UDP 8189 in the host/cloud firewall for the default HTTP deployment; UDP 8189 carries WebRTC. HTTPS is optional and requires host TCP 443 to be available. Do not expose PostgreSQL, the API, or MediaMTX's control/API ports. RTMP/RTSP/SRT push-ingest ports are not published by default.
 - Size CPU, memory, and storage for the number and codecs of cameras. H.265/MJPEG conversion is CPU-heavy. Recording staging and local recording storage can grow significantly; plan disk capacity and off-host backups.
 
 ## Install Docker (Ubuntu)
@@ -54,7 +54,7 @@ SINGLE_USER_MODE=true
 
 `PUBLIC_HOST` must be the public DNS name browsers use for WebRTC ICE. `SITE_ADDRESS` must be the same domain for Caddy automatic HTTPS. `COOKIE_SECURE=true` is required over HTTPS. `SINGLE_USER_MODE=true` continuously enforces one administrator account; set it to `false` if the application needs additional users. Keep the bootstrap email/password stable while single-user mode is on because they are applied on every start. Avoid shell-special characters in the password if entering it directly in dotenv format; use a password manager and carefully quote/escape dotenv values as needed.
 
-Check the fully merged configuration, then build and start:
+For a temporary HTTP-only run, set `SITE_ADDRESS=:80` and `COOKIE_SECURE=false` in `.env` (keep `HTTP_PORT=81`). Check the configuration, then build and start:
 
 ```bash
 docker compose config -q
@@ -74,7 +74,7 @@ docker compose config -q
 docker compose up -d --build
 ```
 
-Open `https://cctv.example.com` (or `http://<server-ip>:81` for an HTTP-only setup), sign in with the configured admin, then create a site/company and explicitly allow only the camera network CIDRs it needs. For an isolated Docker test with the simulated DVR, use `docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build`; do not use that simulator in a real deployment.
+Open `http://<server-ip>:81`, sign in with the configured admin, then create a site/company and explicitly allow only the camera network CIDRs it needs. To enable HTTPS later when host port 443 is available, set `SITE_ADDRESS` to the DNS name, set `COOKIE_SECURE=true`, and start with `docker compose -f docker-compose.yml -f docker-compose.https.yml up -d --build`. Keep using both `-f` files for later Compose operations. For an isolated Docker test with the simulated DVR, use `docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build`; do not use that simulator in a real deployment.
 
 ## Firewall example
 
@@ -83,11 +83,12 @@ Docker-published ports can bypass some UFW policies depending on the Docker/UFW 
 ```bash
 sudo ufw allow OpenSSH
 sudo ufw allow 81/tcp
-sudo ufw allow 443/tcp
 sudo ufw allow 8189/udp
 sudo ufw enable
 sudo ufw status verbose
 ```
+
+When enabling HTTPS with the optional override, also allow TCP 443: `sudo ufw allow 443/tcp`.
 
 If you use push cameras, open the relevant inbound ports at the provider firewall and start the optional push override (it publishes RTMP 1935/TCP, RTSP 8554/TCP, and SRT 8890/UDP):
 

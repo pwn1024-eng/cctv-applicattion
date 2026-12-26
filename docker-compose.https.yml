@@ -1,0 +1,6 @@
+# Optional HTTPS listener. Use this only when host TCP 443 is available.
+# docker compose -f docker-compose.yml -f docker-compose.https.yml up -d --build
+services:
+  proxy:
+    ports:
+      - "443:443"

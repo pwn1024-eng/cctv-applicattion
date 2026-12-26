@@ -37,7 +37,7 @@ For a production Ubuntu server, follow [docs/DEPLOY_UBUNTU.md](docs/DEPLOY_UBUNT
 ```
 scripts/gen-secrets.ps1          # or scripts/gen-secrets.sh  -> ./secrets/*
 copy .env.example .env           # set BOOTSTRAP_ADMIN_PASSWORD (required), PUBLIC_HOST
-docker compose up --build        # http://localhost:81 (HTTP_PORT in .env; HTTPS uses port 443)
+docker compose up --build        # http://localhost:81 (HTTP_PORT in .env; HTTPS is an optional override)
 ```
 
 With the simulated 4-channel recorder (no hardware needed):
@@ -57,7 +57,7 @@ docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
    (layouts, patrol, favourites, snapshots), open a camera for the main stream with zoom. Ctrl+K jumps to
    any company or camera.
 
-For real HTTPS set `SITE_ADDRESS=your.domain` and `COOKIE_SECURE=true`, and set `PUBLIC_HOST`
+For real HTTPS set `SITE_ADDRESS=your.domain` and `COOKIE_SECURE=true`, add `docker-compose.https.yml` to the Compose command, and set `PUBLIC_HOST`
 to the address browsers use (WebRTC media goes to UDP 8189 on that host).
 
 ## Run locally without Docker (API + UI only)
