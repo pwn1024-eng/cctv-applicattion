@@ -1,0 +1,7 @@
+.venv
+tests
+__pycache__
+*.db
+.env
+.dev-secrets.json
+.pytest_cache

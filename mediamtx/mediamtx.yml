@@ -1,0 +1,48 @@
+# MediaMTX media gateway. Camera paths are NOT listed here: the backend creates
+# them on demand through the control API, so no credential is ever written to disk.
+logLevel: info
+
+# Control API: reachable only on the internal Docker network (port is not published).
+api: yes
+apiAddress: :9997
+
+# Every read/publish is authorised by the backend (short-lived playback tokens).
+authMethod: http
+authHTTPAddress: http://backend:9000/internal/media/auth
+authHTTPExclude:
+  - action: api
+  - action: metrics
+  - action: pprof
+
+# Ingest: on-demand FFmpeg transcodes publish over loopback, and push cameras publish from outside
+# over RTSP (8554), RTMP (1935) or SRT (8890). The auth hook accepts a remote publish only on a push
+# camera's own path and with that camera's stream key.
+rtsp: yes
+rtspAddress: :8554
+rtmp: yes
+rtmpAddress: :1935
+srt: yes
+srtAddress: :8890
+
+hls: yes
+hlsAddress: :8888
+hlsVariant: lowLatency
+
+webrtc: yes
+webrtcAddress: :8889
+webrtcLocalUDPAddress: :8189
+# webrtcAdditionalHosts is set from PUBLIC_HOST via MTX_WEBRTCADDITIONALHOSTS in docker-compose.yml.
+# For viewers behind strict NAT add a TURN server under webrtcICEServers2.
+# clientOnly: the STUN server is offered to browsers only. The gateway itself does not ask it for its public address
+# before answering a viewer (that added 3 to 5 seconds to every camera that was opened); its address for remote
+# viewers is PUBLIC_HOST above.
+webrtcICEServers2:
+  - url: stun:stun.l.google.com:19302
+    clientOnly: yes
+
+# Pull cameras get their path from the backend at view time. A push camera may connect at any
+# moment (also right after a gateway restart), so its path name is accepted here; who may publish
+# to it is still decided by the auth hook.
+paths:
+  "~^cam_[0-9a-f]{32}_main$":
+    source: publisher

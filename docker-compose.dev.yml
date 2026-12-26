@@ -1,0 +1,11 @@
+# Simulated 4-channel DVR (FFmpeg test patterns) so the POC needs no hardware:
+#   docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+# Then add a recorder in the UI:  host "sim", port 8554, user "viewer", password "viewer123",
+# vendor hint "simulator". The site's allowed networks must include DEVICES_SUBNET (default: 172.28.0.0/24).
+services:
+  sim:
+    image: bluenviron/mediamtx:1.11.3-ffmpeg
+    volumes:
+      - ./simulator/mediamtx.yml:/mediamtx.yml:ro
+    networks: [devices]
+    restart: unless-stopped

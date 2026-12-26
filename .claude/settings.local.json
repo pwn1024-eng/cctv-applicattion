@@ -1,0 +1,72 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"c:/Users/Divakar Muthu LT-078/.vscode/extensions/claude-chat-changes.claude-chat-changes-0.1.11/hooks/claude-chat-changes-hook.js\" 30e2b683",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"c:/Users/Divakar Muthu LT-078/.vscode/extensions/claude-chat-changes.claude-chat-changes-0.1.11/hooks/claude-chat-changes-hook.js\" 30e2b683",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"c:/Users/Divakar Muthu LT-078/.vscode/extensions/claude-chat-changes.claude-chat-changes-0.1.11/hooks/claude-chat-changes-hook.js\" 30e2b683",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"c:/Users/Divakar Muthu LT-078/.vscode/extensions/claude-chat-changes.claude-chat-changes-0.1.11/hooks/claude-chat-changes-hook.js\" 30e2b683",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"c:/Users/Divakar Muthu LT-078/.vscode/extensions/claude-chat-changes.claude-chat-changes-0.1.11/hooks/claude-chat-changes-hook.js\" 30e2b683",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"c:/Users/Divakar Muthu LT-078/.vscode/extensions/claude-chat-changes.claude-chat-changes-0.1.11/hooks/claude-chat-changes-hook.js\" 30e2b683",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

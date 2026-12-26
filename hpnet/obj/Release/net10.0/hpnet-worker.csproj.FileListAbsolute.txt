@@ -1,0 +1,19 @@
+D:\cctv-platform\hpnet-worker\bin\Release\net10.0\hpnet-worker.exe
+D:\cctv-platform\hpnet-worker\bin\Release\net10.0\hpnet-worker.deps.json
+D:\cctv-platform\hpnet-worker\bin\Release\net10.0\hpnet-worker.runtimeconfig.json
+D:\cctv-platform\hpnet-worker\bin\Release\net10.0\hpnet-worker.dll
+D:\cctv-platform\hpnet-worker\bin\Release\net10.0\hpnet-worker.pdb
+D:\cctv-platform\hpnet-worker\obj\Release\net10.0\hpnet-worker.GeneratedMSBuildEditorConfig.editorconfig
+D:\cctv-platform\hpnet-worker\obj\Release\net10.0\hpnet-worker.AssemblyInfoInputs.cache
+D:\cctv-platform\hpnet-worker\obj\Release\net10.0\hpnet-worker.AssemblyInfo.cs
+D:\cctv-platform\hpnet-worker\obj\Release\net10.0\hpnet-worker.csproj.CoreCompileInputs.cache
+D:\cctv-platform\hpnet-worker\obj\Release\net10.0\hpnet-worker.dll
+D:\cctv-platform\hpnet-worker\obj\Release\net10.0\refint\hpnet-worker.dll
+D:\cctv-platform\hpnet-worker\obj\Release\net10.0\hpnet-worker.pdb
+D:\cctv-platform\hpnet-worker\obj\Release\net10.0\hpnet-worker.genruntimeconfig.cache
+D:\cctv-platform\hpnet-worker\obj\Release\net10.0\ref\hpnet-worker.dll
+C:\Users\Divakar Muthu LT-078\AppData\Local\Temp\claude\s\568372195092\scratchpad\worker\hpnet-worker.exe
+C:\Users\Divakar Muthu LT-078\AppData\Local\Temp\claude\s\568372195092\scratchpad\worker\hpnet-worker.deps.json
+C:\Users\Divakar Muthu LT-078\AppData\Local\Temp\claude\s\568372195092\scratchpad\worker\hpnet-worker.runtimeconfig.json
+C:\Users\Divakar Muthu LT-078\AppData\Local\Temp\claude\s\568372195092\scratchpad\worker\hpnet-worker.dll
+C:\Users\Divakar Muthu LT-078\AppData\Local\Temp\claude\s\568372195092\scratchpad\worker\hpnet-worker.pdb

@@ -1,0 +1,109 @@
+# Data-driven RTSP URL patterns. Add a local/OEM brand by adding an entry here
+# (or another *.yaml file in this folder) - no code change needed.
+#
+# Placeholders: {host} {port} {ch}   (credentials are injected by the backend,
+# never written in a profile). Patterns without {ch} describe a single camera.
+# "vendors" lets the wizard's vendor hint try a matching pattern first.
+# "brands" (vendor name -> display name) lists the entry in the wizard's brand picker.
+#
+# Optional recorded playback from the device's own storage:
+#   playback       RTSP URL with {start} / {end}; a camera whose main stream matches "main" can use it
+#   playback_time  strftime format of {start} / {end}
+#   playback_utc   true: send UTC; default: the wall-clock time the user picked (the recorder's own clock)
+
+- id: generic_dvr_pattern_a
+  vendors: [hikvision, hik, hilook]
+  brands: {hikvision: Hikvision}
+  main: "rtsp://{host}:{port}/Streaming/Channels/{ch}01"
+  sub:  "rtsp://{host}:{port}/Streaming/Channels/{ch}02"
+  playback: "rtsp://{host}:{port}/Streaming/tracks/{ch}01?starttime={start}&endtime={end}"
+  playback_time: "%Y%m%dT%H%M%SZ"
+
+- id: generic_dvr_pattern_b
+  vendors: [dahua, amcrest, cpplus, cp plus]
+  brands: {dahua: Dahua, cpplus: CP Plus}
+  main: "rtsp://{host}:{port}/cam/realmonitor?channel={ch}&subtype=0"
+  sub:  "rtsp://{host}:{port}/cam/realmonitor?channel={ch}&subtype=1"
+  playback: "rtsp://{host}:{port}/cam/playback?channel={ch}&subtype=0&starttime={start}&endtime={end}"
+  playback_time: "%Y_%m_%d_%H_%M_%S"
+
+- id: generic_dvr_pattern_c
+  vendors: [hikvision_legacy]
+  main: "rtsp://{host}:{port}/h264/ch{ch}/main/av_stream"
+  sub:  "rtsp://{host}:{port}/h264/ch{ch}/sub/av_stream"
+
+- id: wifi_camera_stream12
+  vendors: [tapo, tp-link, tplink]
+  brands: {tapo: TP-Link Tapo}
+  main: "rtsp://{host}:{port}/stream1"
+  sub:  "rtsp://{host}:{port}/stream2"
+
+- id: xm_style
+  vendors: [xiongmai, xm]
+  main: "rtsp://{host}:{port}/user={user_q}_password={pass_q}_channel={ch}_stream=0.sdp"
+  sub:  "rtsp://{host}:{port}/user={user_q}_password={pass_q}_channel={ch}_stream=1.sdp"
+  disabled: true   # credentials-in-path devices are not supported: they would leak into stored templates
+
+- id: simulator
+  vendors: [simulator]
+  main: "rtsp://{host}:{port}/ch{ch}_main"
+  sub:  "rtsp://{host}:{port}/ch{ch}_sub"
+  playback: "rtsp://{host}:{port}/playback_ch{ch}_sub?start={start}"   # see simulator/mediamtx.yml
+  playback_time: "%Y-%m-%dT%H%%3A%M%%3A%SZ"   # RFC 3339 with the colons URL-encoded
+  playback_utc: true
+
+# ---- additional brands (tried first when the wizard's brand / vendor hint names them) ----
+
+- id: uniview_unicast
+  vendors: [uniview, unv]
+  brands: {uniview: Uniview}
+  main: "rtsp://{host}:{port}/unicast/c{ch}/s0/live"
+  sub:  "rtsp://{host}:{port}/unicast/c{ch}/s1/live"
+
+- id: axis_media
+  vendors: [axis]
+  brands: {axis: Axis}
+  main: "rtsp://{host}:{port}/axis-media/media.amp?camera={ch}"
+  sub:  "rtsp://{host}:{port}/axis-media/media.amp?camera={ch}&resolution=640x360"
+
+- id: hanwha_profile
+  vendors: [hanwha, samsung, wisenet]
+  brands: {hanwha: Hanwha / Samsung}
+  main: "rtsp://{host}:{port}/profile1/media.smp"
+  sub:  "rtsp://{host}:{port}/profile2/media.smp"
+
+- id: reolink_preview        # channels 1-9 (the device zero-pads the channel number)
+  vendors: [reolink]
+  brands: {reolink: Reolink}
+  main: "rtsp://{host}:{port}/h264Preview_0{ch}_main"
+  sub:  "rtsp://{host}:{port}/h264Preview_0{ch}_sub"
+
+- id: tvt_chid
+  vendors: [tvt]
+  brands: {tvt: TVT}
+  main: "rtsp://{host}:{port}/chID={ch}&streamType=main"
+  sub:  "rtsp://{host}:{port}/chID={ch}&streamType=sub"
+
+- id: foscam_video
+  vendors: [foscam]
+  brands: {foscam: Foscam}
+  main: "rtsp://{host}:{port}/videoMain"
+  sub:  "rtsp://{host}:{port}/videoSub"
+
+- id: vivotek_live
+  vendors: [vivotek]
+  brands: {vivotek: Vivotek}
+  main: "rtsp://{host}:{port}/live.sdp"
+  sub:  "rtsp://{host}:{port}/live2.sdp"
+
+- id: dlink_live
+  vendors: [dlink, d-link]
+  brands: {dlink: D-Link}
+  main: "rtsp://{host}:{port}/live1.sdp"
+  sub:  "rtsp://{host}:{port}/live2.sdp"
+
+- id: generic_11_12
+  vendors: [generic, oem]
+  brands: {generic: Generic / OEM}
+  main: "rtsp://{host}:{port}/11"
+  sub:  "rtsp://{host}:{port}/12"

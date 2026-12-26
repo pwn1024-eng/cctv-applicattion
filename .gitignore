@@ -1,0 +1,13 @@
+.env
+secrets/
+*.db
+.dev-secrets.json
+custom-profiles.yaml
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+tools/
+recordings/
+recordings-store/

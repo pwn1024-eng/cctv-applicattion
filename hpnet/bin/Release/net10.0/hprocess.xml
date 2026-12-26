@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<hprocess>
+    <process hpid="0" pid="21548" exe="D:\cctv-platform\hpnet\hikvision\lib\HPNetSDK\HPStreamCom\HPStreamCom.exe" cmdline="AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24452;DataPort=24453;LogID=0;hprocesCmdLine:;pid=0;guid={E7F54766-93BE-4ccc-BC6A-54065C095984}" guid="{E7F54766-93BE-4ccc-BC6A-54065C095984}" />
+</hprocess>

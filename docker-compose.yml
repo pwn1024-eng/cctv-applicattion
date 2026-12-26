@@ -1,0 +1,112 @@
+# Single-host deployment. First run:  scripts/gen-secrets (creates ./secrets), copy .env.example to .env.
+services:
+  proxy:
+    image: caddy:2.8
+    ports: ["80:80", "443:443"]
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-:80}
+    volumes:
+      - ./proxy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    depends_on: [frontend, backend, mediamtx]
+    networks: [edge, internal]
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    networks: [internal]
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    env_file: .env
+    environment: &backend_env
+      ENV: prod
+      DATABASE_URL: postgresql+asyncpg://cctv:{password}@db:5432/cctv
+      DB_PASSWORD_FILE: /run/secrets/db_password
+      MASTER_KEY_FILE: /run/secrets/master_key
+      JWT_SECRET_FILE: /run/secrets/jwt_secret
+      MEDIAMTX_API_URL: http://mediamtx:9997
+      MEDIA_WEBRTC_BASE: /media/webrtc
+      MEDIA_HLS_BASE: /media/hls
+      RUN_WORKER_IN_API: "false"
+      CUSTOM_PROFILES_PATH: /data/custom-profiles.yaml
+      RECORDINGS_DIR: /recordings                # staging: the media gateway writes segments here, the worker moves them
+      RECORDINGS_LOCAL_ROOT: /recordings-store   # "Local folder" storage profiles are sub-folders of this
+    secrets: [master_key, jwt_secret, db_password]
+    volumes: ["appdata:/data", "recordings:/recordings", "recordings_store:/recordings-store"]
+    depends_on:
+      db: { condition: service_healthy }
+      recordings-init: { condition: service_completed_successfully }
+    networks: [internal, devices]   # 'devices' can reach the camera subnets
+    restart: unless-stopped
+
+  worker:
+    build: ./backend
+    command: python -m app.workers.main
+    env_file: .env
+    environment: *backend_env
+    secrets: [master_key, jwt_secret, db_password]
+    volumes: ["recordings:/recordings", "recordings_store:/recordings-store"]
+    depends_on:
+      backend: { condition: service_started }
+    networks: [internal, devices]
+    restart: unless-stopped
+
+  # One-shot: hands the recording folders to the unprivileged user the worker and the media gateway run as,
+  # so the worker can move and delete the segments the gateway writes.
+  recordings-init:
+    image: busybox:1.36
+    user: "0:0"
+    command: chown -R 10001:10001 /recordings /recordings-store
+    volumes: ["recordings:/recordings", "recordings_store:/recordings-store"]
+    restart: "no"
+
+  mediamtx:
+    image: bluenviron/mediamtx:1.11.3-ffmpeg   # pinned; verify and bump deliberately
+    user: "10001:10001"                        # same user as the worker, which removes the segments it writes
+    environment:
+      MTX_WEBRTCADDITIONALHOSTS: ${PUBLIC_HOST:-localhost}
+    volumes:
+      - ./mediamtx/mediamtx.yml:/mediamtx.yml:ro
+      - recordings:/recordings                 # automatic recording writes its segments here
+    depends_on:
+      recordings-init: { condition: service_completed_successfully }
+    ports:
+      - "8189:8189/udp"            # WebRTC media (ICE)
+      - "1935:1935"                # push cameras: RTMP ingest (publish needs the camera's stream key)
+      - "8554:8554"                # push cameras: RTSP ingest
+      - "8890:8890/udp"            # push cameras: SRT ingest
+    networks: [internal, devices]
+    restart: unless-stopped
+
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: cctv
+      POSTGRES_DB: cctv
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets: [db_password]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cctv"]
+      interval: 5s
+      retries: 10
+    networks: [internal]
+    restart: unless-stopped
+
+networks:
+  edge: {}
+  internal: { internal: true }
+  devices:
+    ipam:
+      # Must not overlap host, LAN, VPN, camera, or any existing Docker network.
+      config: [{ subnet: ${DEVICES_SUBNET:-172.28.0.0/24} }]
+
+# recordings_store holds "Local folder" storage; to keep it on a NAS or another disk, replace it with a bind mount.
+volumes: { pgdata: {}, caddy_data: {}, appdata: {}, recordings: {}, recordings_store: {} }
+
+secrets:
+  master_key: { file: ./secrets/master_key }
+  jwt_secret: { file: ./secrets/jwt_secret }
+  db_password: { file: ./secrets/db_password }

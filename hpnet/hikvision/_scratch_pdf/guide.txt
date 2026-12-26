@@ -1,0 +1,2972 @@
+
+=====PAGE 1=====
+Hik-Partner Pro Network SDK (Windows)
+Developer Guide
+=====PAGE 2=====
+Legal Information
+© 2023 Hangzhou Hikvision Digital Technology Co., Ltd. All rights reserved.
+This Document (hereinafter referred to be "the Document") is the property of Hangzhou Hikvision
+Digital Technology Co., Ltd. or its affiliates (hereinafter referred to as "Hikvision"), and it cannot be
+reproduced, changed, translated, or distributed, partially or wholly, by any means, without the
+prior written permission of Hikvision. Unless otherwise expressly stated herein, Hikvision does not
+make any warranties, guarantees or representations, express or implied, regarding to the
+Document, any information contained herein.
+LEGAL DISCLAIMER
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE DOCUMENT IS PROVIDED "AS IS"
+AND "WITH ALL FAULTS AND ERRORS". HIKVISION MAKES NO REPRESENTATIONS OR WARRANTIES,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO, WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT. IN NO EVENT WILL HIKVISION BE
+LIABLE FOR ANY SPECIAL, CONSEQUENTIAL, INCIDENTAL, OR INDIRECT DAMAGES, INCLUDING,
+AMONG OTHERS, DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION OR LOSS
+OF DATA, CORRUPTION OF SYSTEMS, OR LOSS OF DOCUMENTATION, WHETHER BASED ON BREACH
+OF CONTRACT, TORT (INCLUDING NEGLIGENCE), OR OTHERWISE, IN CONNECTION WITH THE USE
+OF THE DOCUMENT, EVEN IF HIKVISION HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGES OR LOSS.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE DOCUMENT IS PROVIDED "AS IS"
+AND "WITH ALL FAULTS AND ERRORS". OUR COMPANY MAKES NO REPRESENTATIONS OR
+WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO, WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT. IN NO EVENT
+WILL OUR COMPANY BE LIABLE FOR ANY SPECIAL, CONSEQUENTIAL, INCIDENTAL, OR INDIRECT
+DAMAGES, INCLUDING, AMONG OTHERS, DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS
+INTERRUPTION OR LOSS OF DATA, CORRUPTION OF SYSTEMS, OR LOSS OF DOCUMENTATION,
+WHETHER BASED ON BREACH OF CONTRACT, TORT (INCLUDING NEGLIGENCE), OR OTHERWISE, IN
+CONNECTION WITH THE USE OF THE DOCUMENT, EVEN IF OUR COMPANY HAS BEEN ADVISED OF
+THE POSSIBILITY OF SUCH DAMAGES OR LOSS.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+i
+=====PAGE 3=====
+Contents
+Chapter 1 Overview .................................................................................................................... 1
+1.1 Introduction ...........................................................................................................................  1
+1.2 Update History .......................................................................................................................  1
+1.3 Development Environment ....................................................................................................  1
+1.4 Notices ...................................................................................................................................  2
+Chapter 2 Typical Applications .................................................................................................... 3
+2.1 Getting Live View Stream .......................................................................................................  3
+2.2 Getting Playback Stream ........................................................................................................  4
+2.3 Download Video Files ............................................................................................................  5
+2.4 Search for Video Files ............................................................................................................. 6
+2.5 Start Two-Way Audio .............................................................................................................  6
+2.6 Forward the Two-Way Audio Stream .....................................................................................  7
+Chapter 3 API Reference .............................................................................................................  9
+3.1 Basic APIs ...............................................................................................................................  9
+3.1.1 HPNet_Init ..................................................................................................................... 9
+3.1.2 HPNet_Fini ....................................................................................................................  9
+3.1.3 HPNet_GetLocalConfig ................................................................................................ 10
+3.1.4 HPNet_SetLocalConfig ................................................................................................  11
+3.1.5 HPNet_GetLastError .................................................................................................... 12
+3.1.6 HPNet_FreeBuf ...........................................................................................................  12
+3.1.7 HPNet_GetSDKVersion ................................................................................................  13
+3.2 Stream Operation APIs ......................................................................................................... 13
+3.2.1 Live View Related ........................................................................................................  13
+3.2.2 Playback Related .........................................................................................................  18
+3.2.3 Video Files Related ...................................................................................................... 25
+3.3 Two-Way Audio APIs ............................................................................................................  27
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+ii
+=====PAGE 4=====
+3.3.1 HPNet_StartVoiceTalk .................................................................................................  27
+3.3.2 HPNet_StopVoiceTalk .................................................................................................. 28
+3.3.3 HPNet_StartVoiceTalkStreamTransport ......................................................................  28
+3.3.4 HPNet_SendVoiceTalkStreamData ..............................................................................  30
+3.3.5 HPNet_StopVoiceTalkStreamTransport ....................................................................... 31
+Chapter 4 Callback Function .....................................................................................................  32
+4.1 DownloadCallBack ...............................................................................................................  32
+4.2 PlayBackCallBack .................................................................................................................. 33
+4.3 PreviewCallBack ...................................................................................................................  34
+4.4 SearchFileCallBack ...............................................................................................................  35
+4.5 VoiceTalkMessageCallBack ................................................................................................... 36
+4.6 VoiceTalkStreamTransportCallBack ......................................................................................  36
+Appendix A. FAQ ......................................................................................................................  38
+A.1 How do I fix the problem with error code "17" when calling the API of HPNetSDK with
+version earlier than 1.2.0? .........................................................................................................  38
+A.2 If the network is normal and the entered address is correct, how do I fix the problem with
+error code "17" and log "NET_HTTPCLIENT_ShortLinkExchange failed. ErrorCode : [41]"? ...... 38
+A.3 Why does streaming fail while other APIs can be called successfully? Which ports of Hik-
+Partner Pro will be used? ...........................................................................................................  38
+A.4 Where to find the error code explanation? .........................................................................  39
+Appendix B. Data Structure ......................................................................................................  40
+B.1 HPNet_AK_AUTH .................................................................................................................  40
+B.2 HPNet_DOWNLOAD_PARAM ...............................................................................................  40
+B.3 HPNet_LOG_CONFIG ...........................................................................................................  41
+B.4 HPNet_PLATFORM_ADDR ....................................................................................................  41
+B.5 HPNet_PLAYBACK_PARAM ................................................................................................... 41
+B.6 HPNet_PREVIEW_PARAM ....................................................................................................  42
+B.7 HPNet_SEARCH_PARAM ......................................................................................................  43
+B.8 HPNet_VOICETALK_PARAM .................................................................................................  43
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+iii
+=====PAGE 5=====
+B.9 HPNet_RECT ......................................................................................................................... 43
+B.10 HPNet_PLAY_SYSTEM_TIME ..............................................................................................  44
+Appendix C. Enumeration .........................................................................................................  45
+C.1 HPNet_LOCAL_CFG_TYPE ....................................................................................................  45
+C.2 HPNet_PICTURE_TYPE .........................................................................................................  45
+Appendix D. Request and Response Messages .......................................................................... 46
+D.1 JSON_SearchResult ..............................................................................................................  46
+Appendix E. Macro Definitions .................................................................................................  47
+Appendix F. HPNetSDK Error Code ............................................................................................  48
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+iv
+=====PAGE 6=====
+Chapter 1 Overview
+1.1 Introduction
+Hik-Partner Pro Network SDK (hereinafter referred to as"HPNetSDK") is a software development kit
+that provides multiple APIs for devices on Hik-Partner Pro to implement some basic functions of
+devices (such as initialization, live view, playback, video downloading, video files search, and so
+on).
+1.2 Update History
+Summary of Changes in Version 1.2.4_March, 2023
+1. Changed the name of Hik-ProConnect to Hik-Partner Pro.
+2. Extended Hik-Partner Pro and INS error codes. For details, refer to HPNetSDK Error Code .
+Summary of Changes in Version 1.2.2_July, 2022
+Added some error codes, see details in HPNetSDK Error Code .
+Summary of Changes in Version 1.2.1_Dec., 2021
+Added the function of forwarding the two-way audio stream, see details in Forward the Two-Way
+Audio Stream .
+Summary of Changes in Version 1.2_July, 2021
+1. Added one API for capturing picture(s) during the live view: HPNet_RealPlayManualSnap .
+2. Added one API for zooming in during the live view: HPNet_RealPlayZoomIn .
+3. Added one API for getting the original picture size during the live view:
+HPNet_GetRealPlayPictureSize .
+4. Added one API for capturing picture(s) during the playback: HPNet_PlayBackManualSnap .
+5. Added one API for getting the OSD time during the playback: HPNet_GetPlayCtrlSystemTime .
+6. Added one API for zooming in during the playback: HPNet_PlayBackZoomIn .
+7. Added one API for getting the original picture size during the playback:
+HPNet_GetPlayBackPictureSize .
+Summary of Changes in Version 1.0.0_May, 2020
+New document.
+1.3 Development Environment
+The development environment of HPNetSDK is shown in the table below.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+1
+=====PAGE 7=====
+Item Required
+Operating System Microsoft® Windows 10 / Windows Server 2012 / Windows Server
+2016
+1.4 Notices
+Table 1-1 Performance
+Function Performance
+Live View Decoding: supports up to 9 channels.
+Streaming: supports up to 120 channels.
+Playback Decoding: supports up to 4 channels.
+Streaming: supports up to 120 channels.
+Video Downloading Supports up to 120 channels.
+Two-Way Audio Supports up to 1 channels.
+Two-Way Audio Forwarding Supports up to 16 channels.
+● The functions of live view, playback, video download, and two-way audio are implemented by
+the sub-process (HPStreamCom.exe).
+● If the application is shut down abnormally, the sub-process may continue streaming. You
+shouldterminate the sub-process manually.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+2
+=====PAGE 8=====
+Chapter 2 Typical Applications
+2.1 Getting Live View Stream
+The live view function helps to remotely get the real-time video or audio stream data of monitoring
+area.
+Before You Start
+Make sure you have called HPNet_Init to initialize the SDK, including development environment
+and resources.
+Steps
+Figure 2-1 API Calling Flow of Getting Live View Stream
+1. Optional: Call HPNet_GetLocalConfig and HPNet_FreeBuf to get the local parameters for
+reference.
+2. Optional: Call HPNet_SetLocalConfig to set the local parameters as needed.
+3. Call HPNet_StartRealPlay to get live view stream.
+Note
+If the video parameters of devices are edited during live view, you should call the API to restart
+to get stream data.
+4. Optional: Call HPNet_OpenPlaySound or HPNet_ClosePlaySound to turn on or off the sound
+when getting stream data.
+5. Call HPNet_StopRealPlay to stop to get stream data.
+What to do next
+Call HPNet_Fini to deinitialize the SDK, that is, release the occupied resources.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+3
+=====PAGE 9=====
+2.2 Getting Playback Stream
+You can search for the camera's video files in specified time period for getting playback stream, and
+perform further operations, such as pausing or resuming playback stream, controlling speed of
+playback stream, and controlling the audio when getting playback stream.
+Before You Start
+Make sure you have called HPNet_Init to initialize the SDK, including development environment
+and resources.
+Steps
+Figure 2-2 API Calling Flow of Starting Playback
+1. Optional: Call HPNet_GetLocalConfig and HPNet_FreeBuf to get the local parameters for
+reference.
+2. Optional: Call HPNet_SetLocalConfig to set the local parameters as needed.
+3. Call HPNet_StartPlayBack to start playback.
+4. Optional: Perform the following step(s) after starting playback.
+Pause playback HPNet_PlayBackPause
+Resume playback HPNet_PlayBackResume
+Control playback speed HPNet_SetPlayBackScale
+Turn on sound during playback HPNet_OpenPlayBackSound
+Turn off sound during playback HPNet_ClosePlayBackSound
+5. Call HPNet_StopPlayBack to stop playback.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+4
+=====PAGE 10=====
+What to do next
+Call HPNet_Fini to deinitialize the SDK, that is, release the occupied resources.
+2.3 Download Video Files
+You can download video files of the camera for backup purpose.
+Before You Start
+Make sure you have called HPNet_Init to initialize the SDK, including development environment
+and resources.
+Steps
+Figure 2-3 API Calling Flow of Downloading Video Files
+1. Optional: Call HPNet_GetLocalConfig and HPNet_FreeBuf to get the local parameters for
+reference.
+2. Optional: Call HPNet_SetLocalConfig to set the local parameters as needed.
+3. Call HPNet_StartDownloadFile to set file saving path and start downloading video files.
+Note
+If you set the file saving path by HPNet_StartDownloadFile , make sure that you have the
+permission to the directory.
+4. Call HPNet_StopDownloadFile to stop downloading video files.
+What to do next
+Call HPNet_Fini to deinitialize the SDK, that is, release the occupied resources.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+5
+=====PAGE 11=====
+2.4 Search for Video Files
+You can set search conditions, such as channel No., start or end time, and video source type, to
+search for the stored video files.
+Before You Start
+Make sure you have called HPNet_Init to initialize the SDK, including development environment
+and resources.
+Steps
+Figure 2-4 API Calling Flow of Searching for Video Files
+1. Optional: Call HPNet_GetLocalConfig and HPNet_FreeBuf to get the local parameters for
+reference.
+2. Optional: Call HPNet_SetLocalConfig to set the local parameters as needed.
+3. Call HPNet_StartSearchFile to start searching for video files.
+4. Call HPNet_StopSearchFile to stop searching for video files.
+What to do next
+Call HPNet_Fini to deinitialize the SDK, that is, release the occupied resources.
+2.5 Start Two-Way Audio
+Two-way audio function enables the voice talk of the camera. You can get not only the live video
+but also the real-time audio from the camera.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+6
+=====PAGE 12=====
+Before You Start
+Make sure you have called HPNet_Init to initialize the SDK, including development environment
+and resources.
+Steps
+Figure 2-5 Flow of Starting Two-Way Audio
+1. Optional: Call HPNet_GetLocalConfig and HPNet_FreeBuf to get the local parameters for
+reference.
+2. Optional: Call HPNet_SetLocalConfig to set the local parameters as needed.
+3. Call HPNet_StartVoiceTalk to start the two-way audio.
+4. Call HPNet_StopVoiceTalk to stop the two-way audio.
+What to do next
+Call HPNet_Fini to deinitialize the SDK, that is, release the occupied resources.
+2.6 Forward the Two-Way Audio Stream
+Before You Start
+Make sure you have called HPNet_Init to initialize the SDK, including development environment
+and resources.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+7
+=====PAGE 13=====
+Steps
+Figure 2-6 Forward the Two-Way Audio Stream
+1. Optional: Call HPNet_GetLocalConfig and HPNet_FreeBuf to get the local parameters for
+reference.
+2. Optional: Call HPNet_SetLocalConfig to set the local parameters as needed.
+3. Call HPNet_StartVoiceTalkStreamTransport to start forwarding the two-way audio stream.
+You can receive the stream sent by the device in the callback function
+VoiceTalkStreamTransportCallBack .
+4. Call HPNet_SendVoiceTalkStreamData to send the stream data of two-way audio to the device.
+5. Call HPNet_StopVoiceTalkStreamTransport to stop forwarding the two-way audio stream.
+What to do next
+Call HPNet_Fini to deinitialize the SDK, that is, release the occupied resources.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+8
+=====PAGE 14=====
+Chapter 3 API Reference
+3.1 Basic APIs
+3.1.1 HPNet_Init
+Initialize the SDK.
+API Definition
+bool HPNet_Init(
+  const char   *szAK, 
+  const char   *szSK
+)
+Parameters
+szAK
+[IN] APP Key account. The service provider can apply to the Hik-Partner Pro for the account.
+szSK
+[IN] The secret key of APP Key. The service provider can apply to the Hik-Partner Pro for the key.
+Return Value
+Return true for success, and return false for failure.
+Remarks
+● This API should be called before calling any other APIs.
+● The applied ARC ID and corresponding key can be used as the APP Key account and secret key.
+See Also
+HPNet_Fini
+3.1.2 HPNet_Fini
+Deinitialize the SDK.
+API Definition
+bool HPNet_Fini(
+)
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+9
+=====PAGE 15=====
+Parameters
+None
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+Remarks
+Before calling this API, you must stop calling other APIs.
+See Also
+HPNet_Init
+3.1.3 HPNet_GetLocalConfig
+Get SDK local parameters.
+API Definition
+bool HPNet_GetLocalConfig(
+  HPNet_LOCAL_CFG_TYPE  enumType
+  void                  **pOutBuf, 
+)
+Parameters
+enumType
+[IN] Configuration type, which is enumerated in HPNet_LOCAL_CFG_TYPE .
+pOutBuf
+[OUT] Output parameter structure, which varies with the configuration type (enumType). See
+details in the table below.
+Table 3-1 Relation between Output Structure (pOutBuf) and Configuration Type (enumType)
+enumType pOutBuf Description
+HPNet_LOCAL_CFG_TYPE_
+PLATFORM_ADDR
+HPNet_PLATFORM_ADDR Get Hik-Partner Pro address.
+HPNet_LOCAL_CFG_TYPE_
+LOG
+HPNet_LOG_CONFIG Get log parameters.
+HPNet_LOCAL_CFG_TYPE_AK_
+AUTH
+HPNet_AK_AUTH Get authentication
+parameters of APP Key.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+10
+=====PAGE 16=====
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+Remarks
+If true is returned, you should call HPNet_FreeBuf to release the memory occupied by pOutBuf.
+3.1.4 HPNet_SetLocalConfig
+Set SDK local parameters.
+API Definition
+bool HPNet_SetLocalConfig(
+  HPNet_LOCAL_CFG_TYPE  enumType, 
+  void                  *const pInBuf
+)
+Parameters
+enumType
+[IN] Configuration type, which is enumerated in HPNet_LOCAL_CFG_TYPE .
+pInBuf
+[IN] Input parameter structure, which varies with the configuration type (enumType). See
+details in the table below.
+Table 3-2 Relation between Input Parameter Structure (pInBuf) and Configuration Type
+(enumType)
+enumType pInBuf Description
+HPNet_LOCAL_CFG_TYPE_
+PLATFORM_ADDR
+HPNet_PLATFORM_ADDR Set Hik-Partner Pro address.
+HPNet_LOCAL_CFG_TYPE_
+LOG
+HPNet_LOG_CONFIG Set log parameters.
+HPNet_LOCAL_CFG_TYPE_AK_
+AUTH
+HPNet_AK_AUTH Set authentication parameters
+of APP Key.
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+11
+=====PAGE 17=====
+Remarks
+● This API is only used to update the SDK local parameters, and it is not used to connect the
+network or implement other functions.
+● When you set HPNet_LOCAL_CFG_TYPE_PLATFORM_ADDR, make sure you have the permission
+to edit the file HPNetSDKConfig.xml under the SDK directory.
+● When you set HPNet_LOCAL_CFG_TYPE_LOG, make sure you have the permission to edit the file
+log4cxx.properties under the SDK directory.
+3.1.5 HPNet_GetLastError
+Get error code to check the error details when API calling failed.
+API Definition
+int HPNet_GetLastError(
+)
+Parameters
+None
+Return Value
+Return error code, see details in HPNetSDK Error Code .
+Remarks
+This API is not available when calling HPNet_Init failed.
+3.1.6 HPNet_FreeBuf
+Release the memory allocated by SDK.
+API Definition
+void HPNet_FreeBuf(
+  void  *pBuf
+)
+Parameters
+pBuf
+[IN] Address of memory allocated by SDK.
+Return Value
+None
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+12
+=====PAGE 18=====
+3.1.7 HPNet_GetSDKVersion
+Get SDK version information.
+API Definition
+void HPNet_GetSDKVersion(
+  char  szSDKVersion[32]
+)
+Parameters
+szSDKVersion
+[OUT] SDK version information.
+Return Value
+None
+3.2 Stream Operation APIs
+3.2.1 Live View Related
+HPNet_StartRealPlay
+Start live view.
+API Definition
+int HPNet_StartRealPlay(
+  const char           *szDevSerial, 
+  const int            iChannelNo, 
+  HPNet_PREVIEW_PARAM  *const pPreviewParam, 
+  void                 *pUser
+)
+Parameters
+szDevSerial
+[IN] Device serial No., and the maximum length is 16 bytes.
+iChannelNo
+[IN] Live view channel No.
+pPreviewParam
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+13
+=====PAGE 19=====
+[IN] Live view parameters, refer to the structure HPNet_PREVIEW_PARAM for details.
+pUser
+[IN] User parameter pointer, which will be called back by PreviewCallBack .
+Return Value
+Return -1 for failure, and return other values as the input parameters of HPNet_StopRealPlay .
+If -1 is returned, you can call HPNet_GetLastError to get the error code for reference.
+Remarks
+The container format of stream to be called back should be PS.
+HPNet_StopRealPlay
+Stop live view.
+API Definition
+bool HPNet_StopRealPlay(
+  const int   iRealPlayHandle
+)
+Parameters
+iRealPlayHandle
+[IN] Live view handle, which is returned by HPNet_StartRealPlay .
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+HPNet_OpenPlaySound
+Turn on the sound during the live view.
+API Definition
+bool HPNet_OpenPlaySound(
+  const int  iRealPlayHandle
+)
+Parameters
+iRealPlayHandle
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+14
+=====PAGE 20=====
+[IN] Live view handle, which is returned by HPNet_StartRealPlay
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+See Also
+HPNet_ClosePlaySound
+HPNet_ClosePlaySound
+Turn off the sound during the live view.
+API Definition
+bool HPNet_ClosePlaySound(
+  const int   iRealPlayHandle
+)
+Parameters
+iRealPlayHandle
+[IN] Live view handle, which is returned by HPNet_StartRealPlay
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+See Also
+HPNet_OpenPlaySound
+HPNet_GetRealPlayPlayCtrlHandle
+Get the PlayCtrl library handle generated during live view.
+API Definition
+long HPNet_GetRealPlayPlayCtrlHandle(
+  const int   iRealPlayHandle
+)
+Parameters
+iRealPlayHandle
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+15
+=====PAGE 21=====
+[IN] Live view handle, which is returned by HPNet_StartRealPlay .
+Return Value
+Return the PlayCtrl library handle generated during live view.
+HPNet_RealPlayManualSnap
+Capture picture(s) during the live view.
+API Definition
+bool HPNet_RealPlayManualSnap(
+  const int             iRealPlayHandle,
+  HPNet_PICTURE_TYPE    enumType,
+  void                  **pOutBuf,
+  int                   *iLength
+)
+Parameters
+iRealPlayHandle
+[IN] The live view handle, which is returned by HPNet_StartRealPlay .
+enumType
+[IN] The format of captured picture(s): JPEG, BMP. See HPNet_PICTURE_TYPE for details.
+pOutBuf
+[OUT] The picture data buffer.
+iLength
+[OUT] Size of the output picture data.
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+Remarks
+If true is returned, you should call HPNet_FreeBuf to release the memory occupied by pOutBuf.
+HPNet_RealPlayZoomIn
+Zoom in during the live view.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+16
+=====PAGE 22=====
+API Definition
+bool HPNet_RealPlayZoomIn(
+  const int      iRealPlayHandle,
+  DWORD          nRegionNum,
+  HWND           hDestWnd,
+  HPNet_RECT     *pSrcRect,
+  bool           bEnabl
+)
+Parameters
+iRealPlayHandle
+[IN] The live view handle, which is returned by HPNet_StartRealPlay .
+nRegionNum
+[IN] The No. of the window where the zoomed-in area will be displayed.
+Note
+● If the value of nRegionNum is 0, it indicates to zoom in on the main display window, which is
+configured by API HPNet_StartRealPlay , and the parameters hDestWnd and bEnable will be
+invalid.
+● If you want to display the zoomed-in area in a new window, the value of nRegionNum should
+start from 1, and the parameter hDestWnd is required.
+hDestWnd
+[IN] The handle of zoomed-in area display window. If the display window for the area has been
+configured or opened, this parameter can be ignored.
+pSrcRect
+[IN] An area of the original picture to be zoomed in. See HPNet_RECT for details. The value
+range of pSrcRect depends on the original picture, if the original picture size is 352*288, the
+value range should be (0,0,352,288). If the value is NULL, it indicates to display the whole
+original picture.
+Note
+The value of pSrcRect should be larger than (0,0,16,16).
+bEnabl
+[IN] Whether to enable or disable the digital zoom: true (enable), false (disable).
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+17
+=====PAGE 23=====
+HPNet_GetRealPlayPictureSize
+Get the original picture size during the live view.
+API Definition
+bool HPNet_GetRealPlayPictureSize(
+  const int     iRealPlayHandle,
+  LONG          *pWidth,
+  LONG          *pHeight
+)
+Parameters
+iRealPlayHandle
+[IN] The live view handle, which is returned by HPNet_StartRealPlay .
+pWidth
+[OUT] The original picture width.
+pHeight
+[OUT] The original picture height.
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+3.2.2 Playback Related
+HPNet_StartPlayBack
+Start playback.
+API Definition
+int HPNet_StartPlayBack(
+  const char            *szDevSerial, 
+  HPNet_PLAYBACK_PARAM  *const pPlayBackParam, 
+  void*                 pUser
+)
+Parameters
+szDevSerial
+[IN] Device serial No., and the maximum length is 16 bytes.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+18
+=====PAGE 24=====
+pPlayBackParam
+[IN] Playback parameters, refer to the structure HPNet_PLAYBACK_PARAM for details.
+pUser
+[IN] User parameter pointer, which will be called back by PlayBackCallBack .
+Return Value
+Return -1 for failure, and return other values as the input parameters of HPNet_StopPlayBack .
+If -1 is returned, you can call HPNet_GetLastError to get the error code for reference.
+Remarks
+The container format of playback stream to be called back is PS.
+HPNet_StopPlayBack
+Stop playback.
+API Definition
+bool HPNet_StopPlayBack(
+  const int iPlayBackHandle
+)
+Parameters
+iPlayBackHandle
+[IN] Playback handle, which is returned by HPNet_StartPlayBack .
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+HPNet_OpenPlayBackSound
+Turn on the sound during the playback.
+API Definition
+bool HPNet_OpenPlayBackSound(
+  const int   iPlayBackHandle
+)
+Parameters
+iPlayBackHandle
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+19
+=====PAGE 25=====
+[IN] Playback handle, which is returned by HPNet_StartPlayBack .
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+See Also
+HPNet_ClosePlayBackSound
+HPNet_ClosePlayBackSound
+Turn off the sound during the playback.
+API Definition
+bool HPNet_ClosePlayBackSound(
+  const int  iPlayBackHandle
+)
+Parameters
+iPlayBackHandle
+[IN] Playback handle, which is returned by HPNet_StartPlayBack .
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+See Also
+HPNet_OpenPlayBackSound
+HPNet_PlayBackPause
+Pause the playback.
+API Definition
+bool HPNet_PlayBackPause(
+  const int   iPlayBackHandle
+)
+Parameters
+iPlayBackHandle
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+20
+=====PAGE 26=====
+[IN] Playback handle, which is returned by HPNet_StartPlayBack .
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+HPNet_PlayBackResume
+Resume the playback.
+API Definition
+bool HPNet_PlayBackResume(
+  const int   iPlayBackHandle
+)
+Parameters
+iPlayBackHandle
+[IN] Playback handle, which is returned by HPNet_StartPlayBack .
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+HPNet_SetPlayBackScale
+Control the playback speed.
+API Definition
+bool HPNet_SetPlayBackScale(
+  const int   iPlayBackHandle, 
+  int         iScale
+)
+Parameters
+iPlayBackHandle
+[IN] Playback handle, which is returned by HPNet_StartPlayBack .
+iScale
+[IN] Playback speed: 1 (normal speed), 2 (2 ×), 3 (1/2 ×), 4 (4 ×), 5 (1/4 ×), 6 (8 ×), 7 (1/8 ×), 8 (16
+×), 9 (1/16 ×).
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+21
+=====PAGE 27=====
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+HPNet_GetPlayBackPlayCtrlHandle
+Get the PlayCtrl library handle generated during playback.
+API Definition
+long HPNet_GetPlayBackPlayCtrlHandle(
+  const int     iPlayBackHandle
+)
+Parameters
+iPlayBackHandle
+[IN] Playback handle, which is returned by HPNet_StartPlayBack .
+Return Value
+Return the PlayCtrl library handle generated during playback.
+HPNet_PlayBackManualSnap
+Capture picture(s) during the playback.
+API Definition
+bool HPNet_PlayBackManualSnap(
+  const int             iPlayBackHandle,
+  HPNet_PICTURE_TYPE    enumType,
+  void                  **pOutBuf,
+  int                   *iLength
+)
+Parameters
+iPlayBackHandle
+[IN] The playback handle, which is returned by HPNet_StartPlayBack .
+enumType
+[IN] The format of captured picture(s): JPEG, BMP. See HPNet_PICTURE_TYPE for details.
+pOutBuf
+[OUT] The picture data buffer.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+22
+=====PAGE 28=====
+iLength
+[OUT] Size of the output picture data.
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+Remarks
+If true is returned, you should call HPNet_FreeBuf to release the memory occupied by pOutBuf.
+HPNet_GetPlayCtrlSystemTime
+Get the OSD time during the playback.
+API Definition
+bool HPNet_GetPlayCtrlSystemTime(
+  const int                   iHandle,
+  HPNet_PLAY_SYSTEM_TIME      *pstSystemTime
+)
+Parameters
+iHandle
+[IN] The playback handle, which is returned by HPNet_StartPlayBack .
+pstSystemTime
+[OUT] OSD time, see HPNet_PLAY_SYSTEM_TIME for details.
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+HPNet_PlayBackZoomIn
+Zoom in during the playback.
+API Definition
+bool HPNet_PlayBackZoomIn(
+  const int     iPlayBackHandle,
+  DWORD         nRegionNum,
+  HWND          hDestWnd,
+  HPNet_RECT    *pSrcRect,
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+23
+=====PAGE 29=====
+  bool          bEnabl
+)
+Parameters
+iPlayBackHandle
+[IN] The playback handle, which is returned by HPNet_StartPlayBack .
+nRegionNum
+[IN] The No. of the window where the zoomed-in area will be displayed.
+Note
+● If the value of nRegionNum is 0, it indicates to zoom in on the main display window, which is
+configured by API HPNet_StartPlayBack , and the parameters hDestWnd and bEnable will be
+invalid.
+● If you want to display the zoomed-in area in a new window, the value of nRegionNum should
+start from 1, and the parameter hDestWnd is required.
+hDestWnd
+[IN] The handle of zoomed-in area display window. If the display window for the has been
+configured or opened, this parameter can be ignored.
+pSrcRect
+[IN] An area of the original picture to be zoomed in. See HPNet_RECT for details. The value
+range of pSrcRect depends on the original picture, if the original picture size is 352*288, the
+value range should be (0,0,352,288). If the value is NULL, it indicates to display the whole
+original picture.
+Note
+The value of pSrcRect should be larger than (0,0,16,16).
+bEnabl
+[IN] Whether to enable or disable the digital zoom: true (enable), false (disable).
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+HPNet_GetPlayBackPictureSize
+Get the original picture size during the playback.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+24
+=====PAGE 30=====
+API Definition
+bool HPNet_GetPlayBackPictureSize(
+  const int    iPlayBackHandle,
+  LONG         *pWidth,
+  LONG         *pHeight
+)
+Parameters
+iPlayBackHandle
+[IN] The playback handle, which is returned by HPNet_StartPlayBack .
+pWidth
+[OUT] The original picture width.
+pHeight
+[OUT] The original picture height.
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+3.2.3 Video Files Related
+HPNet_StartSearchFile
+Start searching for video files.
+API Definition
+int HPNet_StartSearchFile(
+  const char           *szDevSerial, 
+  HPNet_SEARCH_PARAM   *const pSearchParam, 
+  void                 *pUser
+)
+Parameters
+szDevSerial
+[IN] Device serial No., and the maximum length is 16 bytes.
+pSearchParam
+[IN] Video search parameters, refer to the structure HPNet_SEARCH_PARAM for details.
+pUser
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+25
+=====PAGE 31=====
+[IN] User parameter pointer, which is called back by SearchFileCallBack .
+Return Value
+Return -1 for failure, and return other values as the input parameters of HPNet_StopSearchFile .
+If -1 is returned, you can call HPNet_GetLastError to get the error code for reference.
+Remarks
+This API is an asynchronous API, that is, the search results are returned in callback format.
+HPNet_StopSearchFile
+Stop searching for video files.
+API Definition
+bool HPNet_StopSearchFile(
+  const int iSearchHandle
+)
+Parameters
+iSearchHandle
+[IN] Search handle, which is returned by HPNet_StartSearchFile .
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+Remarks
+This API and HPNet_StartSearchFile should be used in pairs.
+HPNet_StartDownloadFile
+Start downloading video files.
+API Definition
+int HPNet_StartDownloadFile(
+  const char               *szDevSerial, 
+  HPNet_DOWNLOAD_PARAM     *const pDownloadParam, 
+  void                     *pUser
+)
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+26
+=====PAGE 32=====
+Parameters
+szDevSerial
+[IN] Device serial No., and the maximum length is 16 bytes.
+pDownloadParam
+[IN] Downloading parameters, refer to the structure HPNet_DOWNLOAD_PARAM for details.
+pUser
+[IN] User parameter pointer, which is called back by DownloadCallBack .
+Return Value
+Return -1 for failure, and return other values as the input parameters of
+HPNet_StopDownloadFile .
+If -1 is returned, you can call HPNet_GetLastError to get the error code for reference.
+Remarks
+The container format of downloading stream to be called back is PS.
+HPNet_StopDownloadFile
+Stop downloading video files.
+API Definition
+bool HPNet_StopDownloadFile(
+  const int   iDownloadHandle
+)
+Parameters
+iDownloadHandle
+[IN] Downloading handle, which is returned by HPNet_StartDownloadFile .
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+3.3 Two-Way Audio APIs
+3.3.1 HPNet_StartVoiceTalk
+Start two-way audio.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+27
+=====PAGE 33=====
+API Definition
+int HPNet_StartVoiceTalk(
+  const char             *szDevSerial, 
+  HPNet_VOICETALK_PARAM  *const pVoiceTalkParam, 
+  void                   *pUser
+)
+Parameters
+szDevSerial
+[IN] Device serial No., and the maximum length is 16 bytes.
+pVoiceTalkParam
+[IN] Two-way audio parameters, refer to the structure HPNet_VOICETALK_PARAM for details.
+pUser
+[IN] User parameter pointer, which will be called back by VoiceTalkMessageCallBack .
+Return Value
+Return -1 for failure, and return other values as the input parameters of HPNet_StopVoiceTalk .
+If -1 is returned, you can call HPNet_GetLastError to get the error code for reference.
+3.3.2 HPNet_StopVoiceTalk
+Stop two-way audio.
+API Definition
+bool HPNet_StopVoiceTalk(
+  const int iVoiceTalkHandle
+)
+Parameters
+iVoiceTalkHandle
+[IN] Two-way audio handle, which is returned by HPNet_StartVoiceTalk .
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+3.3.3 HPNet_StartVoiceTalkStreamTransport
+Start forwarding the two-way audio stream.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+28
+=====PAGE 34=====
+API Definition
+int HPNet_StartVoiceTalkStreamTransport(
+  const char                           *szDevSerial,
+  HPNet_VOICETALK_STREAMTRANS_PARAM    *const pVoiceTalkParam,
+  void                                 *pUser,
+  int                                  *pStreamDataType
+);
+Parameters
+szDevSerial
+[IN] Device serial No., and the maximum length is 16 bytes.
+pVoiceTalkParam
+[IN] Parameters about the forwarding of two-way audio stream.
+pUser
+[IN] User parameter pointer, which will be called back by VoiceTalkStreamTransportCallBack .
+pStreamDataType
+[OUT] The stream type, which is returned by the device. See details in the table below.
+pStreamDataType Value Stream Type
+0 G722.1
+1 G711MU
+2 G711A
+3 G723
+4 MP1L2
+5 MP2L2
+6 G726
+7 AAC
+8 G726A
+9 G726, the sampling rate is 16 K
+10 G729
+11 ADPCM
+12 ARM-NB
+13 The raw data with 8 K sample rate
+14 The raw data with 17 K sample rate, i.e., L16
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+29
+=====PAGE 35=====
+pStreamDataType Value Stream Type
+15 MP2, the sampling rate is 32 K
+16 MP2, the sampling rate is 64 K
+17 AAC, the sampling rate is 32 K
+18 AAC, the sampling rate is 64 K
+19 OPUS, the sampling rate is 8 K
+20 OPUS, the sampling rate is 16 K
+21 OPUS, the sampling rate is 48 K
+22 G729A
+23 G729B
+24 PCM
+25 MP3
+26 AC3
+99 The raw data
+Return Value
+Return -1 for failure, and return other values as the input parameters of
+HPNet_StopVoiceTalkStreamTransport .
+If -1 is returned, you can call HPNet_GetLastError to get the error code for reference.
+Remarks
+If the interval of forwarding the two-way audio stream exceeds 30s, then the two-way audio will be
+disconnected. If you intend to maintain the two-way audio, please regularly call
+HPNet_SendVoiceTalkStreamData to send audio data to devices with the interval less than 30s.
+3.3.4 HPNet_SendVoiceTalkStreamData
+Send the stream data of two-way audio to the device.
+API Definition
+bool HPNet_SendVoiceTalkStreamData(
+  const int         iVoiceTalkHandle,
+  void              *pDataBuf,
+  unsigned int      iDataSize
+)
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+30
+=====PAGE 36=====
+Parameters
+iVoiceTalkHandle
+[IN] The stream forwarding handle of two-way audio. It is returned by
+HPNet_StartVoiceTalkStreamTransport .
+pDataBuf
+[IN] The first address of the sent stream data of two-way audio.
+iDataSize
+[IN] The size of the sent stream data.
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+Remarks
+The stream data should be only encoding streams not packed. The encoding format should be the
+same as the node pStreamDataType returned by HPNet_StartVoiceTalkStreamTransport. Only one
+frame audio data can be sent for one time.
+3.3.5 HPNet_StopVoiceTalkStreamTransport
+Stop forwarding the two-way audio stream.
+API Definition
+bool  HPNet_StopVoiceTalkStreamTransport(
+  const int     iVoiceTalkHandle
+)
+Parameters
+iVoiceTalkHandle
+[IN] The stream forwarding handle of two-way audio. It is returned by
+HPNet_StartVoiceTalkStreamTransport .
+Return Value
+Return true for success, and return false for failure.
+If false is returned, you can call HPNet_GetLastError to get the error code for reference.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+31
+=====PAGE 37=====
+Chapter 4 Callback Function
+4.1 DownloadCallBack
+Callback function of downloading
+Callback Function Definition
+typedef void (CALLBACK *DownloadCallBack)(
+  int       iDownloadHandle, 
+  int       iType, 
+  int       iSubType, 
+  char      *const pData, 
+  int       iLen, 
+  void      *pUser
+)
+Parameters
+iDownloadHandle
+[OUT] Downloading handle, which is returned by HPNet_StartDownloadFile .
+iType
+[OUT] Callback major type: 0-data callback, 1-message callback.
+iSubType
+[OUT] Callback minor type, refer to the table in Remarks for details.
+pData
+[OUT] Data details to be called back, which varies with the callback type (iType and iSubType).
+Refer to the table in Remarks for details.
+iLen
+[OUT] Size of data to be called back.
+pUser
+[OUT] User parameter pointer.
+Remarks
+The relations among callback major type, minor type, and data to be called back are shown in the
+table below.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+32
+=====PAGE 38=====
+Table 4-1 Relations among iType, iSubType, and pData
+iType iSubType pData Description
+0 NET_DVR_SYSHEAD Stream header data. Stream header.
+NET_DVR_STREAMDATA Stream body data. Stream body.
+1 INS_DOWNLOAD_
+EXCEPTION
+Null Downloading exception
+(reserved).
+INS_DOWNLOAD_STOP Null Downloading ended.
+4.2 PlayBackCallBack
+Callback function of playback
+Callback Function Definition
+typedef void (CALLBACK *PlayBackCallBack)(
+  int   iPlayBackHandle, 
+  int   iType, 
+  int   iSubType, 
+  char  *const pData, 
+  int   iLen, 
+  void  *pUser
+)
+Parameters
+iPlayBackHandle
+[OUT] Playback handle, which is returned by HPNet_StartPlayBack .
+iType
+[OUT] Callback major type: 0-data callback, 1-message callback.
+iSubType
+[OUT] Callback minor type, refer to the table in Remarks for details.
+pData
+[OUT] Data details to be called back, which vary with the callback type (iType and iSubType).
+Refer to the table in Remarks for details.
+iLen
+[OUT] Size of data to be called back.
+pUser
+[OUT] User parameter pointer.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+33
+=====PAGE 39=====
+Remarks
+The relations among callback major type, minor type, and data to be called back are shown in the
+table below.
+Table 4-2 Relations among iType, iSubType, and pData
+iType iSubType pData Description
+0 NET_DVR_SYSHEAD Stream header data. Stream header.
+NET_DVR_STREAMDATA Stream body data. Stream body.
+1 INS_PLAY_ARCHIVE_END Null Playback ended.
+INS_PLAY_ARCHIVE_
+EXCEPTION
+Null Playback exception.
+4.3 PreviewCallBack
+Callback function of live view
+Callback Function Definition
+typedef void (CALLBACK *PreviewCallBack)(
+  int    iRealPlayHandle, 
+  int    iType, 
+  int    iSubType, 
+  char   *const pData, 
+  int    iLen, 
+  void   *pUser
+)
+Parameters
+iRealPlayHandle
+[OUT] Live view handle, which is returned by HPNet_StartRealPlay .
+iType
+[OUT] Callback major type: 0-data callback, 1-message callback.
+iSubType
+[OUT] Callback minor type, refer to the table in Remarks for details.
+pData
+[OUT] Data details to be called back, which varies with the callback type (iType and iSubType).
+Refer to the table in Remarks for details.
+iLen
+[OUT] Size of data to be called back.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+34
+=====PAGE 40=====
+pUser
+[OUT] User parameter pointer.
+Remarks
+The relations among callback major type, minor type, and data to be called back are shown in the
+table below.
+Table 4-3 Relations among iType, iSubType, and pData
+iType iSubType pData Description
+0 NET_DVR_SYSHEAD Stream header data. Stream header.
+NET_DVR_STREAMDATA Stream body data. Stream body.
+1 INS_PLAY_EXCEPTION Null Live view exception
+(generally, it is caused by
+network error).
+INS_PLAY_RECONNECT Null Reconnection.
+INS_PLAY_RECONNECT_
+EXCEPTION
+Null Reconnection exception
+4.4 SearchFileCallBack
+Callback function of video file search
+Callback Function Definition
+typedef void (CALLBACK *SearchFileCallBack)(
+  int   iSearchHandle, 
+  int   iType, 
+  char  *const pData, 
+  int   iLen, 
+  void  *pUser
+)
+Parameters
+iSearchHandle
+[OUT] Search handle, which is returned by HPNet_StartSearchFile .
+iType
+[OUT] Callback type: 0-INS_RECORD_FILE; 1-INS_RECORD_SEARCH_FAILED.
+pData
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+35
+=====PAGE 41=====
+[OUT] Data details to be called back, which varies with the callback type (iType). Refer to the
+table in Remarks for details.
+iLen
+[OUT] Size of data to be called back.
+pUser
+[OUT] User parameter pointer.
+Remarks
+The relations between callback type and data to be called back are shown in the table below.
+Table 4-4 Relations between iType and pData
+iType pData Description
+INS_RECORD_FILE JSON_SearchResult Search results.
+INS_RECORD_
+SEARCH_FAILED
+Null Search failed (reserved).
+4.5 VoiceTalkMessageCallBack
+Callback function about two-way audio parameters
+Callback Function Definition
+typedef void (CALLBACK *VoiceTalkMessageCallBack)(
+  int       iVoiceTalkHandle, 
+  int       iSubType, 
+  void      *pUser
+)
+Parameters
+iVoiceTalkHandle
+[OUT] Two-way audio handle, which is returned by HPNet_StartVoiceTalk .
+iSubType
+[OUT] Callback type: INS_VOICETALK_EXCEPTION (two-way audio exception).
+pUser
+[OUT] User parameter pointer.
+4.6 VoiceTalkStreamTransportCallBack
+Callback function about the stream forwarding of two-way audio
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+36
+=====PAGE 42=====
+Callback Function Definition
+typedef void (CALLBACK * VoiceTalkStreamTransportCallBack)(
+  int           iVoiceTalkHandle,
+  int           iType,
+  int           iSubType,
+  char          *const pData,
+  int           iLen, 
+  void          *pUser
+)
+Parameters
+iVoiceTalkHandle
+[OUT] The stream forwarding handle of two-way audio. It is returned by
+HPNet_StartVoiceTalkStreamTransport .
+iType
+[OUT] The callback type: 0 (data callback), 1 (message callback).
+iSubType
+[OUT] The callback sub type, see the table below:
+iType iSubType pData Description
+0 NET_DVR_STREAMDATA The stream data The stream data
+1 INS_VOICETALK_EXCEPTION NULL The two-way audio
+exception
+pData
+[OUT] The detailed data, which is called back.
+iLen
+[OUT] The data length.
+pUser
+[OUT] User parameter pointer.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+37
+=====PAGE 43=====
+Appendix A. FAQ
+Here are some frequently asked questions in programming process. We provide the corresponding
+answers to help the users to solve the problems.
+A.1 How do I fix the problem with error code "17" when calling the API
+of HPNetSDK with version earlier than 1.2.0?
+Question
+How do I fix the problem with error code "17" when calling the API of HPNetSDK with version
+earlier than 1.2.0?
+Answer
+Firstly, check if the network is normal. If the network is normal, check if the configured Hik-Partner
+Pro address of SDK is correct. The Hik-Partner Pro address format should be https://api.hik-
+partner.com, and there is no slash at the end of address.
+A.2 If the network is normal and the entered address is correct, how do I
+fix the problem with error code "17" and log
+"NET_HTTPCLIENT_ShortLinkExchange failed. ErrorCode : [41]"?
+Question
+If the network is normal and the entered address is correct, how do I fix the problem with error
+code "17" and log "NET_HTTPCLIENT_ShortLinkExchange failed. ErrorCode : [41]"?
+Answer
+Check if the SSL library has been loaded and the SSL library version is 1.0.2d or later. The SSL library
+with version 1.1.1 is not supported.
+A.3 Why does streaming fail while other APIs can be called successfully?
+Which ports of Hik-Partner Pro will be used?
+Question
+Why does streaming fail while other APIs can be called successfully? Which ports of the Hik-Partner
+Pro will be used?
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+38
+=====PAGE 44=====
+Answer
+● Make sure there is no limit on the related ports.
+● The following ports should be open:
+Singling (including authentication), alarm: 443
+Live view: 6500 7100 10554
+Playback: 6500 7300 10554
+Two-way audio: 6500 9664
+Cloud storage picture download: 8089
+A.4 Where to find the error code explanation?
+Question
+Where to find the error code explanation?
+Answer
+You can search the HPNetSDK Error Code for the error code. If the error code cannot be found, you
+can contact the technical support personnel.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+39
+=====PAGE 45=====
+Appendix B. Data Structure
+B.1 HPNet_AK_AUTH
+Structure about Authentication Parameters of APP Key
+Member Data Type Description
+szAK char[] APP Key developer account. It
+length is defined by "AK_LEN"
+(64 bytes).
+szSK char[] The secret key of APP Key. It's
+length is defined by "SK_LEN"
+(64 bytes).
+szRes[512] char[] Reserved.
+B.2 HPNet_DOWNLOAD_PARAM
+Downloading Parameter Structure
+Member Data Type Description
+iChannelNo int Channel No.
+pDataCallBack DownloadCallBack Callback function of downloading.
+szStartTime char[] Start time of downloading, format: yyyy-MM-dd
+hh:mm:ss. The maximum length is "MAX_TIME_
+LEN" (24 bytes).
+Note
+The interval between start time and end time is
+suggested to be lager than 10 seconds.
+szStopTime char[] End time of downloading, format: yyyy-MM-dd
+hh:mm:ss. The maximum length is "MAX_TIME_
+LEN" (24 bytes).
+Note
+The interval between start time and end time is
+suggested to be lager than 10 seconds.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+40
+=====PAGE 46=====
+Member Data Type Description
+szSafeKey char[] Video encryption key, it should be set to 0 if the
+video is not encrypted. The maximum length is
+"MAX_SAFEKEY_LEN" (64 bytes).
+szSaveFile char[] Full path for saving files, whose maximum
+length is "MAX_PATH" (256 bytes). The
+maximum file size can be 1 GB, if the file size
+exceeds the limit, it will be divided into multiple
+files with names of "xxx(1)", "xxx(2)", and so on.
+szRes char[] Reserved. The maximum length is 256 bytes.
+B.3 HPNet_LOG_CONFIG
+Log Parameter Structure
+Member Data Type Description
+iLevel int Log level: 0-disabled, 1-DEBUG, 2-WARN
+(default), 3-ERROR.
+szPath char[] Log saving path, whose maximum length is
+"MAX_PATH" (256 bytes). The default path is
+the "logs" folder of the current directory.
+szRes char[] Reserved. The maximum length is 256 bytes.
+B.4 HPNet_PLATFORM_ADDR
+Structure about Hik-Partner Pro Address Information
+Member Data Type Description
+szAddr char[] Hik-Partner Pro address, whose maximum
+length is "MAX_DOMAIN_LEN" (1024 bytes).
+szRes char[] Reserved. The maximum length is 1024 bytes.
+B.5 HPNet_PLAYBACK_PARAM
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+41
+=====PAGE 47=====
+Playback Parameter Structure
+Member Data Type Description
+hPlayWnd HWND Display window handle.
+iChannelNo int Channel No.
+pDataCallBack PlayBackCallBack Callback function of playback.
+szStartTime char[] Start time of playback, format: yyyy-MM-dd
+hh:mm:ss. The maximum length is "MAX_TIME_
+LEN" (24 bytes).
+Note
+The interval between start time and end time is
+suggested to be lager than 10 seconds.
+szStopTime char[] End time of playback, format: yyyy-MM-dd
+hh:mm:ss. The maximum length is "MAX_TIME_
+LEN" (24 bytes).
+Note
+The interval between start time and end time is
+suggested to be lager than 10 seconds.
+szSafeKey char[] Video encryption key, it should be set to 0 if the
+video is not encrypted. The maximum length is
+"MAX_SAFEKEY_LEN" (64 bytes).
+szRes char[] Reserved. The maximum length is 256 bytes.
+B.6 HPNet_PREVIEW_PARAM
+Structure about Live View Parameters
+Member Data Type Description
+hPlayWnd HWND Display window handle.
+iStreamType int Stream type: 0-main stream; 1-sub-stream.
+pDataCallBack PreviewCallBack Callback function of live view.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+42
+=====PAGE 48=====
+Member Data Type Description
+szSafeKey char[] Video encryption key, it should be set to 0 if the
+video is not encrypted. The maximum length is
+"MAX_SAFEKEY_LEN" (64 bytes).
+szRes char[] Reserved. The maximum length is 256 bytes.
+B.7 HPNet_SEARCH_PARAM
+Search Parameter Structure
+Member Data Type Description
+iChannelNo int Channel No.
+szStartTime char[] Start time of search, format: yyyy-MM-dd
+hh:mm:ss. The maximum length is "MAX_TIME_
+LEN" (24 bytes).
+szStopTime char[] End time of search, format: yyyy-MM-dd
+hh:mm:ss. The maximum length is "MAX_TIME_
+LEN" (24 bytes).
+iRecordType int Video source type: 0-local video.
+pCallBack SearchFileCallBack * Callback function of video search.
+szRes char[] Reserved. The maximum length is 256 bytes.
+B.8 HPNet_VOICETALK_PARAM
+Structure about Two-Way Audio Parameters
+Member Data Type Description
+iChannelNo int Channel No.
+pMsgCallBack VoiceTalkMessageCall
+Back *
+Callback function of two-way audio.
+szRes char[] Reserved. The maximum length is 256 bytes.
+B.9 HPNet_RECT
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+43
+=====PAGE 49=====
+Structure about Display Area Parameters
+Member Data Type Description
+left unsigned long The X-coordinate of the left
+side of the rectangle.
+top unsigned long The Y-coordinate of the top of
+the rectangle.
+right unsigned long The X-coordinate of the right
+side of the rectangle.
+bottom unsigned long The Y-coordinate of the bottom
+of the rectangle.
+szRes[256] char Reserved.
+B.10 HPNet_PLAY_SYSTEM_TIME
+Structure about Time Format
+Member Data Type Description
+dwYear unsigned long Year
+dwMon unsigned long Month
+dwDay unsigned long Day
+dwHour unsigned long Hour
+dwMin unsigned long Minute
+dwSec unsigned long Second
+dwMs unsigned long Millisecond
+szRes[256] char Reserved.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+44
+=====PAGE 50=====
+Appendix C. Enumeration
+C.1 HPNet_LOCAL_CFG_TYPE
+Enumeration about Local Configuration Types
+Enumeration Type Macro Definition
+Value
+Description
+HPNet_LOCAL_CFG_TYPE_
+PLATFORM_ADDR
+0 Hik-Partner Pro address
+HPNet_LOCAL_CFG_TYPE_LOG 3 Log parameters
+HPNet_LOCAL_CFG_TYPE_AK_AUTH 4 Set authentication parameters of APP
+Key
+C.2 HPNet_PICTURE_TYPE
+Enumeration about Picture Types
+Enumeration Type Macro Definition Value Description
+HPNet_BMP 0 BMP picture
+HPNet_JPEG 1 JPEG picture
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+45
+=====PAGE 51=====
+Appendix D. Request and Response Messages
+D.1 JSON_SearchResult
+JSON message about search results
+Message Field Description
+Field Name Req. or Opt. Data Type Description
+FileList Req. array Searched file information list.
+EndTime Req. string End time of search, format: "YYYY-
+MM-DD hh:mm:ss".
+StartTime Req. string Start time of search, format: "YYYY-
+MM-DD hh:mm:ss".
+FileSize Req. int Number of files.
+Message Example
+{
+  "FileList":[{
+    "EndTime":"2020-03-25 11:27:27",
+    "StartTime":"2020-03-25 10:47:31"
+  }],
+  "FileSize":1
+}
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+46
+=====PAGE 52=====
+Appendix E. Macro Definitions
+Macro Definition Value
+MAX_DOMAIN_LEN 1024
+ARC_ID_LEN 64
+ARC_KEY_LEN 64
+MAX_SAFEKEY_LEN 64
+MAX_TIME_LEN 24
+MAX_PATH 256
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+47
+=====PAGE 53=====
+Appendix F. HPNetSDK Error Code
+Hik-Partner Pro Errors
+Error Name Error Code Description
+LAP026301 301 Getting token failed.
+LAP026302 302 Invalid AK or ARC ID.
+LAP026303 303 Invalid SK or ARC key.
+LAP026304 304 Invalid token.
+LAP026305 305 The token expired.
+LAP026306 306 Invalid device serial No.
+LAP026307 307 Invalid offset (KAFKA).
+LAP026308 308 Calling failed.
+LAP026309 309 The IP address is locked.
+LAP026310 310 Subscribing to device alarms failed.
+LAP026311 311 The ARC service is not enabled for device.
+LAP026312 312 The site is not authorized to ARC company.
+LAP026313 313 The site is already authorized to ARC company.
+LAP026314 314 The ARC service is already enabled for device.
+LAP026315 315 The ARC information does not exist.
+LAP026316 316 The installer is not authorized to ARC.
+LAP026317 317 The device does not exist or is not authorized to
+ARC.
+LAP026318 318 The site does not exists or is not authorized to
+ARC company.
+LAP026319 319 The email address already exists.
+LAP026320 320 The ARC ID already exists.
+LAP026321 321 The ARC Key already exists.
+LAP026322 322 Database operation failed: enabling ARC service
+for device failed.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+48
+=====PAGE 54=====
+Error Name Error Code Description
+LAP026323 323 Database operation failed: authorizing site to
+ARC company failed.
+LAP026324 324 Database operation failed: disabling ARC service
+for device failed.
+LAP026325 325 Database operation failed: withdrawing site
+authorization from ARC company failed.
+LAP026326 326 Send KAFKA message failed: enable ARC service
+for device.
+LAP026327 327 Send KAFKA message failed: disable ARC service
+for device.
+LAP026328 328 Database operation failed: search for ARC
+company and device related information.
+LAP026329 329 Database operation failed: disable ARC service
+for all devices of the site
+LAP026330 330 Deauthorizing device from ARC company failed.
+LAP026331 331 Authorizing device to ARC company failed.
+LAP026332 332 Database operation failed: getting group ID of
+site failed.
+LAP026333 333 Device authorization status error.
+LAP026334 334 The site does not exist.
+LAP026335 335 The device does not exist.
+LAP026336 336 KAFKA operation failed.
+LAP026337 337 The account is not granted with video
+permissions of the device.
+LAP034000 34000 No permission for the account to access the
+device.
+LAP500007 500007 The request times have exceeded the limit.
+INS Errors
+Error Name Error Code Description
+INS_ERROR_NOERROR 0 No error.
+INS_ERROR_LOAD_RTSP_FAILED 1 Loading RTSP library failed.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+49
+=====PAGE 55=====
+Error Name Error Code Description
+INS_ERROR_LOAD_PLAYCTRL_FAILED 2 Loading PlayCtrl library failed.
+INS_ERROR_LOAD_SYSTRANSFORM_
+FAILED
+3 Loading SystemTransform library
+failed.
+INS_ERROR_LOAD_HTTPCLIENT_
+FAILED
+4 Loading HTTP library failed.
+INS_ERROR_PARAMETER_ERROR 5 Incorrect parameter.
+INS_ERROR_ORDER_ERROR 6 Incorrect calling order.
+INS_ERROR_ALLOC_RESOURCE_
+FAILED
+7 Allocating resource failed.
+INS_ERROR_NOT_INITLIB 8 Uninitialized.
+INS_ERROR_OPERTION_NOSUPPORT 9 Operation not supported.
+INS_ERROR_OPENFILE_ERROR 10 Opening file failed.
+INS_ERROR_WRITEFILE_ERROR 11 Writing to file failed.
+INS_ERROR_READFILE_ERROR 12 Reading from file failed.
+INS_ERROR_INIT_HPR_FAILED 13 Initializing HPR failed.
+INS_ERROR_AUDIO_MONOPOLIZED 14 Sound card is occupied exclusively.
+INS_ERROR_CREATE_SOCKET_ERROR 15 Creating socket failed.
+INS_ERROR_NETWORK_CONNECT_
+FAILED
+16 Connection failed.
+INS_ERROR_NETWORK_SEND_ERROR 17 Sending failed.
+INS_ERROR_NETWORK_RECV_ERROR 18 Receiving failed.
+INS_ERROR_NETWORK_SEND_
+TIMEOUT
+19 Sending timed out.
+INS_ERROR_NETWORK_RECV_
+TIMEOUT
+20 Receiving timed out.
+INS_ERROR_NETWORK_RESOLVE_
+FAILED
+21 Parsing domain name failed.
+INS_ERROR_XML_PARSE_ERROR 22 Parsing XML failed.
+INS_ERROR_XML_NODE_ERROR 23 Parsing XML node failed.
+INS_ERROR_NO_EXCEL_DRIVER_
+ERROR
+24 Excel driver not installed.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+50
+=====PAGE 56=====
+Error Name Error Code Description
+INS_ERROR_PARSE_URL_FAILED 25 Parsing URL failed.
+INS_ERROR_LOADRTSPSDKPROC_
+ERROR
+26 No RTSP API found.
+INS_ERROR_LOADPLAYERSDKPROC_
+ERROR
+27 No API of PlayCtrl library found.
+INS_ERROR_
+LOADSYSTRANSFORMPROC_ERROR
+28 No API of SystemTransform library
+found.
+INS_ERROR_LOADHTTPSDKPROC_
+ERROR
+29 No API of HTTP library found.
+INS_ERROR_START_WAVEIN_FAILED 30 Starting audio collection failed.
+INS_ERROR_START_WAVEOUT_
+FAILED
+31 Audio on failed.
+INS_ERROR_INIT_G722_CODEC_
+FAILED
+32 Initializing G722 encoding and
+decoding failed.
+INS_ERROR_NOT_ENOUGH_DISK_
+FREESPACE
+33 Insufficient disk space.
+INS_ERROR_FILE_ALREADY_EXIST 34 File already exists.
+INS_ERROR_LOAD_PPV_FAILED 35 Loading PPV library failed.
+INS_ERROR_LOADPPVSDKPROC_
+ERROR
+36 No API of libPPVClient found.
+INS_ERROR_LOAD_STUN_FAILED 37 Loading STUN library failed.
+INS_ERROR_LOADSTUNSDKPROC_
+ERROR
+38 No API of StunClientLib found.
+INS_ERROR_RECORD_FILE_NOT_
+EXIST
+39 No video file found in the specific
+time period.
+INS_ERROR_FAILED_RTSP_PORT 40 Getting RTSP port No. failed when
+getting stream via PSIA.
+INS_ERROR_SSL_CONNECT_FAILED 41 SSL connection failed.
+INS_ERROR_JSON_PARSE_ERROR 42 Parsing JSON failed.
+INS_ERROR_LOADCASSDKPROC_
+ERROR
+43 No API of libCASClient found.
+INS_ERROR_LOAD_CAS_FAILED 44 Loading CASClient library failed.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+51
+=====PAGE 57=====
+Error Name Error Code Description
+INS_ERROR_OPERATIONCODE_FAILED 45 Getting operation code failed.
+INS_ERROR_LOAD_GETHDSIGN_
+FAILED
+46 Loading libGetHDSign library failed.
+INS_ERROR_HDSIGN_FAILED 47 Getting device attribute code failed.
+INS_ERROR_NULL_ADDRESS 48 No IP address returned.
+INS_ERROR_RTSP_INIT_FAILED 50 Initialization failed.
+INS_ERROR_RTSP_NOT_INIT 51 Uninitialized.
+INS_ERROR_RTSP_PARSE_ERROR 52 Parsing failed.
+INS_ERROR_RTSP_STATUS_ERROR 53 Status exception.
+INS_ERROR_RTSP_INIT_RTP_ERROR 54 Initializing RTP failed.
+INS_ERROR_RTSP_CREATE_SOCKET_
+ERROR
+55 Creating socket failed.
+INS_ERROR_RTSP_CONNECT_FAILED 56 Connection failed.
+INS_ERROR_RTSP_HTTP_GET_ERROR 57 HTTP GET operation failed.
+INS_ERROR_RTSP_HTTP_POST_
+ERROR
+58 HTTP POST operation failed.
+INS_ERROR_RTSP_GETPORT_FAILED 59 Getting port No. failed.
+INS_ERROR_PLAYM4_NOERROR 100 No error.
+INS_ERROR_PLAYM4_PARA_OVER 101 Invalid input parameter.
+INS_ERROR_PLAYM4_ORDER_ERROR 102 Incorrect calling order.
+INS_ERROR_PLAYM4_TIMER_ERROR 103 Creating multimedia clock failed.
+INS_ERROR_PLAYM4_DEC_VIDEO_
+ERROR
+104 Decoding video data failed.
+INS_ERROR_PLAYM4_DEC_AUDIO_
+ERROR
+105 Decoding audio data failed.
+INS_ERROR_PLAYM4_ALLOC_
+MEMORY_ERROR
+106 Allocating memory failed.
+INS_ERROR_PLAYM4_OPEN_FILE_
+ERROR
+107 Opening file failed.
+INS_ERROR_PLAYM4_CREATE_OBJ_
+ERROR
+108 Creating thread or object failed
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+52
+=====PAGE 58=====
+Error Name Error Code Description
+INS_ERROR_PLAYM4_CREATE_
+DDRAW_ERROR
+109 Creating DirectDraw object failed.
+INS_ERROR_PLAYM4_CREATE_
+OFFSCREEN_ERROR
+110 Creating off-​screen surface failed.
+INS_ERROR_PLAYM4_BUF_OVER 111 Buffer overflow.
+INS_ERROR_PLAYM4_CREATE_
+SOUND_ERROR
+112 Creating audio channel failed.
+INS_ERROR_PLAYM4_SET_VOLUME_
+ERROR
+113 Adjusting volume failed.
+INS_ERROR_PLAYM4_SUPPORT_FILE_
+ONLY
+114 Only supports playing file.
+INS_ERROR_PLAYM4_SUPPORT_
+STREAM_ONLY
+115 Only supports playing stream.
+INS_ERROR_PLAYM4_SYS_NOT_
+SUPPORT
+116 System not supported.
+INS_ERROR_PLAYM4_FILEHEADER_
+UNKNOWN
+117 No file header.
+INS_ERROR_PLAYM4_VERSION_
+INCORRECT
+118 The versions of decoder and encoder
+mismatched.
+INS_ERROR_PLAYM4_INIT_DECODER_
+ERROR
+119 Initializing decoder failed.
+INS_ERROR_PLAYM4_CHECK_FILE_
+ERROR
+120 Unknown file data.
+INS_ERROR_PLAYM4_INIT_TIMER_
+ERROR
+121 Initializing multimedia clock failed.
+INS_ERROR_PLAYM4_BLT_ERROR 122 BLT error
+INS_ERROR_PLAYM4_UPDATE_ERROR 123 Updating failed.
+INS_ERROR_PLAYM4_OPEN_FILE_
+ERROR_MULTI
+124 Opening video and audio stream file
+failed.
+INS_ERROR_PLAYM4_OPEN_FILE_
+ERROR_VIDEO
+125 Opening video stream file failed.
+INS_ERROR_PLAYM4_JPEG_
+COMPRESS_ERROR
+126 JPEG picture compression failed.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+53
+=====PAGE 59=====
+Error Name Error Code Description
+INS_ERROR_PLAYM4_EXTRACT_NOT_
+SUPPORT
+127 This version of the file is not
+supported.
+INS_ERROR_PLAYM4_EXTRACT_
+DATA_ERROR
+128 Extracting video data failed.
+INS_ERROR_PLAYM4_SECRET_KEY_
+ERROR
+129 Invalid key.
+INS_ERROR_PLAYM4_DECODE_
+KEYFRAME_ERROR
+130 Decoding key frame failed.
+INS_ERROR_PLAYM4_NEED_MORE_
+DATA
+131 Insufficient data.
+INS_ERROR_PLAYM4_INVALID_PORT 132 Invalid port No.
+INS_ERROR_PLAYM4_NOT_FIND 133 Searching failed.
+INS_ERROR_PLAYM4_FAIL_
+UNKNOWN
+199 Unknown error.
+INS_ERROR_PWD_ERROR 401 Incorrect password.
+INS_ERROR_FORMAT_ERROR 501 Formating failed.
+INS_ERROR_FORMATING 400 Formating.
+INS_ERROR_STREAM_LIMIT 410 No more streaming channel is
+allowed.
+INS_ERROR_NO_RECORD 402 Playback by time failed. No video
+found.
+INS_ERROR_EDEFENSE_NO_SUPPORT 402 Arming not supported.
+INS_ERROR_FAILED 500 Executing command failed.
+INS_ERROR_DEV_NOT_ONLINE 801 Device offline.
+INS_ERROR_PRIVACY 409 In privacy protection mode.
+INS_ERROR_V17_COMMON_BASE 2000 /
+INS_ERROR_V17_GET_
+OPERATIONCODE_ERROR
+2001 Getting operation code failed.
+INS_ERROR_V17_GET_TOKEN_ERROR 2002 Getting streaming token failed.
+INS_ERROR_V17_
+SETAUDIOINCALLBACK_ERROR
+2003 Setting audio collection callback
+failed.
+INS_ERROR_V17_STARTPLAY_ERROR 2004 Audio on failed.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+54
+=====PAGE 60=====
+Error Name Error Code Description
+INS_ERROR_V17_STARTAUDIOIN_
+ERROR
+2005 Starting audio collection failed.
+INS_ERROR_V17_TTS_CREATETALK_
+ERROR
+2006 Creating talk failed.
+INS_ERROR_V17_TTS_
+SETDATACALLBACK_ERROR
+2007 Setting data callback failed.
+INS_ERROR_V17_TTS_
+SETMSGCALLBACK_ERROR
+2008 Setting message callback failed.
+INS_ERROR_V17_TTS_STARTTALK_
+ERROR
+2009 Starting talk failed.
+INS_ERROR_V17_CAS_
+CREATESESSION_ERROR
+2010 Creating session failed.
+INS_ERROR_V17_CAS_
+VOICETALKSTART_ERROR
+2011 Starting two-way audio failed.
+INS_ERROR_V17_PERMANENTKEY_
+EXCEPTION
+2012 Invalid key. The key in plain text is not
+the same with in MD5.
+INS_ERROR_V17_VTDU_OPERKEY_
+ERROR
+2013 Incorrect operation code returned by
+VTDU. Or incorrect signaling key.
+INS_ERROR_V17_STOPAUDIOIN_
+ERROR
+2014 Stopping audio collection failed.
+INS_ERROR_V17_STOPPLAY_ERROR 2015 Audio off failed.
+INS_ERROR_V17_STOPAUDIOIN_SUCC 2016 Audio collection is stopped.
+INS_ERROR_V17_STOPPLAY_SUCC 2017 Audio off.
+INS_ERROR_V17_VTDU_TIMEOUT 2021 Sream Media Server sending or
+receiving signaling timed out.
+INS_ERROR_V17_VTDU_CKECK_
+TOKEN
+2022 Verifying token failed.
+INS_ERROR_V17_CLIENT_URL_ERROR 2023 Invalid client URL format.
+INS_ERROR_V17_VTDU_CLIENT_
+TIMEOUT
+2025 The VTDU client receiving response
+timed out.
+INS_ERROR_V17_STREAM_SESSION_
+ERROR
+2026 Streaming session error.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+55
+=====PAGE 61=====
+Error Name Error Code Description
+INS_ERROR_V17_WAIT_HEADER_
+TIMEOUT
+2027 Waiting for steam header timed out.
+INS_ERROR_V17_USER_STOP 2028 Stopped by user.
+INS_ERROR_V17_DECRYPT_ERROR 2029 Decryption failed.
+INS_ERROR_V17_VTDU_CREATE_
+SESSION
+2031 Creating streaming session failed.
+INS_ERROR_V17_VTDU_DESTORY_
+SESSION
+2032 Destroying streaming session failed.
+INS_ERROR_V17_VTDU_START 2033 Starting streaming failed.
+INS_ERROR_V17_VTDU_STOP 2034 Stopping streaming failed.
+INS_ERROR_V17_VTDU_PAUSE 2035 Pausing streaming failed.
+INS_ERROR_V17_VTDU_RESUME 2036 Resuming streaming failed.
+INS_ERROR_V17_VTDU_CHANGE_
+RATE
+2037 Changing streaming rate failed.
+INS_ERROR_V17_VTDU_TOKEN_NO_
+AUTHORITY
+2044 No token permission.
+INS_ERROR_V17_VTDU_SESSION_
+NO_EXIST
+2045 The session does not exist.
+INS_ERROR_V17_VTDU_TOKEN_
+OTHER
+2046 Token verification exception.
+INS_ERROR_V17_VTDU_TOKEN_
+NOCONNECT_VTM
+2047 Connecting to VTM failed.
+INS_ERROR_V17_VTDU_TOKEN_
+NOCONNECT_VTDU
+2048 Connecting to VTDU failed.
+INS_ERROR_V17_INVALID_DEVICE_
+CHANNAL
+2049 Invalid device channel.
+INS_ERROR_V17_DEVICE_
+UNSUPPORT_STREAMTYPE
+2050 Stream type not supported.
+INS_ERROR_V17_DEVICE_
+UNCONNECT_VTDU
+2051 Connecting to Stream Media Server
+failed.
+INS_ERROR_V17_CLIENT_ERROR_
+CASIP
+2052 Incorrect CAS address.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+56
+=====PAGE 62=====
+Error Name Error Code Description
+INS_ERROR_V17_VIDEO_SHARED_
+TIMEEND
+2053 Video sharing ended.
+INS_ERROR_V17_VTDU_RECV_
+HEADER_TIMEOUT
+2054 Stream Media Server receiving stream
+header timed out for over 8 seconds.
+INS_ERROR_V17_VTDU_VTDU_
+IPARAMTYPE_ERROR
+2055 Invalid parameter type.
+INS_ERROR_V17_GET_
+OPERATIONCODE_PARAMETER_
+ERROR
+2056 Getting operation code failed.
+INS_ERROR_V17_REGET_
+OPERATIONCODE_DEV_NOT_FOUND
+2057 No device found.
+INS_ERROR_V17_GETTOKEN_URL_
+OR_CLIENTSESSION_NULL
+2058 Getting Token failed.
+INS_ERROR_V17_GETTOKEN_EMPTY_
+TOKEN
+2059 The obtained Token is empty.
+INS_ERROR_V17_FIND_FILE_FAILED 2060 No available file found.
+INS_ERROR_PRIVATE_VTDU_CLN_
+ERR_CODE
+2200 Client error.
+INS_ERROR_PRIVATE_VTDU_BAD_
+MSG
+2204 Parsing signaling message failed.
+INS_ERROR_PRIVATE_VTDU_NO_
+ENOUGH_ROOM
+2205 Insufficient memory.
+INS_ERROR_PRIVATE_VTDU_INVALID_
+VTDU_HOST
+2208 Parsing VTDU address returned by
+VTM failed.
+INS_ERROR_PRIVATE_VTDU_INVALID_
+SSN_STREAMKEY
+2210 Parsing the length of session
+identification returned by VTM failed.
+INS_ERROR_PRIVATE_VTDU_
+ALLOCATE_SOCKET_FAIL
+2222 Getting system socket failed.
+INS_ERROR_PRIVATE_VTDU_
+CONNECT_SRV_FAIL
+2224 Connecting to server failed.
+INS_ERROR_PRIVATE_VTDU_
+REQUEST_TIMEOUT
+2225 No server response returned for the
+client request.
+INS_ERROR_PRIVATE_VTDU_
+DISCONNECTED_LINK
+2226 Link disconnected.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+57
+=====PAGE 63=====
+Error Name Error Code Description
+NS_ERROR_PRIVATE_VTDU_ERR 2201 General error returned.
+NS_ERROR_PRIVATE_VTDU_NULL_
+PTR
+2202 Input parameter is null pointer.
+NS_ERROR_PRIVATE_VTDU_INVALID_
+PARAS
+2203 Invalid input parameter.
+NS_ERROR_PRIVATE_VTDU_BAD_
+MSG
+2204 Parsing signaling message failed.
+NS_ERROR_PRIVATE_VTDU_NO_
+ENOUGH_ROOM
+2205 Insufficient memory.
+NS_ERROR_PRIVATE_VTDU_INVALID_
+MSGHEAD
+2206 Incorrect protocol format. Or message
+body length exceeds the maximum
+length.
+NS_ERROR_PRIVATE_VTDU_INVALID_
+SERIAL
+2207 Invalid device serial No. length.
+NS_ERROR_PRIVATE_VTDU_INVALID_
+STREAMURL
+2208 Invalid streaming URL length.
+NS_ERROR_PRIVATE_VTDU_INVALID_
+VTDU_HOST
+2209 Parsing VTDU address returned by
+VTM failed.
+NS_ERROR_PRIVATE_VTDU_INVALID_
+PEER_HOST
+2210 Parsing cascading VTDU address
+returned by VTM failed.
+NS_ERROR_PRIVATE_VTDU_INVALID_
+SSN_STREAMKEY
+2211 Parsing the length of session
+identification returned by VTM failed.
+NS_ERROR_PRIVATE_VTDU_INVALID_
+STREAM_HEAD
+2212 Invalid returned stream header
+length.
+NS_ERROR_PRIVATE_VTDU_INVALID_
+STREAM_SSN
+2213 Invalid session length.
+NS_ERROR_PRIVATE_VTDU_
+DATAOUT_CALLBACK_UNREG
+2214 Callback function not registered.
+NS_ERROR_PRIVATE_VTDU_NO_
+STREAM_SSN
+2215 No session identification in the
+successful response.
+NS_ERROR_PRIVATE_VTDU_NO_
+STREAM_HEAD
+2216 No stream header in the successful
+response.
+NS_ERROR_PRIVATE_VTDU_NO_
+STREAM
+2217 No data stream.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+58
+=====PAGE 64=====
+Error Name Error Code Description
+NS_ERROR_PRIVATE_VTDU_PB_
+PARSE_FAILURE
+2218 Parsing signaling message body PB
+failed.
+NS_ERROR_PRIVATE_VTDU_PB_
+ENCAPSULATE_FAILURE
+2219 Encapsulating signaling message body
+PB failed.
+NS_ERROR_PRIVATE_VTDU_
+MEMALLOC_FAIL
+2220 Applying for system memory failed.
+NS_ERROR_PRIVATE_VTDU_
+VTDUSRV_NOT_SET
+2221 Getting VTDU address failed.
+NS_ERROR_PRIVATE_VTDU_NOT_
+SUPPORTED
+2222 Not supported on the client.
+NS_ERROR_PRIVATE_VTDU_
+ALLOCATE_SOCKET_FAIL
+2223 Getting system socket failed.
+NS_ERROR_PRIVATE_VTDU_INVALID_
+STREAM_SSN_ID
+2224 StreamSsnId mismatched.
+NS_ERROR_PRIVATE_VTDU_
+CONNECT_SRV_FAIL
+2225 Connecting server failed.
+NS_ERROR_PRIVATE_VTDU_
+REQUEST_TIMEOUT
+2226 No server response returned for the
+client request.
+NS_ERROR_PRIVATE_VTDU_
+DISCONNECTED_LINK
+2227 Link disconnected.
+NS_ERROR_PRIVATE_VTDU_NO_
+CONNECTION
+2228 No streaming connection.
+NS_ERROR_PRIVATE_VTDU_STREAM_
+END_SUCC
+2229 Streaming ended.
+NS_ERROR_PRIVATE_VTDU_STREAM_
+DATAKEY_CHECK_FAIL
+2230 Client anti-​streaming verificatin failed.
+NS_ERROR_PRIVATE_VTDU_TCP_
+BUFFER_FULL
+223 The buffer for processing the TCP
+packet splicing on application layer is
+full.
+NS_ERROR_PRIVATE_VTDU_INVALID_
+STATUS_CHANGE
+2232 Invalid status migration.
+NS_ERROR_PRIVATE_VTDU_BAD_
+STATUS
+2233 Invalid client status.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+59
+=====PAGE 65=====
+Error Name Error Code Description
+NS_ERROR_PRIVATE_VTDU_VTM_
+VTDUINFO_REQ_TMOUT
+2234 Sending streaming request to VTM
+timed out or CAS response timed out.
+NS_ERROR_PRIVATE_VTDU_PROXY_
+STARTSTREAM_REQ_TMOUT
+2235 Sending streaming request to proxy
+server timed out.
+NS_ERROR_PRIVATE_VTDU_PROXY_
+KEEPALIVE_REQ_TMOUT
+2236 Sending keepalive streaming request
+to proxy server timed out.
+NS_ERROR_PRIVATE_VTDU_
+STARTSTREAM_REQ_TMOUT
+2237 Sending streaming request to VTDU
+server timed out.
+NS_ERROR_PRIVATE_VTDU_
+KEEPALIVE_REQ_TMOUT
+2238 Sending keepalive streaming request
+to VTDU timed out.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+402
+2602 No video file found for playback.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+403
+2603 The operation code or signaling key
+mismatches.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+404
+2604 Device offline.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+405
+2605 Streaming Media Server sending or
+accepting signaling timed out.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+406
+2606 Invalid token.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+407
+2607 Incorrect client URL format.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+409
+2609 Privacy protection enabled for live
+view.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+410
+2610 Device connection limit reached.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+411
+2611 Token has no permission.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+412
+2612 Session does not exist.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+413
+2613 Token verification exception.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+415
+2615 Incorrect device channel No.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+60
+=====PAGE 66=====
+Error Name Error Code Description
+INS_ERROR_PRIVATE_VTDU_STATUS_
+451
+2651 Stream type not supported.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+452
+2652 Connecting to Stream Media Server
+failed.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+454
+2654 Video sharing ended.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+491
+2691 Same request in process. Process
+denied.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+500
+2700 Stream Media Server error.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+503
+2703 VTM: Allocating VTDU server failed.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+544
+2744 Device: No video source.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+545
+2745 Video sharing ended.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+546
+2746 Up to two channels are allowed to get
+stream at the same time.
+INS_ERROR_PRIVATE_VTDU_STATUS_
+556
+2756 Verifying ticket failed.
+INS_ERROR_CASLIB_BASE 3000 /
+INS_ERROR_CASLIB_MSG_UNKNOW_
+ERROR
+3001 Unknown error.
+INS_ERROR_CASLIB_MSG_PARAMS_
+ERROR
+3002 Incorrect message parameter.
+INS_ERROR_CASLIB_MSG_PARSE_
+FAILED
+3003 Parsing message failed.
+INS_ERROR_CASLIB_MSG_
+COMMAND_UNKNOW
+3006 Invalid command.
+INS_ERROR_CASLIB_MSG_
+COMMAND_NO_LONGER_
+SUPPORTED
+3007 Outdated command.
+INS_ERROR_CASLIB_MSG_
+COMMAND_NOT_SUITABLE
+3008 Incorrect command.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+61
+=====PAGE 67=====
+Error Name Error Code Description
+INS_ERROR_CASLIB_MSG_
+CHECKSUM_ERROR
+3011 Incorrect verification code.
+INS_ERROR_CASLIB_MSG_VERSION_
+UNKNOW
+3016 Incorrect protocol version.
+INS_ERROR_CASLIB_MSG_VERSION_
+NO_LONGER_SUPPORTED
+3017 The protocol version is too low.
+INS_ERROR_CASLIB_MSG_VERSION_
+FORBIDDEN
+3018 Protocol version forbidden.
+INS_ERROR_CASLIB_MSG_SERIAL_
+NOT_FOR_CIVIL
+3021 Parsing serial No. failed.
+INS_ERROR_CASLIB_MSG_SERIAL_
+FORBIDDEN
+3022 Serial No. forbidden.
+INS_ERROR_CASLIB_MSG_SERIAL_
+DUPLICATE
+3023 Duplicate serial No.
+INS_ERROR_CASLIB_MSG_SERIAL_
+FLUSHED_IN_A_SECOND
+3024 Requesting for same serial number
+too frequently.
+INS_ERROR_CASLIB_MSG_SERIAL_
+NO_LONGER_SUPPORTED
+3025 Serial No. no longer supported.
+INS_ERROR_CASLIB_MSG_LOCAL_
+SERVER_BUSY
+3031 No local server response.
+INS_ERROR_CASLIB_MSG_LOCAL_
+SERVER_REFUSED
+3032 Denied by local server.
+INS_ERROR_CASLIB_REG_CANNOT_
+AFFORD_PU
+3033 Receiving request failed.
+INS_ERROR_CASLIB_REG_CRYPTO_
+UNMATCHED
+3034 Device encryption algorithm
+mismatches.
+INS_ERROR_CASLIB_MSG_DEV_TYPE_
+INVAILED
+3036 Invalid device type.
+INS_ERROR_CASLIB_MSG_DEV_TYPE_
+NO_LONGGER_SUPPORTED
+3037 Device type no longer supported.
+INS_ERROR_CASLIB_MSG_PU_BUSY 3041 No device response.
+INS_ERROR_CASLIB_MSG_
+OPERATION_FAILED
+3042 Incorrect operation code.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+62
+=====PAGE 68=====
+Error Name Error Code Description
+INS_ERROR_CASLIB_PU_NO_
+CRYPTO_FOUND
+3043 No encryption algorithm found in
+device or on platform.
+INS_ERROR_CASLIB_MSG_PU_
+REFUSED
+3044 Denied.
+INS_ERROR_CASLIB_MSG_PU_NO_
+RESOURCE
+3045 No available resource.
+INS_ERROR_CASLIB_MSG_PU_
+CHANNEL_ERROR
+3046 Incorrect channel No.
+INS_ERROR_CASLIB_SYSTEM_
+COMMAND_PU_COMMAND_
+UNSUPPORTED
+3047 Command not supported.
+INS_ERROR_CASLIB_SYSTEM_
+COMMAND_PU_NO_RIGHTS_TO_
+DO_COMMAND
+3048 No permission.
+INS_ERROR_CASLIB_MSG_NO_
+SESSION_FOUND
+3049 No session found.
+INS_ERROR_CASLIB_PREVIEW_
+CHANNEL_BUSY
+3051 Channel is sending stream.
+INS_ERROR_CASLIB_PREVIEW_
+CLIENT_BUSY
+3052 Streaming address duplicated.
+INS_ERROR_CASLIB_PREVIEW_
+STREAM_UNSUPPORTED
+3053 Stream type not supported.
+INS_ERROR_CASLIB_PREVIEW_
+TRANSPORT_UNSUPPORTED
+3054 Transmission mode not supported.
+INS_ERROR_CASLIB_PREVIEW_
+CONNECT_SERVER_FAIL
+3055 Connecting to Stream Media Server
+failed.
+INS_ERROR_CASLIB_PREVIEW_
+QUERY_WLAN_INFO_FAIL
+3056 Checking device WAN exit address
+failed.
+INS_ERROR_CASLIB_RECORD_
+SEARCH_START_TIME_ERROR
+3061 Searching for recording start time
+failed.
+INS_ERROR_CASLIB_RECORD_
+SEARCH_STOP_TIME_ERROR
+3062 Searching for recording end time
+failed.
+INS_ERROR_CASLIB_RECORD_
+SEARCH_FAIL
+3063 Searching for video failed.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+63
+=====PAGE 69=====
+Error Name Error Code Description
+INS_ERROR_CASLIB_PLAYBACK_TYPE_
+UNSUPPORTED
+3066 Playback type not supported.
+INS_ERROR_CASLIB_PLAYBACK_NO_
+FILE_MATCHED
+3067 No file found.
+INS_ERROR_CASLIB_PLAYBACK_
+START_TIME_ERROR
+3068 Incorrect start time.
+INS_ERROR_CASLIB_PLAYBACK_
+STOP_TIME_ERROR
+3069 Incorrect end time.
+INS_ERROR_CASLIB_PLAYBACK_NO_
+FILE_FOUND
+3070 No video in this time period.
+INS_ERROR_CASLIB_PLAYBACK_
+CONNECT_SERVER_FAIL
+3071 Connecting to playback server failed.
+INS_ERROR_CASLIB_TALK_ENCODE_
+TYPE_UNSUPPORTED
+3076 Audio encoding type not supported.
+INS_ERROR_CASLIB_TALK_CHANNEL_
+BUSY
+3077 The two-way audio of this channel is
+already started.
+INS_ERROR_CASLIB_TALK_CLIENT_
+BUSY
+3078 Connection with the target address is
+already established.
+INS_ERROR_CASLIB_TALK_
+UNSUPPORTED
+3079 Two-way audio not supported.
+INS_ERROR_CASLIB_TALK_CHANNO_
+ERROR
+3080 Incorrect channel No.
+INS_ERROR_CASLIB_TALK_CONNECT_
+SERVER_FAILED
+3081 Connecting to audio server failed.
+INS_ERROR_CASLIB_TALK_CONNECT_
+REFUSED
+3082 Device denied.
+INS_ERROR_CASLIB_TALK_CONNECT_
+CAPACITY_LIMITED
+3083 Device resource is limited.
+INS_ERROR_CASLIB_FORMAT_NO_
+LOCAL_STORAGE
+3086 No local storage.
+INS_ERROR_CASLIB_FORMAT_
+FORMATING
+3087 Formating.
+INS_ERROR_CASLIB_FORMAT_FAILED 3088 Formating failed.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+64
+=====PAGE 70=====
+Error Name Error Code Description
+INS_ERROR_CASLIB_UPGRADE_PU_
+REQUEST_REFUSED
+3091 Device upgrade request denied by
+server.
+INS_ERROR_CASLIB_UPGRADE_PU_
+REQUEST_VERSION_NOT_FOUND
+3092 No request version found.
+INS_ERROR_CASLIB_UPGRADE_PU_
+REQUEST_UNNEEDED
+3093 Upgrade is not required.
+INS_ERROR_CASLIB_UPGRADE_PU_
+REQUEST_NO_SERVER_ONLINE
+3094 No online upgrade server.
+INS_ERROR_CASLIB_UPGRADE_PU_
+REQUEST_ALL_SERVER_BUSY
+3095 All servers reached maximum load.
+INS_ERROR_CASLIB_UPGRADE_PU_
+UPGRADING
+3101 Upgrading software.
+INS_ERROR_CASLIB_UPGRADE_PU_
+UPGRAD_FAILED
+3102 Upgrade failed (unknown error).
+INS_ERROR_CASLIB_UPGRADE_PU_
+UPGRAD_WRITE_FLASH_FAILED
+3103 Writing to flash failed when
+upgrading.
+INS_ERROR_CASLIB_UPGRADE_PU_
+UPGRAD_LANGUAGE_DISMATCH
+3104 Language mismatches.
+INS_ERROR_CASLIB_PU_PASSWORD_
+UPDATE_NO_USER_MATHCED
+3106 Updating password failed. No
+matched user.
+INS_ERROR_CASLIB_PU_PASSWORD_
+UPDATE_ORIGINAL_PASSWORD_
+ERROR
+3107 Updating password failed. Incorrect
+original password.
+INS_ERROR_CASLIB_PU_PASSWORD_
+UPDATE_NEW_PASSWORD_
+DECRYPTE_FAILED
+3108 Updating password failed. Decripting
+new password failed.
+INS_ERROR_CASLIB_PU_PASSWORD_
+UPDATE_NEW_PASSWORD_CHECK_
+FAILED
+3109 Updating password failed. Invalid new
+password.
+INS_ERROR_CASLIB_PU_PASSWORD_
+UPDATE_WRITE_FLASH_FAILED
+3110 Updating password failed. Writing to
+flash failed.
+INS_ERROR_CASLIB_PU_PASSWORD_
+UPDATE_OTHER_FALIURE
+3111 Updating password failed. Unknown
+error.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+65
+=====PAGE 71=====
+Error Name Error Code Description
+INS_ERROR_CASLIB_PU_PASSWORD_
+VERIFY_PASSWORD_FAILED
+3116 Verifying password failed.
+INS_ERROR_CASLIB_PLATFORM_
+CLIENT_REQUEST_NO_PU_FOUNDED
+3121 Requested device offline.
+INS_ERROR_CASLIB_PLATFORM_
+CLIENT_REQUEST_REFUSED_TO_
+PROTECT_PU
+3122 Denying request to protect the
+device.
+INS_ERROR_CASLIB_PLATFORM_
+CLIENT_REQUEST_PU_LIMIT_
+REACHED
+3123 No more device can be connected to
+the client.
+INS_ERROR_CASLIB_PLATFORM_
+CLIENT_TEARDOWN_PU_
+CONNECTION
+3124 Disconnect the client with device.
+INS_ERROR_CASLIB_PU_REFUSE_
+CLIENT_CONNECTION
+3125 Client connection request from
+platform denied by device.
+INS_ERROR_CASLIB_PLATFORM_
+CLIENT_VERIFY_AUTH_ERROR
+3126 CAS failed to verify user permission.
+INS_ERROR_CASLIB_PLATFORM_
+CLIENT_REQUEST_PU_OPEN_PRIVACY
+3127 Device privacy protection enabled.
+INS_ERROR_CASLIB_PLATFORM_
+CLIENT_NO_SIGN_RELEATED
+3128 No linked attribute code.
+INS_ERROR_CASLIB_DEFENCE_TYPE_
+UNSUPPORTED
+3131 Arming or disarming type not
+supported.
+INS_ERROR_CASLIB_DEFENCE_TYPE_
+FAILED
+3132 Arming or disarming failed.
+INS_ERROR_CASLIB_DEFENCE_TYPE_
+FORCE_FAILED
+3133 Force arming or disarming failed.
+INS_ERROR_CASLIB_DEFENCE_TYPE_
+NEED_FORCE
+3134 Force arming or disarming required.
+INS_ERROR_CASLIB_CLOUD_NOT_
+FOUND
+3141 No cloud storage server found.
+INS_ERROR_CASLIB_CLOUD_NO_
+USER
+3142 Cloud storage not enabled.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+66
+=====PAGE 72=====
+Error Name Error Code Description
+INS_ERROR_CASLIB_CLOUD_FILE_
+TAIL_REACHED
+3145 It is the end of the file.
+INS_ERROR_CASLIB_CLOUD_
+INVALID_SESSION
+3146 Invalid session.
+INS_ERROR_CASLIB_CLOUD_
+INVALID_HANDLE
+3147 Invalid file.
+INS_ERROR_CASLIB_CLOUD_
+UNKNOWN_CLOUD
+3148 Invalid cloud storage type.
+INS_ERROR_CASLIB_CLOUD_
+UNSUPPORT_FILETYPE
+3149 File type not supported.
+INS_ERROR_CASLIB_CLOUD_
+INVALID_FILE
+3150 Invalid file.
+INS_ERROR_CASLIB_CLOUD_QUOTA_
+IS_FULL
+3151 Quota is full.
+INS_ERROR_CASLIB_CLOUD_FILE_IS_
+FULL
+3152 File is full.
+INS_ERROR_CASLIB_CLIENT_BASE 3200 Client Error Code.
+INS_ERROR_CASLIB_CLIENT_
+PARAMETER
+3201 Incorrect parameter.
+INS_ERROR_CASLIB_CLIENT_ALLOC_
+RESOURCE
+3202 Allocating resource failed.
+INS_ERROR_CASLIB_CLIENT_SEND_
+FAILED
+3203 Sending error.
+INS_ERROR_CASLIB_CLIENT_RECV_
+FAILED
+3204 Receiving error.
+INS_ERROR_CASLIB_CLIENT_PARSE_
+XML
+3205 Parsing message failed.
+INS_ERROR_CASLIB_CLIENT_CREATE_
+XML
+3206 Generating message failed.
+INS_ERROR_CASLIB_CLIENT_INIT_
+SOCKET
+3207 Initializing socket failed.
+INS_ERROR_CASLIB_CLIENT_CREATE_
+SOCKET
+3208 Creating socket failed.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+67
+=====PAGE 73=====
+Error Name Error Code Description
+INS_ERROR_CASLIB_CLIENT_
+CONNECT_FAILED
+3209 Connecting to server failed.
+INS_ERROR_CASLIB_CLIENT_NO_INIT 3210 CASLIB.dll not initialized.
+INS_ERROR_CASLIB_CLIENT_OVER_
+MAX_SESSION
+3211 The maximum sessions of CASCLIENT
+library reached.
+INS_ERROR_CASLIB_CLIENT_
+SENDTIMEOUT
+3212 Sending signaling timed out.
+INS_ERROR_CASLIB_CLIENT_RECV_
+TIMEOUT
+3213 Receiving signaling timed out.
+INS_ERROR_CASLIB_CLIENT_CREATE_
+PACKET
+3214 Creating data packet failed.
+INS_ERROR_CASLIB_CLIENT_PARSE_
+PACKET
+3215 Parsing data packet failed.
+INS_ERROR_CASLIB_CLIENT_FORCE_
+STOP
+3216 User forced out.
+INS_ERROR_CASLIB_CLIENT_
+GETPORT_FAILED
+3217 Getting local port No. failed.
+INS_ERROR_CASLIB_CLIENT_BASE64_
+ENCODE
+3218 Base64 encoding failed.
+INS_ERROR_CASLIB_CLIENT_BASE64_
+DECODE
+3219 Base64 decoding failed.
+INS_ERROR_CASLIB_CLIENT_RECV_
+DATAERROR
+3220 Receiving data failed.
+INS_ERROR_CASLIB_CLIENT_AES_
+ENCRYPT_FAILED
+3221 AES encryption failed.
+INS_ERROR_CASLIB_CLIENT_AES_
+DECRYPT_FAILED
+3222 AES decryption failed.
+INS_ERROR_CASLIB_CLIENT_
+OPERATION_UNSUPPORTED
+3223 Operation not supported.
+INS_ERROR_CASLIB_CLIENT_ERROR_
+P2P_FAILED
+3224 P2P hole punching failed.
+INS_ERROR_CASLIB_CLIENT_ERROR_
+SEND_KEEPLIVE_FAILED
+3225 Sending hole punching packet failed.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+68
+=====PAGE 74=====
+Error Name Error Code Description
+INS_ERROR_CASLIB_CLIENT_ERROR_
+INIT_SSL
+3228 Initializing SSL failed.
+INS_ERROR_CASLIB_CLIENT_ERROR_
+CONNECT_SSL
+3229 SSL connection failed.
+INS_ERROR_CASLIB_CLIENT_ERROR_
+VERIFY_OTHER_ERROR
+3249 Other verification error.
+INS_ERROR_CASLIB_CLIENT_ERROR_
+VERIFY_DB_ERROR
+3250 Database error in verification.
+INS_ERROR_CASLIB_CLIENT_ERROR_
+VERIFY_PARAMS_ERROR
+3251 Parameter error in verification.
+INS_ERROR_CASLIB_CLIENT_ERROR_
+VERIFY_EXEC_ERROR
+3252 Verification exception.
+INS_ERROR_CASLIB_CLIENT_ERROR_
+VERIFY_SESSION_ERROR
+3253 Session exception in verification.
+INS_ERROR_CASLIB_CLIENT_ERROR_
+VERIFY_CACHE_ERROR
+3254 Cache exception in verification.
+INS_ERROR_CASLIB_CLIENT_ERROR_
+VERIFY_AUTH_NONE
+3255 No permission in verification.
+INS_ERROR_CASLIB_CLIENT_NO_
+VALID_PRELINK
+3290 No available P2P prelink.
+INS_ERROR_CASLIB_CLIENT_NO_
+INNER_RESOURCE
+3291 The fourth direct connection error.
+INS_ERROR_CASLIB_CLIENT_NO_
+P2P_RESOURCE
+3292 No P2P streaming resource.
+OpenNetStream Errors
+Error Name Error Code Description
+OPEN_SDK_NOERROR 0 No error.
+OPEN_SDK_GENERAL_ERROR -1 General error.
+OPEN_SDK_BASE 10000 OpenSDK base error.
+OPEN_SDK_JSON_ERROR 10001 Parsing JSON failed.
+OPEN_SDK_ERROR 10002 Getting platform data failed.
+OPEN_SDK_DEV_NO_SUPPORT 10003 Device not supported.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+69
+=====PAGE 75=====
+Error Name Error Code Description
+OPEN_SDK_ALLOC_ERROR 10004 Applying for memory failed.
+OPEN_SDK_PARAM_ERROR 10005 Invalid input parameter.
+OPEN_SDK_SAFE_KEY_ERROR 10006 Invalid key.
+OPEN_SDK_SEARCHING_ERROR 10007 Searching for video files failed.
+OPEN_SDK_SYNC_ERROR 10008 Synchronizing parameter failed.
+OPEN_SDK_INTERFACE_NO_IMPL 10009 This API is not available.
+OPEN_SDK_ORDER_ERROR 10010 Incorrect API calling order.
+OPEN_SDK_SESSION_EXPIRED 10011 Invalid session. The session is
+released.
+OPEN_SDK_NETWORK_SETUP_BASE 100000 /
+OPEN_SDK_COULDNT_RESOLVE_HOST 100006 Parsing domain name of platform
+failed. The DNS is not configured or
+network disconnected.
+OPEN_SDK_COULDNT_CONNECT 100007 Platform access failed. Check the
+platform address.
+OPEN_SDK_OPERATION_TIMEOUT 100028 Sending request to platform failed.
+Check the platform address.
+OPEN_SDK_USER_OPERATION_BASE 200000 /
+OPEN_SDK_BAD_PARAMS 200001 Invalid input parameter of API.
+OPEN_SDK_SESSION_INVALID 200002 The session does not exist or is
+released.
+OPEN_SDK_VIDEO_RECORD_NOT_
+EXIST
+200003 No video in the time period.
+OPEN_SDK_VIDEO_RECORD_
+SEARCHING
+200004 Searching for video files.
+OPEN_SDK_STOP_ALARM_REC_FAILED 200005 Disabling alarm failed.
+OPEN_SDK_PERMANENT_KEY_INVALID 200006 Invalid verification code.
+OPEN_SDK_PIC_DECRYPT_FAILED 200007 Decoding picture failed.
+OPEN_SDK_PIC_CONTENT_INVALID 200008 Invalid picture content.
+OPEN_SDK_PIC_NO_NEED_DECRYPT 200009 No need to decode this picture.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+70
+=====PAGE 76=====
+Error Name Error Code Description
+OPEN_SDK_PIC_COULDNT_ALLOC_
+BUFFERS
+200010 Allocating memory for this picture
+failed.
+OPEN_SDK_SDK_LOAD_FAILED 200011 The dependency library is not
+loaded.
+OPEN_SDK_SDK_DEVICE_NOT_
+SUPPORT
+200012 Operation not supported.
+OPEN_SDK_OPENAPI_BASE 300000 /
+OPEN_SDK_RESPINFO_BAD 300001 Parsing JSON response failed. Check
+the platform address.
+OPEN_SDK_RESPINFO_INVALID 300002 Invalid response format.
+OPEN_SDK_DEVICE_RSP_TIMEOUT 302009 Response timed out. Check the
+network or try again later.
+OPEN_SDK_DEVICE_SAFE_INVALID 305002 Incorrect verification code. Check
+the device verification code.
+OPEN_SDK_ACCESSTOKEN_INVALID 310002 Invalid accessToken or token
+expired.
+OPEN_SDK_SIGNATURE_ERROR 310008 Invalid input parameter.
+OPEN_SDK_APPKEY_NOMATCH_
+TOKEN_ERROR
+310018 AccessToken and AppKey
+mismatches.
+OPEN_SDK_USERID_PHONE_UNBIND 310014 Third-party userId and phone are
+not linked in appKey.
+OPEN_SDK_CHANNEL_NOT_EXIST 320001 Channel does not exist.
+OPEN_SDK_DEVICE_OFFLINE 320007 Device offline.
+OPEN_SDK_USER_NOTOWN_DEVICE 320018 This device does not belong to the
+user.
+OPEN_SDK_SERVER_DATA_BAD 349999 Data exception. Contact developers
+for help.
+OPEN_SDK_SERVER_ERROR 350000 Open platform server exception.
+Contact developers for help.
+OPEN_SDK_SYSTEM_RESOURCE_BASE 400000 /
+OPEN_SDK_COULDNT_CREATE_
+THREAD
+400001 Creating thread failed
+OPEN_SDK_COULDNT_ALLOC_BUFFERS 400002 Applying for memory failed.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+71
+=====PAGE 77=====
+Error Name Error Code Description
+OPEN_SDK_NETSTREAM_BASE 500000 /
+OPEN_SDK_START_TALK_FAILED 500001 Incorrect input parameters for
+starting two-way audio.
+OPEN_SDK_TALK_OPENED 500002 Two-way audio started.
+OPEN_SDK_TALK_TOKEN_NO_
+PREMISSION
+549999 No AccessToken permission for two-
+way audio
+OPEN_SDK_OPEN_TALK_DEVICE_
+FAILED
+560001 Opening two-way audio device
+failed.
+OPEN_SDK_NOT_SUPPORT_BASE 600000 /
+OPEN_SDK_DEV_NOT_SUPPORT 600001 Only the devices with version 1.7
+are supported.
+OPEN_SDK_API_NO_IMPLEMENT 600002 The API is not available.
+OPEN_SDK_PUSH_BASE 700000 /
+OPEN_SDK_PUSH_PARAM_ERROR 710001 Invalid input parameter.
+OPEN_SDK_PUSH_DATA_UNINIT_
+ERROR
+710002 Data not initialized. Call Init API to
+initialize.
+OPEN_SDK_PUSH_NO_REGISTER_
+ERROR
+710003 Not registered on Push platform.
+Call register API first.
+OPEN_SDK_PUSH_NO_MQTT_CREATE_
+ERROR
+710004 Push message receiver not created.
+Call create API first.
+OPEN_SDK_PUSH_MQTT_
+DISCONNECTED_ERROR
+720003 SDK disconnected from Push server.
+OPEN_SDK_PUSH_MQTT_MAX_
+MESSAGES_ERROR
+720004 No more message can be received.
+OPEN_SDK_PUSH_MQTT_BAD_UTF8_
+STRING_ERROR
+720005 Invalid UTF-8 string.
+OPEN_SDK_PUSH_MQTT_NULL_
+PARAMETER_ERROR
+720006 Input parameter is a null pointer.
+OPEN_SDK_PUSH_MQTT_VERSION_
+INVALID_ERROR
+730001 Connection failed. Protocol version
+not supported.
+OPEN_SDK_PUSH_MQTT_IDENTIFIER_
+ERROR
+730002 Connection failed. Invalid ID.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+72
+=====PAGE 78=====
+Error Name Error Code Description
+OPEN_SDK_PUSH_MQTT_SERVER_
+UNAVAILABLE_ERROR
+730003 Connection failed. Service doe not
+exist.
+OPEN_SDK_PUSH_MQTT_BAD_
+USERNAME_PASSWORD_ERROR
+730004 Connection failed. Incorrect MQTT
+user name or password.
+OPEN_SDK_PUSH_MQTT_NOT_
+AUTHORIZED_ERROR
+730005 Connection failed. Not authorized.
+OPEN_SDK_PUSH_PLATFORM_
+RESPINFO_BAD
+740001 Parsing JSON response failed. Check
+the platform address.
+OPEN_SDK_PUSH_PLATFORM_
+RESPINFO_INVALID
+740002 Invalid response format.
+OPEN_SDK_PUSH_PLATFORM_
+SESSION_INVALID_ERROR
+740003 Invalid session.
+OPEN_SDK_PUSH_PLATFORM_
+UNAUTHORIZED_ERROR
+740004 Invalid credentials. Check PushId.
+OPEN_SDK_PUSH_COULDNT_CREATE_
+THREAD
+750001 Creating thread failed.
+OPEN_SDK_PUSH_COULDNT_ALLOC_
+BUFFERS
+750002 Applying for memory failed.
+OPEN_SDK_PUSH_COULDNT_RESOLVE_
+HOST
+760006 Parsing domain name of platform
+failed. The DNS is not configured or
+network disconnected.
+OPEN_SDK_PUSH_COULDNT_CONNECT 760007 Platform access failed. Check the
+platform address.
+OPEN_SDK_PUSH_OPERATION_
+TIMEOUT
+760028 Sending request to platform failed.
+Check the platform address.
+OPEN_SDK_UNDEFINE_BASE 900000 /
+OPEN_SDK_ALLOCSESSION_FAILED 900001 Allocating session failed.
+OPEN_SDK_SEARCH_RECORD_FAILED 900002 Searching for playback record failed.
+OPEN_SDK_START_ALARM_REC_FAILED 900003 Enabling alarm failed.
+OPEN_SDK_NO_RECORD_FILE_EXIST 1353445 No video footage in the time period.
+OPEN_SDK_STREAM_ACCESSTOKEN_
+ERROR_OR_EXPIRE
+UE001 Invalid AccessToken. Get one again.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+73
+=====PAGE 79=====
+Error Name Error Code Description
+OPEN_SDK_STREAM_PU_NO_
+RESOURCE
+UE101 No more devices are allowed.
+Update device firmware.
+OPEN_SDK_STREAM_TRANSF_DEVICE_
+OFFLINE
+UE102 Device offline.
+OPEN_SDK_STREAM_INNER_TIMEOUT UE103 Playing failed. Requesting for
+connecting to device timed out.
+Check the network.
+OPEN_SDK_STREAM_INNER_
+VERIFYCODE_ERROR
+UE104 Incorrect video verification code.
+OPEN_SDK_STREAM_PLAY_FAIL UE105 Playing video failed.
+OPEN_SDK_STREAM_TRANSF_
+TERMINAL_BINDING
+UE106 Terminal linkage enabled on current
+account. Only specified devices are
+allowed to login.
+OPEN_SDK_STREAM_VIDEO_RECORD_
+NOTEXIST
+UE108 No video file found.
+OPEN_SDK_STREAM_VTDU_
+CONCURRENT_LIMIT
+UE109 Maximum number of channels
+allowed to get stream at the same
+time reached.
+OPEN_SDK_STREAM_UNSUPPORTED UE110 Definition not supported. Select
+definition according to device live
+view capability.
+OPEN_SDK_STREAM_DEVICE_RETURN_
+ON_VIDEO_SOURCE
+UE111 No video source returned by device.
+Check if the device is connected.
+Error Code Description
+502006 Interacting with two-way audio service failed.
+502007 Interacting with two-way audio service failed.
+502008 Interacting with two-way audio service failed.
+502012 Incorrect stream key.
+502019 Getting stream key failed.
+502027 Getting stream header timed out.
+510041 Device no response.
+510046 Channel error.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+74
+=====PAGE 80=====
+Error Code Description
+510053 Stream type not supported.
+510054 Transmission mode not supported.
+510055 Connecting to stream media server of live view failed.
+510061 Invalid start time for searching for videos.
+510062 Invalid end time for searching for videos.
+510063 Searching video failed.
+510066 Playback type not supported.
+510067 File is not found.
+510068 Invalid start time.
+510069 Invalid end time.
+510070 No recording in the period.
+510071 Connecting to playback server failed.
+510076 Audio encoding type not supported.
+510077 The channel is already in two-way audio.
+510079 Two-way audio is not supported.
+510080 Incorrect channel No.
+510081 Connecting to audio server failed.
+510082 Device denied.
+510083 Device resource limited.
+510086 No local storage.
+510121 Device is offline.
+510123 The number of clients a device can connect to exceeds limit.
+510209 Connecting to server or device failed.
+510211 The number of clients a device can connect to exceeds limit.
+510212 Sending signaling timed out.
+510213 Receiving signaling timed out.
+520005 Insufficient memory.
+520007 Invalid device serial No length.
+520027 Connecting failed.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+75
+=====PAGE 81=====
+Error Code Description
+520034 Requesting data from stream media server timed out.
+520035 Requesting data from stream media server timed out.
+520036 Requesting data from stream media server timed out.
+520037 Requesting data from stream media server timed out.
+520038 Requesting data from stream media server timed out.
+521009 Disconnected from stream media server failed.
+521209 Disconnected from stream media server failed.
+525400 Incorrect streaming parameters.
+525402 No playback videos found.
+525404 Device is offline.
+525405 Sending or receiving signaling from stream media server to device timed
+out or cas responding timed out.
+525410 Number of device connections reached limit.
+525415 Channel error.
+525416 Device resource limited.
+525451 Stream type not supported.
+525452 Connecting to stream media server of live view failed.
+525504 Stream media service overloaded.
+525557 Playback server getting stream header timed out.
+526106 Channel does not exist or channel is offline.
+550001 Two-way audio service occupied.
+550002 Two-way audio service occupied.
+550003 Connecting two-way audio service and device failed.
+550010 Two-way audio in progress...
+550011 Connecting two-way audio service and device failed.
+550012 Device is offline.
+550026 Connecting two-way audio service and device failed.
+550028 Two-way audio not supported by the device.
+550107 Interacting with two-way audio service failed.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+76
+=====PAGE 82=====
+Error Code Description
+550108 Interacting with two-way audio service failed.
+550110 Interacting with two-way audio service failed.
+550111 Interacting with two-way audio service failed.
+551003 Connecting two-way audio service and device failed.
+560001 No audio output device.
+560002 Starting driver failed.
+560003 Device allocated.
+560004 Invalid device handle.
+560005 No device driver.
+560006 Memory allocation error.
+560007 Feature not supported.
+560013 Registry error.
+560014 Registry not found.
+560015 Reading registry error.
+560016 Writing registry error.
+560017 Deleting registry error.
+560018 Registry value not found.
+560033 Encoding failed.
+560034 Decoding failed.
+560035 Playing failed.
+560036 Reducing noise failed.
+301010 Getting verification code failed.
+301011 Incorrect verification code.
+301012 Verification code is expired.
+302000 Device does not exist.
+302001 Camera does not exist.
+302003 Device is offline.
+302004 Device exception.
+302009 Request response timed out.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+77
+=====PAGE 83=====
+Error Code Description
+305002 Incorrect device verification code.
+310001 Parameter error.
+320001 Channel does not exist.
+320006 Network exception.
+320007 Device offline.
+320008 Device response timed out.
+349999 Data exception.
+350000 Server exception.
+Hik-Partner Pro Network SDK (Windows) Developer Guide
+78
+=====PAGE 84=====
+UD12345B

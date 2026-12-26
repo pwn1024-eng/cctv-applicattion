@@ -1,0 +1,15 @@
+[project]
+name = "cctv-platform-backend"
+version = "0.1.0"
+description = "Universal multi-vendor CCTV monitoring - backend"
+requires-python = ">=3.11"
+
+# Third-party adapters can register themselves without touching core code:
+#
+# [project.entry-points."cctv.adapters"]
+# vendor_x = "my_package.adapter:VendorXAdapter"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]

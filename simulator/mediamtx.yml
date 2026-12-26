@@ -1,0 +1,60 @@
+# Simulated recorder: 4 channels, each with a main and a sub stream, RTSP with credentials.
+logLevel: warn
+api: no
+rtmp: no
+hls: no
+webrtc: no
+srt: no
+rtsp: yes
+rtspAddress: :8554
+
+# The recorder's own "hard disk": the sub streams are recorded (last hour only) so that recorded
+# playback can be tested. playback_chN_sub?start=<UTC time> plays from that storage.
+playback: yes
+playbackAddress: 127.0.0.1:9996
+
+authMethod: internal
+authInternalUsers:
+  - user: any            # FFmpeg publishers inside this container
+    pass:
+    ips: ['127.0.0.1', '::1']
+    permissions:
+      - action: publish
+      - action: read
+      - action: playback
+  - user: viewer
+    pass: viewer123
+    ips: []
+    permissions:
+      - action: read
+
+paths:
+  ch1_main:
+    runOnInit: &main_cmd >-
+      ffmpeg -hide_banner -loglevel error -re -f lavfi -i testsrc2=size=1280x720:rate=25
+      -c:v libx264 -preset ultrafast -tune zerolatency -pix_fmt yuv420p -g 50 -b:v 1500k
+      -f rtsp rtsp://localhost:8554/$MTX_PATH
+    runOnInitRestart: yes
+  ch1_sub: &sub
+    runOnInit: >-
+      ffmpeg -hide_banner -loglevel error -re -f lavfi -i testsrc2=size=640x360:rate=15
+      -c:v libx264 -preset ultrafast -tune zerolatency -pix_fmt yuv420p -g 30 -b:v 400k
+      -f rtsp rtsp://localhost:8554/$MTX_PATH
+    runOnInitRestart: yes
+    record: yes
+    recordPath: ./recordings/%path/%Y-%m-%d_%H-%M-%S-%f
+    recordSegmentDuration: 10m
+    recordDeleteAfter: 1h
+  ch2_main: { runOnInit: *main_cmd, runOnInitRestart: yes }
+  ch2_sub: *sub
+  ch3_main: { runOnInit: *main_cmd, runOnInitRestart: yes }
+  ch3_sub: *sub
+  ch4_main: { runOnInit: *main_cmd, runOnInitRestart: yes }
+  ch4_sub: *sub
+  # Recorded playback: started when the first viewer asks, with the viewer's ?start=... query.
+  "~^playback_(ch[0-9]+_sub)$":
+    runOnDemand: >-
+      ffmpeg -hide_banner -loglevel error -re
+      -i "http://127.0.0.1:9996/get?path=$G1&$MTX_QUERY&duration=3600"
+      -c copy -f rtsp rtsp://localhost:8554/$MTX_PATH
+    runOnDemandCloseAfter: 5s
