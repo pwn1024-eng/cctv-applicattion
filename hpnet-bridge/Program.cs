@@ -1,0 +1,133 @@
+using System.Diagnostics;
+using System.Security.Cryptography;
+using System.Text.Json;
+using System.Text.RegularExpressions;
+
+var builder = WebApplication.CreateBuilder(args);
+var app = builder.Build();
+var worker = Need("HPNET_WORKER_PATH");
+var sdkDir = Need("HPNET_SDK_DIR");
+var akFile = Need("HPNET_AK_FILE");
+var skFile = Need("HPNET_SK_FILE");
+var domain = Need("HPNET_DOMAIN").TrimEnd('/');
+var bridgeToken = Need("HPNET_BRIDGE_TOKEN");
+var publishToken = Need("HPNET_PUBLISH_TOKEN");
+var publishHost = Need("HPNET_PUBLISH_HOST");
+var publishPort = int.TryParse(Environment.GetEnvironmentVariable("HPNET_PUBLISH_PORT"), out var parsedPort) ? parsedPort : 18554;
+if (publishPort is < 1 or > 65535) throw new InvalidOperationException("HPNET_PUBLISH_PORT must be between 1 and 65535.");
+
+app.MapGet("/health", () => Results.Ok(new { ok = true }));
+
+app.MapPost("/probe", async (HttpContext context, ProbeRequest input) =>
+{
+    if (!Authorized(context)) return (IResult)Results.Unauthorized();
+    if (!ValidDevice(input.Serial, input.Channel) || (input.SafeKey is not null && !Regex.IsMatch(input.SafeKey, "^[A-Za-z0-9]{1,63}$")))
+        return (IResult)Results.BadRequest(new { error = "Invalid serial, channel, or safe key." });
+    var result = await RunProbe(input, context.RequestAborted);
+    return (IResult)Results.Json(result);
+});
+
+app.MapPost("/stream", async (HttpContext context, StreamRequest input) =>
+{
+    if (!Authorized(context)) return (IResult)Results.Unauthorized();
+    if (!ValidDevice(input.Serial, input.Channel) || input.Stream is < 0 or > 1
+        || !Regex.IsMatch(input.Path ?? "", "^cam_[0-9a-f]{32}_(main|sub)$")
+        || (input.SafeKey is not null && !Regex.IsMatch(input.SafeKey, "^[A-Za-z0-9]{1,63}$")))
+        return (IResult)Results.BadRequest(new { error = "Invalid stream request." });
+    if ((input.Start is null) != (input.Stop is null)
+        || (input.Start is not null && (!Regex.IsMatch(input.Start, "^\\d{8}T\\d{6}$") || !Regex.IsMatch(input.Stop!, "^\\d{8}T\\d{6}$"))))
+        return (IResult)Results.BadRequest(new { error = "Invalid playback time range." });
+
+    var output = $"rtsp://hpnet:{Uri.EscapeDataString(publishToken)}@{publishHost}:{publishPort}/{input.Path}";
+    var start = input.Start is null ? "stream" : "playback";
+    var args = CommonArgs(start, input.Serial, input.Channel);
+    if (input.Start is not null) args.AddRange(["--start", input.Start, "--stop", input.Stop!]);
+    else args.AddRange(["--stream", input.Stream.ToString()]);
+    args.AddRange(["--out", output]);
+    if (input.Transcode) args.Add("--transcode");
+    var process = StartWorker(args, redirectOutput: false, input.SafeKey);
+    using var registration = context.RequestAborted.Register(() => Kill(process));
+    try
+    {
+        await process.WaitForExitAsync(context.RequestAborted);
+        return process.ExitCode == 0 ? (IResult)Results.Ok(new { ok = true }) : Results.Problem("HPNet worker exited before publishing.", statusCode: 502);
+    }
+    catch (OperationCanceledException)
+    {
+        Kill(process);
+        return (IResult)Results.StatusCode(499);
+    }
+    finally { process.Dispose(); }
+});
+
+app.Run("http://0.0.0.0:8765");
+
+string Need(string name) => Environment.GetEnvironmentVariable(name) is { Length: > 0 } value
+    ? value : throw new InvalidOperationException($"{name} must be set.");
+
+bool Authorized(HttpContext context)
+{
+    var supplied = context.Request.Headers.Authorization.ToString();
+    var prefix = "Bearer ";
+    if (!supplied.StartsWith(prefix, StringComparison.OrdinalIgnoreCase)) return false;
+    var bytes = System.Text.Encoding.UTF8.GetBytes(supplied[prefix.Length..]);
+    var expected = System.Text.Encoding.UTF8.GetBytes(bridgeToken);
+    return bytes.Length == expected.Length && CryptographicOperations.FixedTimeEquals(bytes, expected);
+}
+
+bool ValidDevice(string serial, int channel) => Regex.IsMatch(serial, "^[A-Za-z0-9]{6,32}$") && channel is >= 1 and <= 256;
+
+List<string> CommonArgs(string mode, string serial, int channel) =>
+    [mode, "--sdk-dir", sdkDir, "--ak-file", akFile, "--sk-file", skFile,
+     "--domain", domain, "--serial", serial, "--channel", channel.ToString()];
+
+Process StartWorker(List<string> args, bool redirectOutput, string? safeKey = null)
+{
+    var info = new ProcessStartInfo { FileName = worker, WorkingDirectory = Path.GetDirectoryName(worker)!,
+        UseShellExecute = false, RedirectStandardOutput = redirectOutput, RedirectStandardError = redirectOutput,
+        CreateNoWindow = true };
+    foreach (var arg in args) info.ArgumentList.Add(arg);
+    info.Environment["PATH"] = sdkDir + ";" + Environment.GetEnvironmentVariable("PATH");
+    if (!string.IsNullOrEmpty(safeKey)) info.Environment["HPNET_SAFEKEY"] = safeKey;
+    var process = Process.Start(info) ?? throw new InvalidOperationException("Could not start HPNet worker.");
+    if (redirectOutput)
+    {
+        _ = process.StandardError.ReadToEndAsync();
+    }
+    return process;
+}
+
+async Task<JsonElement> RunProbe(ProbeRequest input, CancellationToken cancellationToken)
+{
+    var args = CommonArgs("probe", input.Serial, input.Channel);
+    var info = new ProcessStartInfo { FileName = worker, WorkingDirectory = Path.GetDirectoryName(worker)!,
+        UseShellExecute = false, RedirectStandardOutput = true, RedirectStandardError = true, CreateNoWindow = true };
+    foreach (var arg in args) info.ArgumentList.Add(arg);
+    info.Environment["PATH"] = sdkDir + ";" + Environment.GetEnvironmentVariable("PATH");
+    if (!string.IsNullOrEmpty(input.SafeKey)) info.Environment["HPNET_SAFEKEY"] = input.SafeKey;
+    using var process = Process.Start(info) ?? throw new InvalidOperationException("Could not start HPNet worker.");
+    var stdoutTask = process.StandardOutput.ReadToEndAsync(cancellationToken);
+    _ = process.StandardError.ReadToEndAsync(cancellationToken);
+    using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+    timeout.CancelAfter(TimeSpan.FromSeconds(60));
+    try { await process.WaitForExitAsync(timeout.Token); }
+    catch (OperationCanceledException)
+    {
+        Kill(process);
+        return JsonSerializer.SerializeToElement(new { ok = false, error = 0, stage = "timeout" });
+    }
+    var output = await stdoutTask;
+    foreach (var line in output.Split('\n').Reverse())
+        if (line.TrimStart().StartsWith('{'))
+            try { return JsonDocument.Parse(line).RootElement.Clone(); } catch (JsonException) { }
+    return JsonSerializer.SerializeToElement(new { ok = false, error = -1, stage = "setup", message = $"hpnet-worker exit code {process.ExitCode}" });
+}
+
+void Kill(Process process)
+{
+    try { if (!process.HasExited) process.Kill(entireProcessTree: true); } catch (InvalidOperationException) { }
+}
+
+record ProbeRequest(string Serial, int Channel, string? SafeKey);
+record StreamRequest(string Serial, int Channel, int Stream, string? Path, string? SafeKey,
+    string? Start, string? Stop, bool Transcode);
