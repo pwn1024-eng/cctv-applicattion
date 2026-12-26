@@ -63,7 +63,10 @@ services:
     restart: "no"
 
   mediamtx:
-    image: bluenviron/mediamtx:1.11.3-ffmpeg   # pinned; verify and bump deliberately
+    image: cctv-platform-mediamtx:1.11.3-ffmpeg
+    build:
+      context: .
+      dockerfile: mediamtx/Dockerfile
     user: "10001:10001"                        # same user as the worker, which removes the segments it writes
     environment:
       MTX_WEBRTCADDITIONALHOSTS: ${PUBLIC_HOST:-localhost}

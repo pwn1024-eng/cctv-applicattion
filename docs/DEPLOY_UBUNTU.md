@@ -65,18 +65,33 @@ docker compose logs --tail=100 proxy backend worker mediamtx db
 
 The `devices` network uses Docker's automatic IP address allocation to avoid the fixed-subnet collision common on hosts with existing Docker networks. If Docker still reports `invalid pool request: Pool overlaps with other one on this address space`, inspect `ip -4 route` and `docker network ls` / `docker network inspect <network>`; the Docker daemon's configured address pools may overlap an existing network. Correct the daemon's address-pool configuration to an unused private range after checking host, LAN, VPN, and camera routes, then retry `docker compose up -d --build`. No volume deletion or `docker compose down -v` is needed for this network-creation failure. For the simulator, inspect the generated `*_devices` network subnet and allow that subnet in the simulator site's network list.
 
-If startup says a bind source such as `secrets/db_password` does not exist, generate the Compose secrets from the project root and retry. If the backend logs `PermissionError` reading `/run/secrets/db_password`, grant the container's GID 10001 read access to all three secret files as shown below. The generator keeps any existing secret files, so it is safe to re-run:
+If startup says a bind source such as `secrets/db_password` does not exist, generate the Compose secrets from the project root and retry. If the backend logs `PermissionError` reading `/run/secrets/db_password`, check the container GID and resolved host secret paths, then grant that GID read access to the secret files:
 
 ```bash
-sh scripts/gen-secrets.sh
-sudo chgrp 10001 secrets/master_key secrets/jwt_secret secrets/db_password
-sudo chmod 0440 secrets/master_key secrets/jwt_secret secrets/db_password
-ls -l secrets
-docker compose config -q
-docker compose up -d --build
+APP_GID="$(docker compose run --rm --no-deps backend id -g)"
+docker compose config | grep -A20 '^secrets:'
+ls -ln secrets/db_password
+sudo chgrp "$APP_GID" secrets/db_password secrets/master_key secrets/jwt_secret
+sudo chmod 0440 secrets/db_password secrets/master_key secrets/jwt_secret
+docker compose up -d --force-recreate backend worker
+docker compose ps
+curl -i http://127.0.0.1:81/api/v1/health
 ```
 
 Open `http://<server-ip>:81`, sign in with the configured admin, then create a site/company and explicitly allow only the camera network CIDRs it needs. To enable HTTPS later when host port 443 is available, set `SITE_ADDRESS` to the DNS name, set `COOKIE_SECURE=true`, and start with `docker compose -f docker-compose.yml -f docker-compose.https.yml up -d --build`. Keep using both `-f` files for later Compose operations. For an isolated Docker test with the simulated DVR, use `docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build`; do not use that simulator in a real deployment.
+
+If a camera tile stays on **Reconnecting**, run the device connection test in the UI and confirm the camera is reachable from the server. `PUBLIC_HOST` must be the Ubuntu server's address as seen by the viewer's browser (not the camera address); for a viewer on the same LAN this is the server's LAN IP, and for Internet viewers it is the public DNS/IP. Allow inbound UDP 8189 to the server for WebRTC. Then inspect `docker compose logs --since=5m backend mediamtx` while opening the camera. A CIDR allowlist entry authorizes the camera target but does not create a network route to it.
+
+The MediaMTX image is built from `mediamtx/Dockerfile`. It includes Python 3.11 and the Accuvision P6S worker because MediaMTX runs that worker for P6S camera paths; using only the upstream MediaMTX image causes `python3.11: no such file or directory` and those streams will never publish. Rebuild after changing this Dockerfile or the P6S worker:
+
+```bash
+docker compose build mediamtx
+docker compose up -d --force-recreate mediamtx
+```
+
+### Tailscale viewers
+
+When viewers connect over Tailscale, use the Ubuntu server's Tailscale IPv4 address for `PUBLIC_HOST` (get it on the server with `tailscale ip -4`), not the DVR address. The server can keep pulling the DVR from its office-LAN address, e.g. `192.168.0.251`; its site policy should allow `192.168.0.251/32` or the intended camera subnet. Ensure the viewer can reach UDP 8189 on the server over Tailscale and that host firewall / tailnet policy permits it. After changing `PUBLIC_HOST` in the project-root `.env`, restart MediaMTX with `docker compose up -d --force-recreate mediamtx`.
 
 ## Firewall example
 
