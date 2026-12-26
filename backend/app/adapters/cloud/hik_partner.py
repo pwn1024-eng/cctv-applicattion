@@ -1,9 +1,8 @@
 """Hik-Partner Pro cloud: a device is named by its serial number and reached through the vendor's cloud.
 
-Nothing is dialled on the device's own network. The stream is pulled by hpnet-worker (see /hpnet-worker,
-Windows only), a separate process that wraps the vendor's HPNetSDK: the connection test runs it once in
-"probe" mode, and the media gateway starts it in "stream" mode while someone is watching. The AK / SK are
-read by the worker from files; this module only passes the file paths.
+Nothing is dialled on the device's own network. A token-protected bridge on Windows runs hpnet-worker
+(see /hpnet, which wraps the vendor's Windows-only HPNetSDK). The backend asks the bridge to probe, while
+MediaMTX keeps a bridge request open during viewing and the Windows worker publishes RTSP back over Tailscale.
 
 A stream is stored as ``hpnet://{host}/<channel>/<0 main | 1 sub>``, with the serial number as the host.
 Recorded playback from the device's own storage adds the time span: ``.../<start>/<stop>`` (see playback_template).
@@ -11,12 +10,10 @@ Recorded playback from the device's own storage adds the time span: ``.../<start
 from __future__ import annotations
 
 import asyncio
-import json
-import os
 import re
-import subprocess
 from datetime import datetime
-from pathlib import Path
+
+import httpx
 
 from app.adapters.base import Capability, Channel, DeviceAdapter, ProbeResult, Secret, StreamInfo, Target, form_field
 from app.core.config import get_settings
@@ -43,19 +40,8 @@ _BAD_SAFE_KEY = {129, 3011, 200006, 305002}
 
 def configured() -> bool:
     s = get_settings()
-    return all((s.hpnet_worker_path, s.hpnet_sdk_dir, s.hpnet_ak_file, s.hpnet_sk_file, s.hpnet_domain))
-
-
-def _arg(value: str) -> str:
-    """A path for the worker's command line. Forward slashes: the gateway treats a backslash as an escape."""
-    return str(value).strip().replace("\\", "/")
-
-
-def _worker_args(mode: str, serial: str, channel: int) -> list[str]:
-    s = get_settings()
-    return [_arg(s.hpnet_worker_path), mode, "--sdk-dir", _arg(s.hpnet_sdk_dir), "--ak-file", _arg(s.hpnet_ak_file),
-            "--sk-file", _arg(s.hpnet_sk_file), "--domain", s.hpnet_domain.strip().rstrip("/"),
-            "--serial", serial, "--channel", str(channel)]
+    return all((s.hpnet_bridge_url, s.hpnet_bridge_token, s.hpnet_publish_token,
+                s.hpnet_publish_host, 1 <= s.hpnet_publish_port <= 65535))
 
 
 def source_url(template: str, serial: str, secret: Secret) -> str:
@@ -86,44 +72,32 @@ def is_playback(source: str) -> bool:
 
 
 def stream_cmd(source: str, transcode: bool) -> str:
-    """runOnDemand command for the media gateway. $RTSP_PORT and $MTX_PATH are set by MediaMTX."""
+    """runOnDemand command for the media gateway's remote Windows bridge client."""
     m = _SOURCE.match(source)
     if not m or not configured():
         raise ValueError("Hik-Partner Pro is not set up on this server")
     serial, channel, stream_type, start, stop, safe_key = m.groups()
-    if start:
-        args = _worker_args("playback", serial, int(channel)) + ["--start", start, "--stop", stop]
-    else:
-        args = _worker_args("stream", serial, int(channel)) + ["--stream", stream_type]
-    if safe_key:
-        args += ["--safekey", safe_key]
-    if transcode:
-        args.append("--transcode")
-    return " ".join(f'"{a}"' for a in args) + " --out rtsp://localhost:$RTSP_PORT/$MTX_PATH"
+    # Shell quoting preserves MediaMTX's runtime $MTX_PATH expansion while all other fields are validated.
+    return (f'python3 /srv/app/adapters/cloud/hpnet_remote.py --serial {serial} --channel {channel} '
+            f'--stream {stream_type} --path "$MTX_PATH"'
+            + (f' --start {start} --stop {stop}' if start else '')
+            + (f' --safekey {safe_key}' if safe_key else '')
+            + (' --transcode' if transcode else ''))
 
 
 def run_probe(serial: str, channel: int, safe_key: str | None) -> dict:
-    """Runs the worker once (blocking). Returns its JSON answer, or {"ok": False, "error": ..., "stage": ...}."""
-    env = dict(os.environ)
-    if safe_key:
-        env["HPNET_SAFEKEY"] = safe_key   # not on the command line, where other local users could read it
-    args = _worker_args("probe", serial, channel)
-    if not Path(args[0]).is_file():
-        return {"ok": False, "error": -1, "stage": "setup", "message": "hpnet-worker was not found at HPNET_WORKER_PATH"}
+    """Ask the Windows bridge to run a probe and return its JSON answer."""
+    s = get_settings()
     try:
-        done = subprocess.run(args, capture_output=True, text=True, timeout=PROBE_TIMEOUT, env=env,
-                              creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
-    except subprocess.TimeoutExpired:
+        response = httpx.post(f"{s.hpnet_bridge_url.rstrip('/')}/probe",
+                              headers={"Authorization": f"Bearer {s.hpnet_bridge_token}"},
+                              json={"serial": serial, "channel": channel, "safeKey": safe_key}, timeout=PROBE_TIMEOUT)
+        response.raise_for_status()
+        return response.json()
+    except httpx.TimeoutException:
         return {"ok": False, "error": 0, "stage": "timeout"}
-    except OSError as e:
-        return {"ok": False, "error": -1, "stage": "setup", "message": type(e).__name__}
-    for line in reversed(done.stdout.splitlines()):
-        if line.startswith("{"):
-            try:
-                return json.loads(line)
-            except ValueError:
-                break
-    return {"ok": False, "error": -1, "stage": "setup", "message": f"hpnet-worker stopped with exit code {done.returncode}"}
+    except (httpx.HTTPError, ValueError) as e:
+        return {"ok": False, "error": -1, "stage": "setup", "message": f"Windows HPNet bridge unavailable ({type(e).__name__})"}
 
 
 def _failure(answer: dict) -> ProbeResult:
@@ -172,8 +146,8 @@ class HikPartnerAdapter(DeviceAdapter):
         if safe_key and not _SAFE_KEY.match(safe_key):
             return ProbeResult(False, "AUTH_FAILED", "A verification code has letters and digits only.")
         if not configured():
-            return ProbeResult(False, "VENDOR_AUTH_REQUIRED", "Hik-Partner Pro is not set up on this server. Set HPNET_WORKER_PATH, "
-                               "HPNET_SDK_DIR, HPNET_AK_FILE, HPNET_SK_FILE and HPNET_DOMAIN.")
+            return ProbeResult(False, "VENDOR_AUTH_REQUIRED", "Hik-Partner Pro Windows bridge is not configured. Set HPNET_BRIDGE_URL, "
+                               "HPNET_BRIDGE_TOKEN, HPNET_PUBLISH_TOKEN, HPNET_PUBLISH_HOST and HPNET_PUBLISH_PORT.")
         answer = await asyncio.to_thread(run_probe, serial, channel, safe_key)
         if not answer.get("ok"):
             return _failure(answer)

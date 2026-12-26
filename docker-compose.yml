@@ -70,6 +70,8 @@ services:
     user: "10001:10001"                        # same user as the worker, which removes the segments it writes
     environment:
       MTX_WEBRTCADDITIONALHOSTS: ${PUBLIC_HOST:-localhost}
+      HPNET_BRIDGE_URL: ${HPNET_BRIDGE_URL:-}
+      HPNET_BRIDGE_TOKEN: ${HPNET_BRIDGE_TOKEN:-}
     volumes:
       - ./mediamtx/mediamtx.yml:/mediamtx.yml:ro
       - recordings:/recordings                 # automatic recording writes its segments here

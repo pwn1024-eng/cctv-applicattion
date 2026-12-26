@@ -13,6 +13,7 @@ RUN apt-get update \
 COPY --from=mediamtx /mediamtx /mediamtx
 # p6s.stream_cmd() in the backend gives MediaMTX this exact script path.
 COPY backend/app/adapters/vendors/accuvision/p6s.py /srv/app/adapters/vendors/accuvision/p6s.py
+COPY backend/app/adapters/cloud/hpnet_remote.py /srv/app/adapters/cloud/hpnet_remote.py
 
 USER 10001:10001
 ENTRYPOINT ["/mediamtx"]

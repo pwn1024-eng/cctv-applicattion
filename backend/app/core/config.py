@@ -64,13 +64,12 @@ class Settings(BaseSettings):
     live_prewarm_transcode: bool = False
     live_prewarm_seconds: int = 30
 
-    # Hik-Partner Pro cloud (devices by serial number). The stream is pulled by hpnet-worker (Windows only),
-    # which the media gateway starts on demand; the AK / SK files are read by that worker only.
-    hpnet_worker_path: str = ""   # hpnet-worker.exe; empty = the method reports that it is not set up
-    hpnet_sdk_dir: str = ""       # folder that contains HPNetSDK.dll
-    hpnet_ak_file: str = ""
-    hpnet_sk_file: str = ""
-    hpnet_domain: str = ""        # regional platform address, e.g. https://apiiind.hik-partner.com
+    # Hik-Partner Pro bridge runs on Windows; Linux backend and MediaMTX reach it over a private VPN.
+    hpnet_bridge_url: str = ""
+    hpnet_bridge_token: str = ""
+    hpnet_publish_token: str = ""
+    hpnet_publish_host: str = ""
+    hpnet_publish_port: int = 18554
 
     # Automatic recording of recorder (NVR / DVR) channels. The media gateway writes segments into the staging
     # folder; the worker then moves each finished segment to the group's storage (local folder or cloud bucket).

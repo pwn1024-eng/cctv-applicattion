@@ -1,0 +1,6 @@
+# Optional Tailscale-only RTSP publish port for the Windows HPNet bridge.
+# Set HPNET_SERVER_TAILSCALE_IP in the project-root .env before using this override.
+services:
+  mediamtx:
+    ports:
+      - "${HPNET_SERVER_TAILSCALE_IP:?Set HPNET_SERVER_TAILSCALE_IP to the Ubuntu server's Tailscale IPv4}:18554:8554/tcp"

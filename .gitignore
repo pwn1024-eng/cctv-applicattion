@@ -2,6 +2,12 @@
 backend/.env
 frontend/.env
 secrets/
+hpnet-bridge/.env
+hpnet-bridge/bin/
+hpnet-bridge/obj/
+hpnet/bin/
+hpnet/obj/
+hpnet/publish/
 *.db
 .dev-secrets.json
 custom-profiles.yaml

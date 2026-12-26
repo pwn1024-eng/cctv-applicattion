@@ -1,6 +1,6 @@
 # Ubuntu server deployment
 
-This is the supported production deployment for a single Ubuntu host: Docker Compose, Caddy (HTTPS), PostgreSQL, the FastAPI API and worker, the React UI, and MediaMTX. Keep one API replica; the audit-chain lock and rate limiters are process-local. This deployment does not support Hik-Partner Pro cloud (the supplied SDK worker is Windows-only).
+This is the supported production deployment for a single Ubuntu host: Docker Compose, Caddy (HTTPS), PostgreSQL, the FastAPI API and worker, the React UI, and MediaMTX. Keep one API replica; the audit-chain lock and rate limiters are process-local. Hik-Partner Pro can be enabled with the optional Windows bridge described below.
 
 ## Before you start
 
@@ -99,6 +99,49 @@ docker compose up -d --force-recreate mediamtx
 ### Tailscale viewers
 
 When viewers connect over Tailscale, use the Ubuntu server's Tailscale IPv4 address for `PUBLIC_HOST` (get it on the server with `tailscale ip -4`), not the DVR address. The server can keep pulling the DVR from its office-LAN address, e.g. `192.168.0.251`; its site policy should allow `192.168.0.251/32` or the intended camera subnet. Ensure the viewer can reach UDP 8189 on the server over Tailscale and that host firewall / tailnet policy permits it. After changing `PUBLIC_HOST` in the project-root `.env`, restart MediaMTX with `docker compose up -d --force-recreate mediamtx`.
+
+### Hik-Partner Pro Windows bridge
+
+The HPNet SDK is Windows-only. This bridge keeps the backend, UI, and MediaMTX on Ubuntu while a Windows PC runs the SDK worker. The Windows PC must stay awake, stay connected to Tailscale, be able to reach Hik-Partner Pro, and have FFmpeg available on `PATH` (`ffmpeg -version` should work). The Ubuntu server and Windows PC must be able to reach each other over Tailscale.
+
+On the Windows PC, install the .NET 10 SDK/runtime, put the project and vendor SDK files on the PC, and publish the worker from PowerShell in the project folder:
+
+```powershell
+dotnet publish .\hpnet\hpnet-worker.csproj -c Release -r win-x64 --self-contained false -o .\hpnet\publish
+Copy-Item .\hpnet-bridge\.env.example .\hpnet-bridge\.env
+```
+
+Edit `hpnet-bridge/.env`: use the published `hpnet-worker.exe`, the `HPNetSDK.dll` directory, AK/SK one-line file paths, and `https://apiiind.hik-partner.com/`. Set `HPNET_PUBLISH_HOST` to the Ubuntu server's Tailscale IPv4 (on Ubuntu: `tailscale ip -4`). Generate separate long random values for `HPNET_BRIDGE_TOKEN` and `HPNET_PUBLISH_TOKEN`; do not reuse an application password. Then start the bridge from PowerShell:
+
+```powershell
+Set-Location .\hpnet-bridge
+.\run.ps1
+```
+
+If the PowerShell prompt already ends in `\hpnet-bridge>`, do not run `Set-Location .\hpnet-bridge` again; just run `.\run.ps1` from that prompt. The project-local `NuGet.Config` clears a stale Visual Studio fallback-package path and restores from nuget.org.
+
+Keep that PowerShell process running. For startup after reboot, configure the bridge as a Windows service/task and ensure the service account can read the SDK and AK/SK files. Allow inbound TCP 8765 from only the Ubuntu server's Tailscale IP in Windows Firewall, for example in an elevated PowerShell window:
+
+```powershell
+New-NetFirewallRule -DisplayName 'HPNet bridge from CCTV server' -Direction Inbound -Protocol TCP -LocalPort 8765 -RemoteAddress <SERVER_TAILSCALE_IP> -Action Allow
+```
+
+Do not expose 8765 to the public Internet.
+
+On Ubuntu, put the Windows PC's Tailscale IPv4 in `HPNET_BRIDGE_URL` as `http://<windows-tailscale-ip>:8765` in **both** the root `.env` and `backend/.env`. Put the exact `HPNET_BRIDGE_TOKEN` in both files. Put the exact `HPNET_PUBLISH_TOKEN` in `backend/.env`, and set `HPNET_PUBLISH_HOST` there to the Ubuntu server's Tailscale IPv4 and `HPNET_PUBLISH_PORT=18554`. These values must match those in the Windows bridge `.env`.
+
+The remote worker publishes RTSP back to the Ubuntu server on host port 18554 (mapped to MediaMTX's 8554). Bind that port only to the Ubuntu Tailscale interface by putting the server's Tailscale IPv4 in root `.env` as `HPNET_SERVER_TAILSCALE_IP`, then start/rebuild with the HPNet Compose override:
+
+```bash
+docker compose -f docker-compose.yml -f docker-compose.hpnet.yml config -q
+docker compose -f docker-compose.yml -f docker-compose.hpnet.yml up -d --build
+```
+
+Use both Compose files for later operations too. Permit TCP 18554 only from the Windows PC's Tailscale IP in the server firewall/tailnet policy. The application's normal public ports do not need to change. Check `http://<windows-tailscale-ip>:8765/health` from the Ubuntu server and inspect `docker compose logs --tail=100 backend mediamtx` while testing a Hik-Partner device. The bridge requires its bearer token; MediaMTX publish authentication accepts `HPNET_PUBLISH_TOKEN` only on enabled Hik-Partner paths.
+
+### Public static IP (temporary HTTP)
+
+For the current port-81 HTTP setup, set `PUBLIC_HOST` in the project-root `.env` to the public static IP and create router forwards: TCP 81 to the server LAN address on port 81, and UDP 8189 to that server on port 8189. Allow those ports in the host/provider firewall. Test from outside the office network (for example, a phone with Wi-Fi disabled) at `http://<public-ip>:81`. Do not forward database, backend, or MediaMTX API ports. HTTP is unencrypted and exposes sign-in/session traffic; use Tailscale for private access or configure HTTPS on an available host port 443 before public use. Recreate MediaMTX after changing `PUBLIC_HOST`.
 
 ## Firewall example
 
