@@ -102,7 +102,7 @@ When viewers connect over Tailscale, use the Ubuntu server's Tailscale IPv4 addr
 
 ### Hik-Partner Pro Windows bridge
 
-The HPNet SDK is Windows-only. This bridge keeps the backend, UI, and MediaMTX on Ubuntu while a Windows PC runs the SDK worker. The Windows PC must stay awake, stay connected to Tailscale, be able to reach Hik-Partner Pro, and have FFmpeg available on `PATH` (`ffmpeg -version` should work). The Ubuntu server and Windows PC must be able to reach each other over Tailscale.
+The HPNet SDK is Windows-only. This bridge keeps the backend, UI, and MediaMTX on Ubuntu while a Windows PC runs the SDK worker. The Windows PC must stay awake, stay connected to Tailscale, and be able to reach Hik-Partner Pro. Install FFmpeg on Windows; either put `ffmpeg.exe` on `PATH` (`ffmpeg -version` should work) or set `HPNET_FFMPEG_PATH` in `hpnet-bridge/.env` to its full path. The Ubuntu server and Windows PC must be able to reach each other over Tailscale.
 
 On the Windows PC, install the .NET 10 SDK/runtime, put the project and vendor SDK files on the PC, and publish the worker from PowerShell in the project folder:
 

@@ -13,6 +13,7 @@ var domain = Need("HPNET_DOMAIN").TrimEnd('/');
 var bridgeToken = Need("HPNET_BRIDGE_TOKEN");
 var publishToken = Need("HPNET_PUBLISH_TOKEN");
 var publishHost = Need("HPNET_PUBLISH_HOST");
+var ffmpegPath = Environment.GetEnvironmentVariable("HPNET_FFMPEG_PATH")?.Trim();
 var publishPort = int.TryParse(Environment.GetEnvironmentVariable("HPNET_PUBLISH_PORT"), out var parsedPort) ? parsedPort : 18554;
 if (publishPort is < 1 or > 65535) throw new InvalidOperationException("HPNET_PUBLISH_PORT must be between 1 and 65535.");
 
@@ -43,14 +44,23 @@ app.MapPost("/stream", async (HttpContext context, StreamRequest input) =>
     var args = CommonArgs(start, input.Serial, input.Channel);
     if (input.Start is not null) args.AddRange(["--start", input.Start, "--stop", input.Stop!]);
     else args.AddRange(["--stream", input.Stream.ToString()]);
+    if (!string.IsNullOrWhiteSpace(ffmpegPath)) args.AddRange(["--ffmpeg", ffmpegPath]);
     args.AddRange(["--out", output]);
     if (input.Transcode) args.Add("--transcode");
-    var process = StartWorker(args, redirectOutput: false, input.SafeKey);
+    var process = StartWorker(args, redirectOutput: true, input.SafeKey);
+    var stdoutTask = process.StandardOutput.ReadToEndAsync();
+    var stderrTask = process.StandardError.ReadToEndAsync();
     using var registration = context.RequestAborted.Register(() => Kill(process));
     try
     {
         await process.WaitForExitAsync(context.RequestAborted);
-        return process.ExitCode == 0 ? (IResult)Results.Ok(new { ok = true }) : Results.Problem("HPNet worker exited before publishing.", statusCode: 502);
+        var workerError = await stderrTask;
+        _ = await stdoutTask;
+        if (process.ExitCode == 0) return (IResult)Results.Ok(new { ok = true });
+        var safeError = Regex.Replace(workerError.Trim(), @"rtsp://\S+", "rtsp://<redacted>");
+        app.Logger.LogError("HPNet stream worker exited with code {ExitCode}: {WorkerError}", process.ExitCode,
+            string.IsNullOrWhiteSpace(safeError) ? "no stderr output" : safeError);
+        return (IResult)Results.Problem($"HPNet worker exited with code {process.ExitCode}; see Windows bridge console.", statusCode: 502);
     }
     catch (OperationCanceledException)
     {
@@ -90,10 +100,6 @@ Process StartWorker(List<string> args, bool redirectOutput, string? safeKey = nu
     info.Environment["PATH"] = sdkDir + ";" + Environment.GetEnvironmentVariable("PATH");
     if (!string.IsNullOrEmpty(safeKey)) info.Environment["HPNET_SAFEKEY"] = safeKey;
     var process = Process.Start(info) ?? throw new InvalidOperationException("Could not start HPNet worker.");
-    if (redirectOutput)
-    {
-        _ = process.StandardError.ReadToEndAsync();
-    }
     return process;
 }
 

@@ -16,4 +16,16 @@ Get-Content -LiteralPath $configPath | ForEach-Object {
     }
 }
 
+# Resolve FFmpeg now so the child worker gets a stable absolute path even if the bridge
+# was started before PATH was refreshed, or the SDK directory is its working directory.
+if ([string]::IsNullOrWhiteSpace($env:HPNET_FFMPEG_PATH)) {
+    $ffmpegCommand = Get-Command ffmpeg.exe, ffmpeg -ErrorAction SilentlyContinue |
+        Where-Object { $_.CommandType -eq 'Application' } |
+        Select-Object -First 1
+    if ($ffmpegCommand) {
+        [Environment]::SetEnvironmentVariable('HPNET_FFMPEG_PATH', $ffmpegCommand.Source, 'Process')
+        Write-Host "Using FFmpeg: $($ffmpegCommand.Source)"
+    }
+}
+
 dotnet run --project (Join-Path $PSScriptRoot 'hpnet-bridge.csproj') --configuration Release
