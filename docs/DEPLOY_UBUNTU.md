@@ -65,10 +65,12 @@ docker compose logs --tail=100 proxy backend worker mediamtx db
 
 The `devices` network uses Docker's automatic IP address allocation to avoid the fixed-subnet collision common on hosts with existing Docker networks. If Docker still reports `invalid pool request: Pool overlaps with other one on this address space`, inspect `ip -4 route` and `docker network ls` / `docker network inspect <network>`; the Docker daemon's configured address pools may overlap an existing network. Correct the daemon's address-pool configuration to an unused private range after checking host, LAN, VPN, and camera routes, then retry `docker compose up -d --build`. No volume deletion or `docker compose down -v` is needed for this network-creation failure. For the simulator, inspect the generated `*_devices` network subnet and allow that subnet in the simulator site's network list.
 
-If startup says a bind source such as `secrets/db_password` does not exist, generate the Compose secrets from the project root and retry. The generator keeps any existing secret files, so it is safe to re-run:
+If startup says a bind source such as `secrets/db_password` does not exist, generate the Compose secrets from the project root and retry. If the backend logs `PermissionError` reading `/run/secrets/db_password`, grant the container's GID 10001 read access to all three secret files as shown below. The generator keeps any existing secret files, so it is safe to re-run:
 
 ```bash
 sh scripts/gen-secrets.sh
+sudo chgrp 10001 secrets/master_key secrets/jwt_secret secrets/db_password
+sudo chmod 0440 secrets/master_key secrets/jwt_secret secrets/db_password
 ls -l secrets
 docker compose config -q
 docker compose up -d --build

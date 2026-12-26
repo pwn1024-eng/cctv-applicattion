@@ -7,7 +7,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app ./app
-RUN useradd --system --uid 10001 cctv && mkdir /data /recordings /recordings-store && chown cctv /data /recordings /recordings-store
+RUN useradd --system --uid 10001 --user-group cctv && mkdir /data /recordings /recordings-store && chown cctv /data /recordings /recordings-store
 # /data: brands added in the wizard; /recordings: staging for automatic recording; /recordings-store: local storage
 USER cctv
 
