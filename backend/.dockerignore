@@ -1,7 +1,8 @@
-.venv
-tests
-__pycache__
-*.db
 .env
-.dev-secrets.json
+.env.*
+.venv
+__pycache__
+*.py[cod]
 .pytest_cache
+tests
+requirements-dev.txt

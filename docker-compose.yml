@@ -97,11 +97,11 @@ services:
 
 networks:
   edge: {}
-  internal: { internal: true }
-  devices:
-    ipam:
-      # Must not overlap host, LAN, VPN, camera, or any existing Docker network.
-      config: [{ subnet: ${DEVICES_SUBNET:-172.28.0.0/24} }]
+  internal:
+    internal: true
+  # Let Docker IPAM allocate an available bridge subnet instead of hard-coding one
+  # that can collide with a host/VPN/Docker network on the deployment server.
+  devices: {}
 
 # recordings_store holds "Local folder" storage; to keep it on a NAS or another disk, replace it with a bind mount.
 volumes: { pgdata: {}, caddy_data: {}, appdata: {}, recordings: {}, recordings_store: {} }

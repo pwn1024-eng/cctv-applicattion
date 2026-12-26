@@ -50,7 +50,7 @@ docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
    `SINGLE_USER_MODE=true` it is the only account: its email and password follow `.env` on every start,
    every other account is disabled and users cannot be added.
 2. Admin > Companies: create a company (site) and enter the device networks the server may reach
-   (simulator: `172.28.0.0/24`; real cameras: e.g. `192.168.1.0/24`). Nothing is reachable until you do.
+   (simulator: inspect the Docker `*_devices` network subnet; real cameras: e.g. `192.168.1.0/24`). Nothing is reachable until you do.
 3. Add device > Add DVR / NVR: host `sim`, port `8554`, user `viewer`, password `viewer123`,
    vendor hint `simulator`. Test, select channels, save.
 4. Companies: one card per company with a colour-coded dot per camera. Open a company for its camera wall
