@@ -36,18 +36,19 @@ For a production Ubuntu server, follow [docs/DEPLOY_UBUNTU.md](docs/DEPLOY_UBUNT
 
 ```
 scripts/gen-secrets.ps1          # or scripts/gen-secrets.sh  -> ./secrets/*
-copy .env.example .env           # set BOOTSTRAP_ADMIN_PASSWORD (required), PUBLIC_HOST
+copy .env.example backend/.env   # set BOOTSTRAP_ADMIN_PASSWORD (required), COOKIE_SECURE, CORS_ORIGINS
+copy .env.example .env           # Compose substitutions: HTTP_PORT, SITE_ADDRESS, PUBLIC_HOST
 docker compose up --build        # http://localhost:81 (HTTP_PORT in .env; HTTPS is an optional override)
 ```
 
-With the simulated 4-channel recorder (no hardware needed):
+Set the project-root `.env` and `backend/.env` separately: Compose reads the root file for `${...}` substitutions, while the backend and worker load `backend/.env`. With the simulated 4-channel recorder (no hardware needed):
 
 ```
 docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
 ```
 
-1. Sign in with the admin account from `.env` (`BOOTSTRAP_ADMIN_EMAIL` / `BOOTSTRAP_ADMIN_PASSWORD`). With
-   `SINGLE_USER_MODE=true` it is the only account: its email and password follow `.env` on every start,
+1. Sign in with the admin account from `backend/.env` (`BOOTSTRAP_ADMIN_EMAIL` / `BOOTSTRAP_ADMIN_PASSWORD`). With
+   `SINGLE_USER_MODE=true` it is the only account: its email and password follow `backend/.env` on every start,
    every other account is disabled and users cannot be added.
 2. Admin > Companies: create a company (site) and enter the device networks the server may reach
    (simulator: inspect the Docker `*_devices` network subnet; real cameras: e.g. `192.168.1.0/24`). Nothing is reachable until you do.

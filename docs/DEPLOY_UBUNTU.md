@@ -34,17 +34,24 @@ sudo docker compose version
 git clone <your-repository-url> cctv-platform
 cd cctv-platform
 cp .env.example .env
+cp .env.example backend/.env
 sh scripts/gen-secrets.sh
-chmod 600 .env
+chmod 600 .env backend/.env
 editor .env
+editor backend/.env
 ```
 
-Set the following values in `.env` before starting. Do not commit `.env` or `secrets/`:
+Compose reads the project-root `.env` for `${...}` substitutions; backend and worker read `backend/.env` for application settings. Set the following values in the root `.env`:
 
 ```dotenv
 PUBLIC_HOST=cctv.example.com
 SITE_ADDRESS=cctv.example.com
 HTTP_PORT=81
+```
+
+Set application values in `backend/.env`:
+
+```dotenv
 COOKIE_SECURE=true
 CORS_ORIGINS=https://cctv.example.com
 BOOTSTRAP_ADMIN_EMAIL=admin@example.com
@@ -52,9 +59,9 @@ BOOTSTRAP_ADMIN_PASSWORD=<unique-long-password>
 SINGLE_USER_MODE=true
 ```
 
-`PUBLIC_HOST` must be the public DNS name browsers use for WebRTC ICE. `SITE_ADDRESS` must be the same domain for Caddy automatic HTTPS. `COOKIE_SECURE=true` is required over HTTPS. `SINGLE_USER_MODE=true` continuously enforces one administrator account; set it to `false` if the application needs additional users. Keep the bootstrap email/password stable while single-user mode is on because they are applied on every start. Avoid shell-special characters in the password if entering it directly in dotenv format; use a password manager and carefully quote/escape dotenv values as needed.
+Do not commit either `.env`, `backend/.env`, or `secrets/`. `PUBLIC_HOST` must be the address browsers use for WebRTC ICE. `SITE_ADDRESS` must be the same domain for Caddy automatic HTTPS. `COOKIE_SECURE=true` is required over HTTPS. `SINGLE_USER_MODE=true` continuously enforces one administrator account; set it to `false` if the application needs additional users. Keep the bootstrap email/password stable while single-user mode is on because they are applied on every start. Avoid shell-special characters in the password if entering it directly in dotenv format; use a password manager and carefully quote/escape dotenv values as needed.
 
-For a temporary HTTP-only run, set `SITE_ADDRESS=:80` and `COOKIE_SECURE=false` in `.env` (keep `HTTP_PORT=81`). Check the configuration, then build and start:
+For a temporary HTTP-only run, set `SITE_ADDRESS=:80` in the root `.env` and `COOKIE_SECURE=false` in `backend/.env` (keep `HTTP_PORT=81`). Check the configuration, then build and start:
 
 ```bash
 docker compose config -q

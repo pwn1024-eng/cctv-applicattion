@@ -19,7 +19,7 @@ services:
 
   backend:
     build: ./backend
-    env_file: .env
+    env_file: ./backend/.env
     environment: &backend_env
       ENV: prod
       DATABASE_URL: postgresql+asyncpg://cctv:{password}@db:5432/cctv
@@ -44,7 +44,7 @@ services:
   worker:
     build: ./backend
     command: python -m app.workers.main
-    env_file: .env
+    env_file: ./backend/.env
     environment: *backend_env
     secrets: [master_key, jwt_secret, db_password]
     volumes: ["recordings:/recordings", "recordings_store:/recordings-store"]
