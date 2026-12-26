@@ -2,7 +2,7 @@
 services:
   proxy:
     image: caddy:2.8
-    ports: ["80:80", "443:443"]
+    ports: ["${HTTP_PORT:-81}:80", "443:443"]
     environment:
       SITE_ADDRESS: ${SITE_ADDRESS:-:80}
     volumes:
@@ -74,9 +74,6 @@ services:
       recordings-init: { condition: service_completed_successfully }
     ports:
       - "8189:8189/udp"            # WebRTC media (ICE)
-      - "1935:1935"                # push cameras: RTMP ingest (publish needs the camera's stream key)
-      - "8554:8554"                # push cameras: RTSP ingest
-      - "8890:8890/udp"            # push cameras: SRT ingest
     networks: [internal, devices]
     restart: unless-stopped
 

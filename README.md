@@ -37,7 +37,7 @@ For a production Ubuntu server, follow [docs/DEPLOY_UBUNTU.md](docs/DEPLOY_UBUNT
 ```
 scripts/gen-secrets.ps1          # or scripts/gen-secrets.sh  -> ./secrets/*
 copy .env.example .env           # set BOOTSTRAP_ADMIN_PASSWORD (required), PUBLIC_HOST
-docker compose up --build        # http://localhost
+docker compose up --build        # http://localhost:81 (HTTP_PORT in .env; HTTPS uses port 443)
 ```
 
 With the simulated 4-channel recorder (no hardware needed):

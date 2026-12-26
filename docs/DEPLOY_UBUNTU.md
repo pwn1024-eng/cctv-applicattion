@@ -6,7 +6,7 @@ This is the supported production deployment for a single Ubuntu host: Docker Com
 
 - Ubuntu Server 22.04 or 24.04, a static public IP, and a DNS `A` record for a domain pointing to that IP. Use a VPN instead of exposing an installation to the public Internet if it is for private/LAN use.
 - Docker Engine with the Compose v2 plugin, Git, and OpenSSL. The server must be able to reach the camera/NVR networks (normally through a site-to-site or client VPN); cameras do not need to be Internet-accessible.
-- Allow inbound TCP 80 and 443 and UDP 8189 in the host/cloud firewall. Caddy uses 80/443 for ACME and HTTPS; UDP 8189 carries WebRTC. Do not expose PostgreSQL, the API, or MediaMTX's control/API ports. The compose file also publishes RTMP/RTSP/SRT ingest ports for push cameras (1935/TCP, 8554/TCP, 8890/UDP); block these at the firewall unless push ingest is deliberately required.
+- Allow inbound TCP 81 and 443 and UDP 8189 in the host/cloud firewall. The proxy's host HTTP port defaults to 81 (`HTTP_PORT` in `.env`) and HTTPS uses 443; UDP 8189 carries WebRTC. Do not expose PostgreSQL, the API, or MediaMTX's control/API ports. RTMP/RTSP/SRT push-ingest ports are not published by default.
 - Size CPU, memory, and storage for the number and codecs of cameras. H.265/MJPEG conversion is CPU-heavy. Recording staging and local recording storage can grow significantly; plan disk capacity and off-host backups.
 
 ## Install Docker (Ubuntu)
@@ -44,6 +44,7 @@ Set the following values in `.env` before starting. Do not commit `.env` or `sec
 ```dotenv
 PUBLIC_HOST=cctv.example.com
 SITE_ADDRESS=cctv.example.com
+HTTP_PORT=81
 COOKIE_SECURE=true
 CORS_ORIGINS=https://cctv.example.com
 BOOTSTRAP_ADMIN_EMAIL=admin@example.com
@@ -64,7 +65,16 @@ docker compose logs --tail=100 proxy backend worker mediamtx db
 
 The `devices` network uses Docker's automatic IP address allocation to avoid the fixed-subnet collision common on hosts with existing Docker networks. If Docker still reports `invalid pool request: Pool overlaps with other one on this address space`, inspect `ip -4 route` and `docker network ls` / `docker network inspect <network>`; the Docker daemon's configured address pools may overlap an existing network. Correct the daemon's address-pool configuration to an unused private range after checking host, LAN, VPN, and camera routes, then retry `docker compose up -d --build`. No volume deletion or `docker compose down -v` is needed for this network-creation failure. For the simulator, inspect the generated `*_devices` network subnet and allow that subnet in the simulator site's network list.
 
-Open `https://cctv.example.com`, sign in with the configured admin, then create a site/company and explicitly allow only the camera network CIDRs it needs. For an isolated Docker test with the simulated DVR, use `docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build`; do not use that simulator in a real deployment.
+If startup says a bind source such as `secrets/db_password` does not exist, generate the Compose secrets from the project root and retry. The generator keeps any existing secret files, so it is safe to re-run:
+
+```bash
+sh scripts/gen-secrets.sh
+ls -l secrets
+docker compose config -q
+docker compose up -d --build
+```
+
+Open `https://cctv.example.com` (or `http://<server-ip>:81` for an HTTP-only setup), sign in with the configured admin, then create a site/company and explicitly allow only the camera network CIDRs it needs. For an isolated Docker test with the simulated DVR, use `docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build`; do not use that simulator in a real deployment.
 
 ## Firewall example
 
@@ -72,14 +82,20 @@ Docker-published ports can bypass some UFW policies depending on the Docker/UFW 
 
 ```bash
 sudo ufw allow OpenSSH
-sudo ufw allow 80/tcp
+sudo ufw allow 81/tcp
 sudo ufw allow 443/tcp
 sudo ufw allow 8189/udp
 sudo ufw enable
 sudo ufw status verbose
 ```
 
-If push ingest is not used, deny 1935/tcp, 8554/tcp, and 8890/udp at the provider firewall. The compose file publishes them for the push-camera feature; remove those three `ports` entries from `mediamtx` and recreate the stack to ensure they are not published at all.
+If you use push cameras, open the relevant inbound ports at the provider firewall and start the optional push override (it publishes RTMP 1935/TCP, RTSP 8554/TCP, and SRT 8890/UDP):
+
+```bash
+docker compose -f docker-compose.yml -f docker-compose.push.yml up -d
+```
+
+The default `docker compose up -d --build` does not publish these optional ports, so another service using one of them will not block normal startup.
 
 ## Operations
 
