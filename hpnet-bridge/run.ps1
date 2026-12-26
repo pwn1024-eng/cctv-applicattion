@@ -26,6 +26,15 @@ if (-not [string]::IsNullOrWhiteSpace($env:HPNET_FFMPEG_PATH)) {
         Where-Object { $_.CommandType -eq 'Application' } |
         Select-Object -First 1
     if (-not $ffmpegCommand) {
+        $ffmpegPath = & "$env:SystemRoot\System32\where.exe" ffmpeg.exe 2>$null | Select-Object -First 1
+        if (-not $ffmpegPath) {
+            $ffmpegPath = & "$env:SystemRoot\System32\where.exe" ffmpeg 2>$null | Select-Object -First 1
+        }
+        if ($ffmpegPath -and (Test-Path -LiteralPath $ffmpegPath -PathType Leaf)) {
+            $ffmpegCommand = [pscustomobject]@{ Source = $ffmpegPath }
+        }
+    }
+    if (-not $ffmpegCommand) {
         throw 'FFmpeg was not found. Set HPNET_FFMPEG_PATH in hpnet-bridge/.env to the full path of ffmpeg.exe.'
     }
     [Environment]::SetEnvironmentVariable('HPNET_FFMPEG_PATH', $ffmpegCommand.Source, 'Process')
