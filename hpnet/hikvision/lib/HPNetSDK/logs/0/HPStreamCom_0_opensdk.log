@@ -25728,3 +25728,325 @@
 
 2026-12-26 17:25:55.447 [0x000044e8] INFO  OpenSDK - [10096] NS   INFO 	<CPreOperationMgr::DeleteTmpSession>	<604>,销毁预操作Tmp session, Subserial:L52242588
 
+2026-12-26 17:26:04.447 [0x00006ba4] ERROR OpenSDK - [22392] NS   ERROR	<CMiniDumper::GetDebugHelperDll>	<76>,GetDebugHelperDll filed error
+
+2026-12-26 17:26:04.452 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKUnited::InitLib>	<270>,bOverseas = 1
+
+2026-12-26 17:26:04.453 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKUnited::InitLib>	<282>,GetCurExePath:C:\Users\Ltadministrator\Downloads\cctv-platform (1)\cctv-platform\hpnet\hikvision\lib\HPNetSDK\HPStreamCom
+
+2026-12-26 17:26:04.453 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<CErrorHandling::StopErrorHandling>	<74>,StopErrorHandling 1.
+
+2026-12-26 17:26:04.453 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<CErrorHandling::StopErrorHandling>	<108>,StopErrorHandling Success.
+
+2026-12-26 17:26:04.454 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<CErrorHandling::StartErrorHandling>	<66>,StartErrorHandling thread success.
+
+2026-12-26 17:26:04.454 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataCenter::setAuthAddr>	<61>,SetAuthAddr OldAuth:, NewAuth:https://open.ezvizlife.com
+
+2026-12-26 17:26:04.454 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataCenter::setDomain>	<55>,SetDomain OldAreaDomain:, NewAreaDomain:https://iindiaopen.ezvizlife.com
+
+2026-12-26 17:26:04.460 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<CStreamConvert::LoadConvertLib>	<218>,schina CStreamConvert::LoadConvertLib Load Succ, m_iInitCount = 1
+
+2026-12-26 17:26:04.464 [0x00004f4c] INFO  OpenSDK - [22392] NS   INFO 	<CErrorHandling::GarbageCollect>	<161>,GarbageCollect 0
+
+2026-12-26 17:26:04.801 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<CEZDevsdkDso::InitLib>	<85>,ezdevsdk Load Succ, m_iInitCount = 1
+
+2026-12-26 17:26:04.805 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<BWCheckDso::InitLib>	<85>,libbwcheck.dll Load Succ, m_iInitCount = 1
+
+2026-12-26 17:26:04.806 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<CTTSClientUnitMgr::LoadTTSClientUnitLib>	<91>,TTSClient.dll Load Succ, m_iInitCount = 1
+
+2026-12-26 17:26:04.806 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKUnited::SetAppId>	<2848>,Update LocalAppId:, NewAppId:431dca6939ff4d18bf88a33bc8d0404d
+
+2026-12-26 17:26:04.806 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<CreateMemoryIncreaseHandle>	<960>,Create MemoryIncrease Handle Succ!
+
+2026-12-26 17:26:04.810 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<CLocalConfig::InitConfigPath>	<33>,LocalConfig file path:C:\Users\Ltadministrator/ezpcopensdkconfig_a60e744d9eed9669f5a4a3c773aa56cc.xml
+
+2026-12-26 17:26:04.811 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<CLocalConfig::GetLocalConfig>	<50>,LocalConfig is empty.
+
+2026-12-26 17:26:04.812 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKUnited::InitLib>	<337>,szAuthAddr = https://open.ezvizlife.com, szPlatform = https://iindiaopen.ezvizlife.com, szAppId = 431dca6939ff4d18bf88a33bc8d0404d, CltVer:v5.9.0.20250304, CltType:19
+
+2026-12-26 17:26:04.812 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKUnited::SetAccessToken>	<2886>,szAccessToken = da.49k***
+
+2026-12-26 17:26:04.812 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<CPreOperationMgr::InitResource>	<66>,创建预链接线程池成功
+
+2026-12-26 17:26:04.812 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<CPreOperationMgr::InitResource>	<79>,创建直连检测线程池成功
+
+2026-12-26 17:26:04.813 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataCenter::ClearDeviceInfoCache>	<1956>,m_mapDeviceInfoCache clear
+
+2026-12-26 17:26:04.813 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSessionMgr::StartQueryClientConfigInfo>	<300>,Start Query Client ISPType.
+
+2026-12-26 17:26:04.832 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<GetHDSign>	<783>,serial:KWEP0WY1 ,mac:54-05-DB-C4-7A-71 ,HDSign:c42874***
+
+2026-12-26 17:26:04.833 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<CRequest::SyncRequest>	<90>,Posts url:https://iindiaopen.ezvizlife.com/api/service/media/server/info
+
+2026-12-26 17:26:04.856 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKUnited::AllocSession>	<462>,allocsession TimeOut = 60000
+
+2026-12-26 17:26:04.856 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<CStreamConvert::CStreamConvert>	<147>,CStreamConvert::CStreamConvert() this = 010462D0
+
+2026-12-26 17:26:04.857 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::COpenSDKSession>	<471>,COpenSDKSession::COpenSDKSession this = 01046180 sessiond = {DA91B0D0-A028-46a1-A863-79D227300E45}
+
+2026-12-26 17:26:04.859 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::InitSession>	<485>,m_iStreamSessionId = 0, sessiond = {DA91B0D0-A028-46a1-A863-79D227300E45}
+
+2026-12-26 17:26:04.859 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::SetMessageHandle>	<558>,MessageHandler is 1, User is 1
+
+2026-12-26 17:26:04.859 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKUnited::AllocSession>	<482>,szSessionId = {DA91B0D0-A028-46a1-A863-79D227300E45}
+
+2026-12-26 17:26:04.860 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::SetDataCallBack>	<1288>,set m_pStreamDataCallBack = [708EFAF0] m_strSessionId ={DA91B0D0-A028-46a1-A863-79D227300E45} pUser = 01044FC8
+
+2026-12-26 17:26:04.860 [0x00006ba4] ERROR OpenSDK - [22392] NS   ERROR	<COpenSDKUnited::StartRealPlay>	<666>,SessionId[{DA91B0D0-A028-46a1-A863-79D227300E45}], szDevSerial:[L52242588],iChannelNo:[2]
+
+2026-12-26 17:26:04.860 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::StartRealPlay>	<817>,SessionId = {DA91B0D0-A028-46a1-A863-79D227300E45}, PlayId:0, DevSerial = L52242588, ChannelNo = 2, StreamType:2, szSafeKey = (n****
+
+2026-12-26 17:26:04.860 [0x00006ba4] ERROR OpenSDK - [22392] NS   ERROR	<COpenSDKDataConvert::GetPlayInfo>	<9>,GetPlayInfo Start
+
+2026-12-26 17:26:04.861 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataConvert::GetPlayInfo>	<49>,Not need_force_vtdu
+
+2026-12-26 17:26:04.907 [0x00004500] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataCenter::getDevDetailInfo::<lambda_8197ef62089e2365f0490e8c337d0c3d>::operator ()>	<251>,futureDetailInfo async strDeviceSerial = L52242588 iChannel = 2
+
+2026-12-26 17:26:04.908 [0x00004500] INFO  OpenSDK - [22392] NS   INFO 	<CRequest::SyncRequest>	<90>,Posts url:https://iindiaopen.ezvizlife.com/api/device/detail
+
+2026-12-26 17:26:04.946 [0x00006414] ERROR OpenSDK - [22392] NS   ERROR	<COpenSDKDataCenter::getServerInfo::<lambda_76d4273447d0fbd34d945c01095f05ba>::operator ()>	<347>,futureServerInfo async
+
+2026-12-26 17:26:04.946 [0x00006414] INFO  OpenSDK - [22392] NS   INFO 	<CRequest::SyncRequest>	<90>,Posts url:https://iindiaopen.ezvizlife.com/api/service/media/server/info
+
+2026-12-26 17:26:04.972 [0x0000373c] ERROR OpenSDK - [22392] NS   ERROR	<COpenSDKDataCenter::getP2PUserInfo::<lambda_c58e134d6595f228fdb7b7adcff00545>::operator ()>	<584>,futureUserInfo async
+
+2026-12-26 17:26:04.973 [0x0000373c] INFO  OpenSDK - [22392] NS   INFO 	<CRequest::SyncRequest>	<90>,Posts url:https://iindiaopen.ezvizlife.com/api/sdk/p2p/user/info/get
+
+2026-12-26 17:26:04.997 [0x00004ff8] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataCenter::getP2PDevInfo::<lambda_284157fce594e15334958efff9dbd121>::operator ()>	<650>,futureDevInfo async strDeviceSerial = L52242588 
+
+2026-12-26 17:26:05.000 [0x00004ff8] INFO  OpenSDK - [22392] NS   INFO 	<CRequest::SyncRequest>	<90>,Posts url:https://iindiaopen.ezvizlife.com/api/sdk/p2p/dev/info/get
+
+2026-12-26 17:26:05.465 [0x0000373c] INFO  OpenSDK - [22392] NS   INFO 	<SyncRequest>	<74>,Posts Param:accessToken=***&clientType=19&clientVersion=v5.9.0&featureCode=c42874557417d1be3146122819caaa2f&netType=UNKNOWN&osVersion=wins&sdkVersion=v5.9.0.20250304
+
+2026-12-26 17:26:05.465 [0x0000373c] INFO  OpenSDK - [22392] NS   INFO 	<GetP2PUserInfoFromPlatform>	<743>,//api/sdk/p2p/user/info/get CostTime: = 493 milliseconds
+
+2026-12-26 17:26:05.467 [0x00006414] INFO  OpenSDK - [22392] NS   INFO 	<SyncRequest>	<74>,Posts Param:accessToken=***&appKey=***&clientType=19&clientVersion=v5.9.0&featureCode=c42874557417d1be3146122819caaa2f&netType=UNKNOWN&osVersion=wins&sdkVersion=v5.9.0.20250304&version=2.0
+
+2026-12-26 17:26:05.468 [0x00006414] INFO  OpenSDK - [22392] NS   INFO 	<GetServerInfoFromPlatform>	<361>,/api/service/media/server/info CostTime: = 521 milliseconds
+
+2026-12-26 17:26:05.482 [0x00004ff8] INFO  OpenSDK - [22392] NS   INFO 	<SyncRequest>	<74>,Posts Param:accessToken=***&clientType=19&clientVersion=v5.9.0&deviceSerial=L52242588&featureCode=c42874557417d1be3146122819caaa2f&netType=UNKNOWN&osVersion=wins&sdkVersion=v5.9.0.20250304
+
+2026-12-26 17:26:05.483 [0x00004ff8] INFO  OpenSDK - [22392] NS   INFO 	<GetP2PDevInfoFromPlatform>	<785>,/api/sdk/p2p/dev/info/get CostTime: = 482 milliseconds
+
+2026-12-26 17:26:05.511 [0x00004500] INFO  OpenSDK - [22392] NS   INFO 	<SyncRequest>	<74>,Posts Param:accessToken=***&appKey=***&cameraNo=2&clientType=19&clientVersion=v5.9.0&deviceSerial=L52242588&featureCode=c42874557417d1be3146122819caaa2f&isNewVersion=true&netType=UNKNOWN&osVersion=wins&sdkVersion=v5.9.0.20250304&version=4.0
+
+2026-12-26 17:26:05.511 [0x00004500] INFO  OpenSDK - [22392] NS   INFO 	<GetDevDetailInfoFromPlatformBySerial>	<44>,/api/device/detail CostTime: = 604 milliseconds
+
+2026-12-26 17:26:05.513 [0x00004500] INFO  OpenSDK - [22392] NS   INFO 	<GetDevDetailInfoFromPlatformBySerial>	<52>,platform response = {"result":{"code":"200","data":{"camera":{"cameraId":"48ed2079cd26496ab26bc8cfd85c6f96","cameraNo":2,"deviceSerial":"L52242588","type":0,"videoLevel":0,"videoQualityInfos":[{"videoQualityName":"??","videoLevel":0,"streamType":2},{"videoQualityName":"??","videoLevel":2,"streamType":1}],"capability":"2-0-1-0","status":1,"permission":-1,"isShared":"0","forceStreamType":0,"streamBiz":5},"device":{"deviceSerial":"L52242588","deviceIP":"122.164.13.212","devicePort":9010,"cmdPort":9010,"httpPort":0,"streamPort":9020,"localIp":"192.168.1.15","localDevicePort":9010,"localCmdPort":9010,"localHttpPort":0,"localStreamPort":9020,"netType":3,"ppvsAddr":"3.7.168.199","ppvsPort":6500,"casIp":"3.7.168.199","casPort":6500,"maskIp":"255.255.255.0","upnp":0,"cloudServiceStatus":0,"releaseVersion":"VERSION_17","belongNo":0,"belongAdded":0,"isEncrypt":0,"encryptPwd":"df8af508408aac65c618129f990c3043","belongState":0,"vtmIp":"yducvtm.ezvizlife.com","vtmPort":10554,"vtmBackups":[{"ip":"vtmchennai.ezvizlife.com","port":8554}],"ttsIp":"ttsindia.ezvizlife.com","ttsPort":9664,"deviceStatus":1,"supportExt":"{\"support_smart_wifi\":\"0\",\"support_multi_screen\":\"1\",\"ptz_zoom\":\"1\",\"ptz_left_right\":\"1\",\"support_cloud\":\"1\",\"support_devicevieos_classified_query\":\"1\",\"support_sdk_transport\":\"1\",\"support_modify_chan_name\":\"1\",\"support_upgrade\":\"1\",\"support_capture\":\"1\",\"support_third_party_isapi\":\"1\",\"support_channel_talkback\":\"1\",\"ptz_focus\":\"1\",\"support_distrub_new_mode\":\"1\",\"support_hik_custom_voice\":\"1-1\",\"support_quickplay_way\":\"1\",\"support_hiddns_config\":\"1\",\"support_replay_download\":\"1\",\"ptz_top_bottom\":\"1\",\"support_channel_number\":8,\"support_defence\":\"1\",\"support_defenceplan\":\"1\",\"support_record_search_filter\":\"1,2,3,4\",\"support_disk\":\"1\",\"support_cloud_version\":\"1\",\"support_encrypt\":\"1\",\"support_ptz\":\"1\",\"support_talk\":\"1\",\"support_devIndex_passthrough\":\"1\",\"ptz_preset\":\"1\",\"support_quickplay_maxtime\":\"8\",\"support_wifi_userId\":\"0\",\"support_seek_playback\":\"1\",\"support_replay_speed\":\"1\",\"support_custom_voice_switch\":\"1\",\"support_modify_pwd\":\"1\",\"support_related_device\":\"4\",\"support_p2p_mode\":\"1\"}","supportExtShort":"1|1|1|1|-1|-1|-1|-1|1|1|1|1|-1|1|1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|4|-1|-1|1|1|1|-1|1|1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|1|-1|-1|-1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|8|-1|-1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|0|0|8|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|1|-1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|1-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|1,2,3,4|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|-1|","supportChannelNums":8,"ezDeviceSupportExt":"{\"V3Sec\":\"1\",\"DirectPlayback_EndFlag\":\"1\",\"support_smart_wifi\":\"0\",\"NewDirectReverse\":\"0\",\"ptz_left_right\":\"0\",\"V3Download\":\"1\",\"sc\":\"1\",\"V3Playback\":\"1\",\"support_wifi_userId\":\"0\",\"Alarm_HttpsDownloadVoice\":\"1\",\"support_hiddns_config\":\"1\",\"ptz_top_bottom\":\"0\",\"V3\":\"0\",\"support_channel_number\":1,\"V3Talk\":\"0\"}"}},"msg":"Operation succeeded"}}
+
+2026-12-26 17:26:05.515 [0x00004500] ERROR OpenSDK - [22392] NS   ERROR	<ParseDevDetailInfoFromPlatform>	<1529>,VideoQualityName = [??] videoLevel = [0]
+
+2026-12-26 17:26:05.515 [0x00004500] ERROR OpenSDK - [22392] NS   ERROR	<ParseDevDetailInfoFromPlatform>	<1529>,VideoQualityName = [??] videoLevel = [2]
+
+2026-12-26 17:26:05.516 [0x00004500] ERROR OpenSDK - [22392] NS   ERROR	<ParseDevDetailInfoFromPlatform>	<1717>, stVtmAddr.strVtmAddr = vtmchennai.ezvizlife.com
+
+2026-12-26 17:26:05.516 [0x00004500] ERROR OpenSDK - [22392] NS   ERROR	<ParseDevDetailInfoFromPlatform>	<1718>, stVtmAddr.iVtmPort  = 8554
+
+2026-12-26 17:26:05.517 [0x00004500] INFO  OpenSDK - [22392] NS   INFO 	<ParseDevDetailInfoFromPlatform>	<1813>,support_replay_download:1
+
+2026-12-26 17:26:05.517 [0x00004500] INFO  OpenSDK - [22392] NS   INFO 	<ParseDevDetailInfoFromPlatform>	<1823>,nInfo.iSupportSeekPlayback:1
+
+2026-12-26 17:26:05.517 [0x00004500] INFO  OpenSDK - [22392] NS   INFO 	<ParseDevDetailInfoFromPlatform>	<1830>,nInfo.iSupportSeekPlayback:1
+
+2026-12-26 17:26:05.517 [0x00004500] INFO  OpenSDK - [22392] NS   INFO 	<ParseDevDetailInfoFromPlatform>	<1836>,nInfo.iSupportSeek2Playback:0
+
+2026-12-26 17:26:05.518 [0x00004500] INFO  OpenSDK - [22392] NS   INFO 	<ParseDevDetailInfoFromPlatform>	<1869>,stDeviceInfo.iSupportDownload:1
+
+2026-12-26 17:26:05.518 [0x00004500] ERROR OpenSDK - [22392] NS   ERROR	<ParseDevDetailInfoFromPlatform>	<1889>,belongDevice no is object and string
+
+2026-12-26 17:26:05.518 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataConvert::GetPlayInfo>	<196>,nDeviceInfo.iSupportDownload = [1]
+
+2026-12-26 17:26:05.519 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataConvert::GetPlayInfo>	<242>, Serial:L52242588, StreamType:2, iVideoLevel:0, SupportChannelNums:8
+
+2026-12-26 17:26:05.519 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataConvert::GetPlayInfo>	<270>, Serial:L52242588, StreamType:2, iVideoLevel:0, SupportChannelNums:8, deviceVtmSize:1 serverVtmSize:0
+
+2026-12-26 17:26:05.519 [0x00006ba4] ERROR OpenSDK - [22392] NS   ERROR	<COpenSDKDataConvert::GetPlayInfo>	<289>,GetPlayInfo End
+
+2026-12-26 17:26:05.520 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataConvert::PackagePlayviewServerInfo>	<682>, addr = [vtmchennai.ezvizlife.com]
+
+2026-12-26 17:26:05.520 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataConvert::PackagePlayviewServerInfo>	<683>, port = [8554]
+
+2026-12-26 17:26:05.520 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::StartRealPlay>	<881>,DeviceInfo = [{"Channel":2,"ChannelSerial":"L52242588","ChannelType":1,"ClientType":19,"CloseKeyAuth":0,"DirectPlayback_EndFlag":false,"FastStream":0,"Finterval":0,"ISP":0,"InnerCmdPort":9010,"InnerIP":"192.168.1.15","InnerStreamPort":9020,"InternetCmdPort":9010,"InternetIP":"122.164.13.212","InternetStreamPort":9020,"IsEncrypt":false,"NATType":3,"P2PCheckInterval":0,"P2PKeyVer":0,"P2PLinkKey":"","P2PSwitch":1,"P2PVer":0,"PermanentKey":"","PermanentKeyMd5":"df8af508408aac65c618129f990c3043","RcType":0,"RecordType":255,"Serial":"L52242588","StrChannelNo":"","StreamAuthType":0,"StreamType":2,"SuperSerial":"","SupportECDH":"","SupportSeek2Playback":0,"Token":"","TransProto":"TCP","UserName":"somebody","V3Playback":false,"VTDUProtoType":1,"VtduTimeLimit":0,"streamBizUrl":"biz=5","videoScale":""}
+]
+
+2026-12-26 17:26:05.521 [0x00006ba4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::StartRealPlay>	<882>,ServerInfo = [{"PublicKey":"","PublicKeyVer":0,"casIP":"3.7.168.199","casPort":6500,"tokenUrl":"https://usauth.ezvizlife.com","userid":"","vtmBackups":[{"addr":"vtmchennai.ezvizlife.com","port":8554}],"vtmIP":"yducvtm.ezvizlife.com","vtmPort":10554}
+]
+
+2026-12-26 17:26:05.521 [0x00006ba4] ERROR OpenSDK - [22392] NS   ERROR	<CNetStreamDso::SetDisplayCallBack>	<411>,pNetStreamSetDisplayCallBack pUser = 01046180
+
+2026-12-26 17:26:05.560 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<SyncRequest>	<74>,Posts Param:accessToken=***&appKey=***&clientType=19&clientVersion=v5.9.0&featureCode=c42874557417d1be3146122819caaa2f&netType=UNKNOWN&osVersion=wins&sdkVersion=v5.9.0.20250304&version=2.0
+
+2026-12-26 17:26:05.560 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<GetServerInfoFromPlatform>	<361>,/api/service/media/server/info CostTime: = 727 milliseconds
+
+2026-12-26 17:26:05.561 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSessionMgr::SetStunInfo>	<437>,SetSetStunInfo, Stun1[165.154.102.251:6002], Stun2[165.154.102.251:6003]
+
+2026-12-26 17:26:05.567 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<CRequest::SyncRequest>	<90>,Posts url:https://iindiaopen.ezvizlife.com/api/config/info
+
+2026-12-26 17:26:05.787 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<MessageHandler>	<130>, iPlayID:0, iMsgType:90, iErrorCode:0, pMessageInfo:7_1
+
+2026-12-26 17:26:05.787 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<MessageHandler>	<130>, iPlayID:0, iMsgType:90, iErrorCode:0, pMessageInfo:7_2
+
+2026-12-26 17:26:05.810 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<MessageHandler>	<130>, iPlayID:0, iMsgType:90, iErrorCode:0, pMessageInfo:7_3
+
+2026-12-26 17:26:05.994 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<SyncRequest>	<74>,Posts Param:appKey=***&clientType=19&clientVersion=v5.9.0&featureCode=c42874557417d1be3146122819caaa2f&netType=UNKNOWN&osVersion=wins&sdkVersion=v5.9.0.20250304
+
+2026-12-26 17:26:05.995 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<GetConfigInfoFromPlatform>	<1034>,pOutBuffer:{"result":{"msg":"Operation succeeded","code":"200","data":{"streamType":1,"pushAddr":"https://pushindia.ezvizlife.com:443","pushAuthAddr":"https://pushindia.ezvizlife.com:443/","streamLimitInfo":{"limitTime":900,"streamTimeLimitSwitch":"0"},"dataCollect":2}}}
+
+2026-12-26 17:26:05.995 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataCenter::getConfigInfo>	<1226>,GetConfig, bEableDataCollect:2, VTDUType:1, OpenP2P:1
+
+2026-12-26 17:26:06.004 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<GetMacId>	<570>,GetMacId = 54-05-DB-C4-7A-71
+
+2026-12-26 17:26:06.005 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<CRecordManager::Start>	<68>,Record Collect Start, logAddr:http://indialog.ezvizlife.com/statistics.do, CltType:19
+
+2026-12-26 17:26:06.006 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<CTask_Do::Task_Start>	<39>,Create CommitTask thread success!
+
+2026-12-26 17:26:06.015 [0x000034c8] INFO  OpenSDK - [22392] NS   INFO 	<CTask_Do::CommitTask>	<93>,begin run task, 6d83cb40
+
+2026-12-26 17:26:06.018 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<CRequest::SyncRequest>	<90>,Posts url:https://iindiaopen.ezvizlife.com/api/user/token
+
+2026-12-26 17:26:06.409 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<SyncRequest>	<74>,Posts Param:accessToken=***&appKey=***&clientType=19&clientVersion=v5.9.0&count=10&featureCode=c42874557417d1be3146122819caaa2f&netType=UNKNOWN&osVersion=wins&sdkVersion=v5.9.0.20250304
+
+2026-12-26 17:26:06.410 [0x00003690] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataCenter::SZConvertVerifyErrorCode>	<1706>,认证服务器返回: OpenAPIRet:200, TokenError:0
+
+2026-12-26 17:26:06.418 [0x000034c8] INFO  OpenSDK - [22392] NS   INFO 	<CTask_Do::CommitTask>	<99>,Do Task,  6d83cb40
+
+2026-12-26 17:26:06.419 [0x000034c8] ERROR OpenSDK - [22392] NS   ERROR	<CRecordManager::PostRecords>	<251>,urlParam = [http://indialog.ezvizlife.com/statistics.do]
+
+2026-12-26 17:26:06.419 [0x000034c8] INFO  OpenSDK - [22392] NS   INFO 	<CRequest::SyncRequest>	<85>,PostsJson url:http://indialog.ezvizlife.com/multistatistics.do
+
+2026-12-26 17:26:06.689 [0x000034c8] INFO  OpenSDK - [22392] NS   INFO 	<CRecordManager::PostRecords>	<267>,PostRecords nRet = 0, ServerURL = [http://indialog.ezvizlife.com/multistatistics.do], urlParam = [[{"AppId": "431dca6939ff4d18bf88a33bc8d0404d", "CltIp": "", "CltType": "19", "ExterVer": "", "IspTp": 0, "MacId": "54-05-DB-C4-7A-71", "OS": "Windows 10", "PhoneType": "", "PlatAddr": "https://iindiaopen.ezvizlife.com", "StunSer": "165.154.102.251:6002", "TmCt": 392, "clnver": "", "sdkver": "v5.9.0.20250304", "systemName": "open_netstream_localinfo"}]], Rsp = 
+
+2026-12-26 17:26:07.519 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<MessageHandler>	<130>, iPlayID:0, iMsgType:90, iErrorCode:0, pMessageInfo:7_5
+
+2026-12-26 17:26:07.520 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<MessageHandler>	<130>, iPlayID:0, iMsgType:90, iErrorCode:0, pMessageInfo:7_6_3
+
+2026-12-26 17:26:07.548 [0x00002fdc] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKDataCenter::GetStreamTokenFromQueue>	<1674>,GetStreamTokenFromQueue SUC
+
+2026-12-26 17:26:07.548 [0x00002fdc] INFO  OpenSDK - [22392] NS   INFO 	<FunGetTokenCallBack>	<139>,Get token from queue SUC
+
+2026-12-26 17:26:07.974 [0x00002fdc] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::HandleDataCallBack>	<5212>,stream is meta, recv stream header.
+
+2026-12-26 17:26:07.974 [0x00002fdc] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::HandleDataCallBack>	<5215>,startRealTimes = 372414595 curTime =372417708 headCost = 3113
+
+2026-12-26 17:26:07.975 [0x00002fdc] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::HandleDataCallBack>	<5236>,SafeKey Invald
+
+2026-12-26 17:26:07.975 [0x00002fdc] INFO  OpenSDK - [22392] NS   INFO 	<CStreamConvert::StartConvert>	<515>,GetStreamConvertInstance= 010462D0
+
+2026-12-26 17:26:08.086 [0x000018c4] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::HandleDataCallBack>	<5256>,startRealTimes =372414595 curTime =372417820 dataTimeCost = 3225
+
+2026-12-26 17:26:08.111 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<MessageHandler>	<130>, iPlayID:0, iMsgType:80, iErrorCode:1, pMessageInfo:
+
+2026-12-26 17:26:08.111 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<MessageHandler>	<130>, iPlayID:0, iMsgType:90, iErrorCode:0, pMessageInfo:7_7_1
+
+2026-12-26 17:26:08.111 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<MessageHandler>	<130>, iPlayID:0, iMsgType:3, iErrorCode:0, pMessageInfo:8
+
+2026-12-26 17:26:08.111 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::HandleNetStreamAsync>	<3774>,iMsgType=3, iErrorCode=0, m_strSessionId = {DA91B0D0-A028-46a1-A863-79D227300E45}
+
+2026-12-26 17:26:08.116 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<MessageHandler>	<130>, iPlayID:0, iMsgType:91, iErrorCode:0, pMessageInfo:{"CltNatType":0,"DevNatType":0,"Err":0,"ErrDesc":"","InternetIp":"","OpId":"96430892-D2D0-4582-A970-5286531C1051","Ret":1,"Strategy":5,"TimeDetail":{"nettype":1750,"o":593,"o_gs":562,"o_p":31,"o_w":0,"time":2359},"Type":8,"VTDU_V17":{"ConnectProxyCost":0,"FinalErr":0,"GetTokenCost":0,"GetTokenErr":0,"P2PStatus":100,"ProxyCost":0,"ProxyDNSCost":0,"ProxyIP":"","ProxyPort":0,"ProxyTime":0,"ReStartCost":0,"ReStartErr":0,"RetryNum":1,"StartCost":562,"StartErr":0,"StreamKey":"6b9bf68032cc1c2b4a25f244d51e623","SwitchType":7,"UseProxy":0,"ViaProxy":0,"ViaVtdu":1,"VtduCost":202,"VtduDNSCost":0,"VtmDNSCost":0,"VtmRedirectCost":207,"VtmRedirectErr":0,"b":560,"c":426,"connectvtdutime":99,"connectvtmtime":107,"d":0,"e":539,"landirect":2,"needProxy":0,"resProxy":0,"reversedirect":0,"signalStartTime":"372417280","t":539,"tStart":372385578,"upnpdirect":2,"vtduIP":"123.58.203.113","vtduPort":7100,"vtmIP":"152.32.156.219","vtmPort":10554},"drtid":"","seq":0}
+
+
+2026-12-26 17:26:08.116 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::HandleNetStreamAsync>	<3774>,iMsgType=91, iErrorCode=0, m_strSessionId = {DA91B0D0-A028-46a1-A863-79D227300E45}
+
+2026-12-26 17:26:08.118 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<MessageHandler>	<130>, iPlayID:0, iMsgType:90, iErrorCode:0, pMessageInfo:7_7_2
+
+2026-12-26 17:26:08.124 [0x00003020] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::PreemptionP2P>	<5554>,Begin Preemption p2p, SessionID:{DA91B0D0-A028-46a1-A863-79D227300E45}
+
+2026-12-26 17:26:08.124 [0x00003020] INFO  OpenSDK - [22392] NS   INFO 	<CPreOperationMgr::PreemptionPreConnection>	<350>,Subserial:L52242588, 支持预链接
+
+2026-12-26 17:26:08.125 [0x00003020] INFO  OpenSDK - [22392] NS   INFO 	<CPreOperationMgr::PreemptionPreConnection>	<395>,开始选择建立预链接的设备， 前一次的预链接信息, UseCount:0, LastSuccess:0, LastInUse:0, LastCandidate:0, LastFailed:0, CadidateNum:1, MaxP2PNum:25,DeviceP2PStatus.size:0
+
+2026-12-26 17:26:08.125 [0x00003020] INFO  OpenSDK - [22392] NS   INFO 	<CPreOperationMgr::PreemptionPreConnection>	<419>,Subserial:L52242588, 有预链接资源, 加入开始打洞队列, iUseNum:1
+
+2026-12-26 17:26:08.125 [0x00003020] INFO  OpenSDK - [22392] NS   INFO 	<CPreOperationMgr::InsertP2PStatus>	<475>,InsertDeviceP2PStatus, subserial:L52242588, status:2
+
+2026-12-26 17:26:08.125 [0x00003020] INFO  OpenSDK - [22392] NS   INFO 	<CPreOperationMgr::PreemptionPreConnection>	<428>,启动线程进行P2P打洞, Subserial:L52242588
+
+2026-12-26 17:26:08.126 [0x00003020] INFO  OpenSDK - [22392] NS   INFO 	<CPreOperationMgr::PreemptionPreConnection>	<439>,结束预操作分析
+
+2026-12-26 17:26:08.126 [0x00003020] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::PreemptionP2P>	<5566>,End Preemption p2p, SessionID:{DA91B0D0-A028-46a1-A863-79D227300E45}
+
+2026-12-26 17:26:08.131 [0x00003cf0] INFO  OpenSDK - [22392] NS   INFO 	<CStreamConvert::CStreamConvert>	<147>,CStreamConvert::CStreamConvert() this = 0107A048
+
+2026-12-26 17:26:08.131 [0x00003cf0] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::COpenSDKSession>	<471>,COpenSDKSession::COpenSDKSession this = 01079EF8 sessiond = {9B75DF1B-8C08-4235-8912-4FADBF346EA4}
+
+2026-12-26 17:26:08.133 [0x00003cf0] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::InitSession>	<485>,m_iStreamSessionId = 1, sessiond = {9B75DF1B-8C08-4235-8912-4FADBF346EA4}
+
+2026-12-26 17:26:08.134 [0x00003cf0] INFO  OpenSDK - [22392] NS   INFO 	<CPreOperationMgr::AddTmpSession>	<592>,添加预操作Tmp Session, Subserial:L52242588
+
+2026-12-26 17:26:08.134 [0x00003cf0] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSessionMgr::getSessionGuidBySerial>	<522>,not find serial[L522425882]
+
+2026-12-26 17:26:08.134 [0x00003cf0] ERROR OpenSDK - [22392] NS   ERROR	<CPreConnTaskWork::BuildPreConnection>	<75>,SessionId = , Session Ptr RefCount = 0, Session Lock, Session destroyed
+
+2026-12-26 17:26:08.135 [0x00003cf0] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::StartPreConnection>	<735>,StartPreConnection, Serial:L52242588, ChannelNo:2, StreamType:2
+
+2026-12-26 17:26:08.135 [0x00003cf0] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::StartPreConnection>	<783>,向功能库发送预链接请求:session:1, devInfo:{
+   "Channel" : 2,
+   "MaxChannel" : 8,
+   "P2PKeyVer" : 101,
+   "P2PLinkKey" : "387a70b8d76a618faece904047ca4dccc92f644ff18669536b360602f94f6d73",
+   "P2PSwitch" : 1,
+   "P2PVer" : 3,
+   "Serial" : "L52242588",
+   "StreamType" : 2,
+   "SupportNat34" : 0,
+   "devNATType" : 3
+}
+, serverInfo:{
+   "casIP" : "3.7.168.199",
+   "casPort" : 6500,
+   "stunIP" : "165.154.102.251",
+   "stunPort" : 6002,
+   "userid" : "d505d14d31d6411ba96cda9390000348",
+   "vtmIP" : "yducvtm.ezvizlife.com",
+   "vtmPort" : 10554
+}
+, p2pServerInfo: {
+   "ServerInfo" : [
+      {
+         "ip" : "43.204.8.216",
+         "port" : 6000
+      },
+      {
+         "ip" : "13.203.9.68",
+         "port" : 6000
+      }
+   ]
+}
+
+
+2026-12-26 17:26:08.200 [0x000034c8] INFO  OpenSDK - [22392] NS   INFO 	<CTask_Do::CommitTask>	<99>,Do Task,  6d83cb40
+
+2026-12-26 17:26:08.200 [0x000034c8] ERROR OpenSDK - [22392] NS   ERROR	<CRecordManager::PostRecords>	<251>,urlParam = [http://indialog.ezvizlife.com/multistatistics.do]
+
+2026-12-26 17:26:08.201 [0x000034c8] INFO  OpenSDK - [22392] NS   INFO 	<CRequest::SyncRequest>	<85>,PostsJson url:http://indialog.ezvizlife.com/multistatistics.do
+
+2026-12-26 17:26:08.402 [0x000034c8] INFO  OpenSDK - [22392] NS   INFO 	<CRecordManager::PostRecords>	<267>,PostRecords nRet = 0, ServerURL = [http://indialog.ezvizlife.com/multistatistics.do], urlParam = [[{"AppId": "431dca6939ff4d18bf88a33bc8d0404d", "Channel": 2, "CltType": "19", "Cost": 3256, "Enc": 0, "ErrCd": 0, "ExterVer": "", "FcSType": 0, "MacId": "54-05-DB-C4-7A-71", "OpId": "96430892-D2D0-4582-A970-5286531C1051", "PlTp": 1, "PlatAddr": "https://iindiaopen.ezvizlife.com", "PrepCt": 660, "SeId": "{DA91B0D0-A028-46a1-A863-79D227300E45}", "Serial": "L52242588", "TmCt": 885, "VdLv": 0, "Via": 2, "clnver": "", "cnt": 0, "dataTimestamp": 3225, "detailCost": 604, "dnt": 0, "headTimestamp": 3113, "netStartTimestamp": 1798286165, "p2pDevInfoCost": 482, "p2pUserInfoCost": 493, "sdkver": "v5.9.0.20250304", "serverInfoCost": 521, "startTimestamp": 1798286164, "systemName": "open_netstream_play_main"}]], Rsp = 
+
+2026-12-26 17:26:08.603 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<MessageHandler>	<130>, iPlayID:1, iMsgType:97, iErrorCode:0, pMessageInfo:{"casIP":"43.204.8.216","casPort":6000,"clientType":9,"cnt":0,"desc":"","devSerial":"L52242588","deviceIP":"122.164.13.212","devicePort":53482,"devinnerIP":"192.168.1.15","devinnerPort":53482,"dnt":3,"punchType":3,"r":0,"r1":0,"r3":0,"retryCount":0,"stunIP":"","stunPort":0,"t1":90,"t3":308,"tid":"TDUyMjQyNTg422026122617260860733","upnpIP":"","upnpPort":0,"ver":3}
+
+
+2026-12-26 17:26:08.603 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSessionMgr::HandleMessage>	<209>,NS_PRE_CONNECTION_STAT start
+
+2026-12-26 17:26:08.604 [0x000034c8] INFO  OpenSDK - [22392] NS   INFO 	<CTask_Do::CommitTask>	<99>,Do Task,  6d83cb40
+
+2026-12-26 17:26:08.604 [0x000034c8] ERROR OpenSDK - [22392] NS   ERROR	<CRecordManager::PostRecords>	<251>,urlParam = [http://indialog.ezvizlife.com/multistatistics.do]
+
+2026-12-26 17:26:08.604 [0x000034c8] INFO  OpenSDK - [22392] NS   INFO 	<CRequest::SyncRequest>	<85>,PostsJson url:http://indialog.ezvizlife.com/multistatistics.do
+
+2026-12-26 17:26:08.805 [0x000034c8] INFO  OpenSDK - [22392] NS   INFO 	<CRecordManager::PostRecords>	<267>,PostRecords nRet = 0, ServerURL = [http://indialog.ezvizlife.com/multistatistics.do], urlParam = [[{"AppId": "431dca6939ff4d18bf88a33bc8d0404d", "CltType": "19", "ExterVer": "", "MacId": "54-05-DB-C4-7A-71", "PlatAddr": "https://iindiaopen.ezvizlife.com", "casIP": "43.204.8.216", "casPort": 6000, "clientType": 9, "clnver": "", "cnt": 0, "desc": "", "devSerial": "L52242588", "deviceIP": "122.164.13.212", "devicePort": 53482, "devinnerIP": "192.168.1.15", "devinnerPort": 53482, "dnt": 3, "punchType": 3, "r": 0, "r1": 0, "r3": 0, "sdkver": "v5.9.0.20250304", "stunIP": "", "stunPort": 0, "systemName": "open_netstream_punch", "t1": 90, "t3": 308, "tid": "TDUyMjQyNTg422026122617260860733", "upnpIP": "", "upnpPort": 0, "ver": 3}]], Rsp = 
+
+2026-12-26 17:26:10.810 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<MessageHandler>	<130>, iPlayID:0, iMsgType:101, iErrorCode:0, pMessageInfo:{"cost_time":5173,"error_code":0,"nat_type":3}
+
+
+2026-12-26 17:26:10.811 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<CLocalConfig::FormatConfigXml>	<97>,没有存储密钥要保存
+
+2026-12-26 17:26:10.811 [0x000051f8] INFO  OpenSDK - [22392] NS   INFO 	<CLocalConfig::SaveLocalConfig>	<348>,创建保存xml失败
+
+2026-12-26 17:26:11.624 [0x00003cf0] INFO  OpenSDK - [22392] NS   INFO 	<COpenSDKSession::StartPreConnection>	<787>,PreConnection success, subserial:L52242588
+
+2026-12-26 17:26:11.624 [0x00003cf0] INFO  OpenSDK - [22392] NS   INFO 	<CPreOperationMgr::AddSession>	<570>,添加预操作Session, Subserial:L52242588
+
+2026-12-26 17:26:11.625 [0x00003cf0] INFO  OpenSDK - [22392] NS   INFO 	<CPreOperationMgr::SetDeviceP2PStatus>	<538>,SetDeviceP2PStatus, subserial:L52242588, status:3
+
+2026-12-26 17:26:11.625 [0x00003cf0] INFO  OpenSDK - [22392] NS   INFO 	<CPreOperationMgr::DeleteTmpSession>	<604>,销毁预操作Tmp session, Subserial:L52242588
+

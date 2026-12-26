@@ -84208,3 +84208,895 @@ audio bitrate: 0
 
 2026-12-26 17:25:55.458 [0x000033c4] INFO  PLUG - [10096] NS   INFO 	<CTask_Do::CommitTask>	<102>,Do Task end,  3ded188
 
+2026-12-26 17:26:04.510 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<SoundConfig::SoundConfig>	<81>,no config file exist
+
+2026-12-26 17:26:04.511 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<SoundConfig::SoundConfig>	<88>,sound config file path:C:\Users\Ltadministrator\Shipin7Config\soundconfig.xml
+
+
+2026-12-26 17:26:04.511 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CreateMemoryIncreaseHandle>	<960>,Create MemoryIncrease Handle Succ!
+
+2026-12-26 17:26:04.512 [0x00006ba4] INFO  PLUG - [22392] NS   ERROR	<CVtmAddrMgr::CVtmAddrMgr>	<16>,CVtmAddrMgr::CVtmAddrMgr()
+
+2026-12-26 17:26:04.512 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<GetPlayCtrlLibPath>	<441>,PlayCtrl path:C:\Users\Ltadministrator\Downloads\cctv-platform (1)\cctv-platform\hpnet\hikvision\lib\HPNetSDK\HPStreamCom\PlayCtrl.dll
+
+2026-12-26 17:26:04.563 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CPlayCtrlUnitMgr::LoadPlayCtrlLib>	<120>,PlayCtrl.dll Load Succ, m_iInitCount = 1
+
+2026-12-26 17:26:04.563 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<GetYSVtduClientLibByVtduPath>	<662>,YSVtduClientLibByVtduPath path:C:\Users\Ltadministrator\Downloads\cctv-platform (1)\cctv-platform\hpnet\hikvision\lib\HPNetSDK\HPStreamCom\libstreamclient.dll
+
+2026-12-26 17:26:04.563 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CTransUnitMgr::LoadTransUnitLibByVtdu_YS>	<162>,libstreamclient.dll Load Succ, m_iInitCountByVtdu_YS = 1
+
+2026-12-26 17:26:04.564 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<GetStunClientLibPath>	<668>,StunClient path:C:\Users\Ltadministrator\Downloads\cctv-platform (1)\cctv-platform\hpnet\hikvision\lib\HPNetSDK\HPStreamCom\libstunclient.dll
+
+2026-12-26 17:26:04.628 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CStunClientUnitMgr::LoadStunClientUnitLib>	<99>,libstunclient.dll Load Succ, m_iInitCount = 1
+
+2026-12-26 17:26:04.629 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<GetCASClientLibPath>	<681>,libCASClient path:C:\Users\Ltadministrator\Downloads\cctv-platform (1)\cctv-platform\hpnet\hikvision\lib\HPNetSDK\HPStreamCom\libCASClient.dll
+
+2026-12-26 17:26:04.722 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CCASClientUnitMgr::LoadCASClientUnitLib>	<150>,libCASClient.dll Load Succ, m_iInitCount = 1
+
+2026-12-26 17:26:04.722 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<GetTTSClientLibPath>	<698>,TTSClient path:C:\Users\Ltadministrator\Downloads\cctv-platform (1)\cctv-platform\hpnet\hikvision\lib\HPNetSDK\HPStreamCom\tts_client_lib.dll
+
+2026-12-26 17:26:04.731 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CTTSClientUnitMgr::LoadTTSClientUnitLib>	<87>,TTSClient.dll Load Succ, m_iInitCount = 1
+
+2026-12-26 17:26:04.731 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<GetAnalyzeClientLibPath>	<674>,AnalyzeData path:C:\Users\Ltadministrator\Downloads\cctv-platform (1)\cctv-platform\hpnet\hikvision\lib\HPNetSDK\HPStreamCom\AnalyzeData.dll
+
+2026-12-26 17:26:04.740 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<AnalyzeDataUnit::LoadAnalyzeLib>	<76>,AnalyzeData.dll  Load Succ, m_iInitCount = 1
+
+2026-12-26 17:26:04.740 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<GetSystemTransLibPath>	<447>,SystemTransform path:C:\Users\Ltadministrator\Downloads\cctv-platform (1)\cctv-platform\hpnet\hikvision\lib\HPNetSDK\HPStreamCom\SystemTransform.dll
+
+2026-12-26 17:26:04.740 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CStreamConvert::LoadConvertLib>	<208>,schina CStreamConvert::LoadConvertLib Load Succ, m_iInitCount = 1
+
+2026-12-26 17:26:04.741 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<GetGetHDSignLibPath>	<692>,libGetHDSign path:C:\Users\Ltadministrator\Downloads\cctv-platform (1)\cctv-platform\hpnet\hikvision\lib\HPNetSDK\HPStreamCom\libGetHDSign.dll
+
+2026-12-26 17:26:04.741 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CGetHDSignUnitMgr::LoadGetHDSignUnitLib>	<92>,libGetHDSign.dll Load Succ, m_iInitCount = 1
+
+2026-12-26 17:26:04.768 [0x00006ba4] INFO  PLUG - [22392] CASCLT INFO 	<CGlobalInfo::SetClientPublicAndPrivateKey>	<174>,Set ClientPublicKey, Len:91, key:[0X30]
+
+2026-12-26 17:26:04.769 [0x00006ba4] INFO  PLUG - [22392] CASCLT INFO 	<CGlobalInfo::SetClientPublicAndPrivateKey>	<181>,Set ClientPrivateKey, Len:121, key:[0X30]
+
+2026-12-26 17:26:04.769 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CTask_Do::Task_Start>	<40>,Create CommitTask thread success!
+
+2026-12-26 17:26:04.770 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CLocalConfig_V17::CLocalConfig_V17>	<94>,V17 config file path:C:\Users\Ltadministrator\Shipin7Config\localconfigV17.xml
+
+
+2026-12-26 17:26:04.777 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<AESDecrypt>	<33>,瀛樺偍瀵嗛挜淇濆瓨瑙ｅ瘑澶辫触
+
+2026-12-26 17:26:04.778 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CLocalConfig_V17::GetLocalConfig>	<127>,LocalConfig path: C:\Users\Ltadministrator\Shipin7Config\localconfigV17.xml
+
+2026-12-26 17:26:04.778 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CLocalConfig_V17::ParseConfigXml>	<272>,xChildNode xChildNodeV16 xChildNodeUser isEmpty
+
+2026-12-26 17:26:04.778 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CTokenMgr::SetFnGetTokenCallBack>	<50>,SetFnGetTokenCallBack
+
+2026-12-26 17:26:04.778 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<NS_SetSwitch>	<2179>,NetStream SaveDevKeySwitch Set:0
+
+2026-12-26 17:26:04.778 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<NS_SetSwitch>	<2172>,NetStream LogPrintSwitch Set:1
+
+2026-12-26 17:26:04.788 [0x00003798] INFO  PLUG - [22392] NS   INFO 	<CTask_Do::CommitTask>	<95>,begin run task, 402d188
+
+2026-12-26 17:26:04.857 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStreamMgr::AllocSession>	<500>,AllocSession start
+
+2026-12-26 17:26:04.858 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStreamMgr::AllocSession>	<506>,i = 0 can use as index
+
+2026-12-26 17:26:04.858 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<StreamSwitch::CleanStreamBuffer>	<63>,m_p2pBuffer.size():0, m_vtduBuffer.size:0 m_p2pSwitchBuffer.size =0
+
+2026-12-26 17:26:04.859 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CTask_Do::Task_Start>	<40>,Create CommitTask thread success!
+
+2026-12-26 17:26:04.859 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStreamMgr::AllocSession>	<531>,AllocSession end pIndex = 0
+
+2026-12-26 17:26:04.892 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTask_Do::CommitTask>	<95>,begin run task, 4488d08
+
+2026-12-26 17:26:05.521 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<ParserJsonDeviceInfo>	<327>,[test] iRecprdType = [0]
+
+2026-12-26 17:26:05.522 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<ParserJsonDeviceInfo>	<338>,[test] iFinterval = [0]
+
+2026-12-26 17:26:05.522 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<ParserJsonDeviceInfo>	<345>,devInfo->iSupportSeek2Playback = 0
+
+2026-12-26 17:26:05.522 [0x00006ba4] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [yducvtm.ezvizlife.com]
+
+2026-12-26 17:26:05.561 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<NS_SetSpecialInfo>	<902>,iType:99,info:<?xml version="1.0" encoding="UTF-8"?>
+<ServerInfo>
+	<Server type="STUN" ip="165.154.102.251" port="6002" />
+	<Server type="STUN" ip="165.154.102.251" port="6003" />
+</ServerInfo>
+
+
+2026-12-26 17:26:05.561 [0x00003690] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [165.154.102.251]
+
+2026-12-26 17:26:05.561 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:165.154.102.251
+
+2026-12-26 17:26:05.561 [0x00003690] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [165.154.102.251]
+
+2026-12-26 17:26:05.562 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:165.154.102.251
+
+2026-12-26 17:26:05.562 [0x00003690] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [165.154.102.251]
+
+2026-12-26 17:26:05.562 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:165.154.102.251
+
+2026-12-26 17:26:05.563 [0x00003690] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [165.154.102.251]
+
+2026-12-26 17:26:05.563 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:165.154.102.251
+
+2026-12-26 17:26:05.563 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::ParseXmlServerInfo>	<310>,STUN check is already running
+
+2026-12-26 17:26:05.564 [0x00003690] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [165.154.102.251]
+
+2026-12-26 17:26:05.564 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:165.154.102.251
+
+2026-12-26 17:26:05.565 [0x00003690] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [165.154.102.251]
+
+2026-12-26 17:26:05.565 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:165.154.102.251
+
+2026-12-26 17:26:05.565 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::ParseXmlServerInfo>	<310>,STUN check is already running
+
+2026-12-26 17:26:05.565 [0x00003690] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [165.154.102.251]
+
+2026-12-26 17:26:05.565 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:165.154.102.251
+
+2026-12-26 17:26:05.565 [0x00003690] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [165.154.102.251]
+
+2026-12-26 17:26:05.566 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:165.154.102.251
+
+2026-12-26 17:26:05.566 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::ParseXmlServerInfo>	<310>,STUN check is already running
+
+2026-12-26 17:26:05.566 [0x00003690] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [165.154.102.251]
+
+2026-12-26 17:26:05.566 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:165.154.102.251
+
+2026-12-26 17:26:05.567 [0x00003690] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [165.154.102.251]
+
+2026-12-26 17:26:05.567 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:165.154.102.251
+
+2026-12-26 17:26:05.567 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::ParseXmlServerInfo>	<310>,STUN check is already running
+
+2026-12-26 17:26:05.617 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::Task_StartGetLocalInfo>	<367>,Start query CS Client Internet Info
+
+2026-12-26 17:26:05.619 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:152.32.156.219
+
+2026-12-26 17:26:05.619 [0x00006ba4] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [3.7.168.199]
+
+2026-12-26 17:26:05.619 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:3.7.168.199
+
+2026-12-26 17:26:05.619 [0x00006ba4] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [vtmchennai.ezvizlife.com]
+
+2026-12-26 17:26:05.634 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::GetLocalIp>	<655>,本地网卡: Realtek PCIe GbE Family Controller, ip_mask: 0.0.0.0:0.0.0.0
+
+2026-12-26 17:26:05.635 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::GetLocalIp>	<655>,本地网卡: VirtualBox Host-Only Ethernet Adapter, ip_mask: 192.168.56.1:255.255.255.0
+
+2026-12-26 17:26:05.635 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::GetLocalIp>	<655>,本地网卡: TAP-Windows Adapter V9 for OpenVPN Connect, ip_mask: 0.0.0.0:0.0.0.0
+
+2026-12-26 17:26:05.635 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::GetLocalIp>	<655>,本地网卡: OpenVPN Data Channel Offload, ip_mask: 0.0.0.0:0.0.0.0
+
+2026-12-26 17:26:05.635 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::GetLocalIp>	<655>,本地网卡: Tailscale Tunnel, ip_mask: 100.102.244.13:255.255.255.255
+
+2026-12-26 17:26:05.635 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::GetLocalIp>	<655>,本地网卡: Intel(R) Wi-Fi 6 AX201 160MHz, ip_mask: 192.168.1.106:255.255.255.0
+
+2026-12-26 17:26:05.636 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::GetLocalIp>	<655>,本地网卡: Microsoft Wi-Fi Direct Virtual Adapter, ip_mask: 0.0.0.0:0.0.0.0
+
+2026-12-26 17:26:05.636 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::GetLocalIp>	<655>,本地网卡: Microsoft Wi-Fi Direct Virtual Adapter #2, ip_mask: 0.0.0.0:0.0.0.0
+
+2026-12-26 17:26:05.636 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::StartGetLocalInfo>	<396>,stun1:165.154.102.251_6002, stun2:165.154.102.251_6003
+
+2026-12-26 17:26:05.741 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:161.248.162.73
+
+2026-12-26 17:26:05.742 [0x00006ba4] INFO  PLUG - [22392] NS   ERROR	<ParserJsonServerInfo>	<556>,stVtmAddr.iVtmPort = 8554
+
+2026-12-26 17:26:05.742 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStreamMgr::StartPlay_V17>	<791>,StartPlay Index:0 ClientId:da*** PlayType:0 ForceStreamType:0 StartTime:NULL StopTime:NULL
+
+2026-12-26 17:26:05.742 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStreamMgr::StartPlay_V17>	<801>,StartPlay Isp:0 ChlType:1 UseProxy:0 NoEncryptViaProxy:0 ClientType:19 OldP2PSwitch:0 SupportNat34:0 MaxChl:0         P2PVer:0 VtduTimeLimit:0 Serial:L52242588 InternetIP:122.164.13.212 InnerIP:192.168.1.15 PermanentKeyMd5:df*** PermanentKey:*** UseName:so ChannelSerial:L52242588 BizUrl:biz=5 ProxyPlayKey:         VideoScale: IsEncrypt:0 bP2PSwitch:1 bRetryPreConn:0 InternetCmdPort:9010 InternetStreamPort:9020 InnerCmdPort:9010 InnerStreamPort:9020 NATType:0 Channel:2 StreamType:2 		TransProto:1 p2ppb:0
+
+2026-12-26 17:26:05.742 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStreamMgr::StartPlay_V17>	<802>,StartPlay DirectSwitch:0,SupportEcdh:
+
+2026-12-26 17:26:05.743 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStreamMgr::StartPlay_V17>	<805>,StartPlay vtmIP:152.32.156.219 casIP:3.7.168.199 stunIP: szTokenUrl:https://usauth.ezvizlife.com szTokenAuthUrl: UserID: vtmPort:10554 casPort:6500 stunPort:0 vtmBackUpIp: vtmBackUpPort:0 srvpbkeyver:0
+
+2026-12-26 17:26:05.743 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStream::StartPlay_V17>	<6639>,[test] stStreamInfoV17.iRecordType = [0]
+
+2026-12-26 17:26:05.743 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStream::StartPlay_V17>	<6640>,[test] stStreamInfoV17.iFinterval = [0]
+
+2026-12-26 17:26:05.743 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CreateGUID>	<1107>,newGUID 96430892-D2D0-4582-A970-5286531C1051
+
+2026-12-26 17:26:05.744 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStream::StartPlay_V17>	<6644>,[test] m_PreviewParamLock Lock
+
+2026-12-26 17:26:05.744 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStream::StartPlay_V17>	<6651>,[test] m_PreviewParamLock unLock
+
+2026-12-26 17:26:05.744 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<GetSDKLastError>	<175>,获取SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:05.744 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CMessageCallBack::CallBackMessage>	<159>,ThreadPool Work
+
+2026-12-26 17:26:05.745 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStreamMgr::GetPlayOperationId>	<881>,GetPlayOperationId, iIndex:0
+
+2026-12-26 17:26:05.745 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStream::GetPlayOperationId>	<6693>,[test] m_PreviewParamLock Lock
+
+2026-12-26 17:26:05.746 [0x00006ba4] INFO  PLUG - [22392] NS   INFO 	<CNetStream::GetPlayOperationId>	<6697>,Get m_PreviewParamV17 OperationId :96430892-D2D0-4582-A970-5286531C1051
+
+2026-12-26 17:26:05.757 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTask_Do::CommitTask>	<100>,Do Task,  4488d08
+
+2026-12-26 17:26:05.758 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::TaskStartPlay_V17>	<6786>,Session: 0,TaskStartPlay_V17:372415493, TaskStartPlay_V17 start...
+
+2026-12-26 17:26:05.758 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::TaskStartPlay_V17>	<6797>,Session: 0, TaskStartPlay_V17 start...
+
+2026-12-26 17:26:05.759 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::SetViaStreamer>	<2086>,m_nStreamerVersion = -1
+
+2026-12-26 17:26:05.759 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<GetSDKLastError>	<175>,获取SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:05.759 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CMessageCallBack::CallBackMessage>	<159>,ThreadPool Work
+
+2026-12-26 17:26:05.759 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<GetSDKLastError>	<175>,获取SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:05.760 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CMessageCallBack::CallBackMessage>	<159>,ThreadPool Work
+
+2026-12-26 17:26:05.760 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::TaskStartPlay_V17>	<6885>,m_enVTDUSwitchP2P = 1 m_enVTDUSwitchDir =0 m_enVTDUSwitchProxy =0 m_enProxyStipSwitch 0
+
+2026-12-26 17:26:05.760 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::SetRecvEndMarkStatus>	<2952>,m_bRecvEndMark is false!
+
+2026-12-26 17:26:05.760 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CDevInfoMgr::DevSupportDirect>	<180>,L52242588设备无判断直连的缓存信息, 判断为无法直连
+
+2026-12-26 17:26:05.761 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<DeviceManager::isPreConnOK>	<1587>,isPreConn Can't Find Device, szKey:L52242588-2-1
+
+2026-12-26 17:26:05.761 [0x00002fdc] ERROR PLUG - [22392] CASCLT ERROR	<CASClient_CanDeviceDirectClient>	<5539>,CASClient_CanDeviceDirectClient failed.
+
+2026-12-26 17:26:05.761 [0x00002fdc] ERROR PLUG - [22392] CASCLT ERROR	<CASClient_GetDevStatusInfo>	<5547>,CASClient_GetDevStatusInfo failed.
+
+2026-12-26 17:26:05.761 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::startGetStream>	<7636>,Session: 0, GetDevStatusInfoOfDirectReverse, tid:, status:66103826
+
+2026-12-26 17:26:05.762 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::startGetStream>	<7653>,Session: 0, PlayParams::: PlayType:0, StreamType:0(3:Force-VTDU), Direct:0, PreConn:0, RDirect:0, p2pplayback:0 :::
+
+2026-12-26 17:26:05.762 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::startGetStream>	<7662>,iP2PVer =  0 
+
+2026-12-26 17:26:05.763 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamStrategyMgr::CreateStrategy>	<25>,iStreamType = 0
+
+2026-12-26 17:26:05.767 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamStrategyMgr::CreateStrategy>	<27>,eVersion = 255
+
+2026-12-26 17:26:05.768 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamStrategyMgr::CreateStrategy>	<77>,eVersion = -1
+
+2026-12-26 17:26:05.768 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::startGetStream>	<7677>,Session: 0,CameraKey:L52242588_2,Strategy:5
+
+2026-12-26 17:26:05.768 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTCPSyncStreamStrategy::PrepareGetStream>	<16>,Sync-TCP Direct Judge
+
+2026-12-26 17:26:05.768 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CDevInfoMgr::GetDevNetType>	<67>, -map中不存在 检测
+
+2026-12-26 17:26:05.769 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CDevInfoMgr::CheckDevNetType>	<337>,CheckDevNetType:
+
+2026-12-26 17:26:05.782 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<CASClient_GetDevOperationCodeEx>	<2259>,GetDevOperationCode casip:3.7.168.199 casport:6500
+
+2026-12-26 17:26:05.996 [0x00003690] INFO  PLUG - [22392] CASCLT INFO 	<CGlobalInfo::SetP2PV3ConfigInfo>	<151>,Update P2PServer keyinfo, saltIndex:2, saltVer:0, key:[0X3D], LastUpdate:0
+
+2026-12-26 17:26:05.996 [0x00003690] INFO  PLUG - [22392] NS   INFO 	<SetSDKLastError>	<169>,设置SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:06.103 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<CMbedtlsClient::Connect>	<176>,mbedtls_ssl_handshake cost: 219
+
+2026-12-26 17:26:06.207 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<CMbedtlsClient::RecvMsg>	<976>,Recv len:32
+
+2026-12-26 17:26:06.207 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<CMbedtlsClient::RecvMsg>	<976>,Recv len:233
+
+2026-12-26 17:26:06.207 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<CMbedtlsClient::HandleRecvData>	<745>,org_out_len=10240, out_len=201, out_tranlen=0
+
+2026-12-26 17:26:06.208 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CCASClientUnitMgr::GetDevOperationCodeEx>	<1422>,Send command times: 1, retry times: 0, result: iRet = 0
+
+2026-12-26 17:26:06.208 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<SetSDKLastError>	<169>,设置SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:06.209 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<SendDataToDev>	<462>,SendDataToDev devip:192.168.1.15 devport:9010 CmdType:0X3003, timeout:500
+
+2026-12-26 17:26:06.711 [0x00002fdc] ERROR PLUG - [22392] CASCLT ERROR	<CMbedtlsClient::TCPConnect>	<426>,connect server or dev failed. ip:192.168.1.15 port:9010 errid:10060
+
+2026-12-26 17:26:06.711 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<SendDataToDev>	<472>,TCPSendSSLMsg failed,iRet:-1
+
+2026-12-26 17:26:06.712 [0x00002fdc] ERROR PLUG - [22392] CASCLT ERROR	<CASClient_QueryBasicInfo>	<1938>,SendDataToDev failed. [QueryBasicInfoReq] devIP:192.168.1.15, devPort:9010, operationcode:ABCDEF***, key:E15A48***, serial:L52242588
+
+2026-12-26 17:26:06.712 [0x00002fdc] INFO  PLUG - [22392] NS   ERROR	<CCASClientUnitMgr::QueryBasicInfo>	<1020>,In function CCASClientUnitMgr::QueryBasicInfo, iErrorNo = 10201, iSubError = 4, iSslError = 0, iSysError = 10060
+
+2026-12-26 17:26:06.712 [0x00002fdc] INFO  PLUG - [22392] NS   ERROR	<JudgeDevDirect>	<1058>,get device info error
+
+2026-12-26 17:26:06.712 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTimePrint::~CTimePrint>	<125>,Cost time <Direct connect status check cost>: 500 ms
+
+2026-12-26 17:26:06.712 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CDevInfoMgr::CheckDevNetType>	<377>,judge device is LAN direct connection!, serial:L52242588, LocalIP:192.168.1.15, LocalPort:9010, OperationCode:AB***, Key:E1***, lanCheckTimeout:500, bLan:0
+
+2026-12-26 17:26:06.713 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<SendDataToDev>	<462>,SendDataToDev devip:122.164.13.212 devport:9010 CmdType:0X3003, timeout:800
+
+2026-12-26 17:26:07.515 [0x00002fdc] ERROR PLUG - [22392] CASCLT ERROR	<CMbedtlsClient::TCPConnect>	<426>,connect server or dev failed. ip:122.164.13.212 port:9010 errid:10060
+
+2026-12-26 17:26:07.516 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<SendDataToDev>	<472>,TCPSendSSLMsg failed,iRet:-1
+
+2026-12-26 17:26:07.516 [0x00002fdc] ERROR PLUG - [22392] CASCLT ERROR	<CASClient_QueryBasicInfo>	<1938>,SendDataToDev failed. [QueryBasicInfoReq] devIP:122.164.13.212, devPort:9010, operationcode:ABCDEF***, key:E15A48***, serial:L52242588
+
+2026-12-26 17:26:07.517 [0x00002fdc] INFO  PLUG - [22392] NS   ERROR	<CCASClientUnitMgr::QueryBasicInfo>	<1020>,In function CCASClientUnitMgr::QueryBasicInfo, iErrorNo = 10201, iSubError = 4, iSslError = 0, iSysError = 10060
+
+2026-12-26 17:26:07.517 [0x00002fdc] INFO  PLUG - [22392] NS   ERROR	<JudgeDevDirect>	<1058>,get device info error
+
+2026-12-26 17:26:07.517 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTimePrint::~CTimePrint>	<125>,Cost time <Direct connect status check cost>: 813 ms
+
+2026-12-26 17:26:07.517 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CDevInfoMgr::CheckDevNetType>	<403>,Check device UPNP connect status, serial:L52242588, NatIP:122.164.13.212, NatPort:9010, OperationCode:AB***, Key:E1***, UpnpCheckTimeout:800, bUPNP:0
+
+2026-12-26 17:26:07.517 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTimePrint::~CTimePrint>	<125>,Cost time <check device network status cost>: 1750 ms
+
+2026-12-26 17:26:07.518 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CDevInfoMgr::GetDevNetType>	<130>,-iDevNetType：0, m_strClientLocalIP:,strClientLocalIP:0.0.0.0
+
+2026-12-26 17:26:07.518 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CDevInfoMgr::StartCheck>	<471>,开启网络状况检测线程...
+
+2026-12-26 17:26:07.518 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamStrategy::TCPStreamVersion>	<291>,Judge UPNP Failed, Judge Lan Failed
+
+2026-12-26 17:26:07.519 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CMessageCallBack::CallBackMessage>	<159>,ThreadPool Work
+
+2026-12-26 17:26:07.519 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<GetSDKLastError>	<175>,获取SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:07.519 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CMessageCallBack::CallBackMessage>	<159>,ThreadPool Work
+
+2026-12-26 17:26:07.519 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTCPSyncStreamStrategy::StartGetStream>	<29>,++++++Sync-TCP-Direct-Judge Strategy, StreamType:2+++++++
+
+2026-12-26 17:26:07.519 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTCPSyncStreamStrategy::StartGetStream>	<95>,预览，判断是否可以走预链接
+
+2026-12-26 17:26:07.520 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<DeviceManager::isPreConnOK>	<1587>,isPreConn Can't Find Device, szKey:L52242588-2-1
+
+2026-12-26 17:26:07.520 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<DeviceManager::isPreConnOK>	<1587>,isPreConn Can't Find Device, szKey:L52242588-2-1
+
+2026-12-26 17:26:07.520 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::ChangeStatusCallBack>	<2384>,取流方式切换:[-1]--->[2]--(2-1.7Vtdu 6-1.7Direct 7-1.7P2P 10-Pre_P2P -1:Unkown)
+
+2026-12-26 17:26:07.520 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::SetViaStreamer>	<2086>,m_nStreamerVersion = 2
+
+2026-12-26 17:26:07.520 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<DeviceManager::isPreConnOK>	<1587>,isPreConn Can't Find Device, szKey:L52242588-2-1
+
+2026-12-26 17:26:07.521 [0x00002fdc] ERROR PLUG - [22392] CASCLT ERROR	<CASClient_GetDevStatusInfo>	<5547>,CASClient_GetDevStatusInfo failed.
+
+2026-12-26 17:26:07.521 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::Open_V17>	<1583>,Session: 0, Version:2, dataCallback:1,CameraKey:L52242588_2, 开始取流
+
+2026-12-26 17:26:07.521 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::ReleaseStreamObject>	<2146>,[test] m_pStreamBaseLock Lock
+
+2026-12-26 17:26:07.521 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::ReleaseStreamObject>	<2161>,[test] m_pStreamBaseLock unLock
+
+2026-12-26 17:26:07.521 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::DestoryStreamObject>	<2502>,[test] m_pStreamBaseLock Lock
+
+2026-12-26 17:26:07.521 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::DestoryStreamObject>	<2510>,[test] m_pStreamBaseLock unLock
+
+2026-12-26 17:26:07.522 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::CreateStreamObject>	<2487>,[test] m_pStreamBaseLock Lock
+
+2026-12-26 17:26:07.522 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::CreateStreamObject>	<2490>,[test] m_pStreamBaseLock unLock
+
+2026-12-26 17:26:07.523 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::Open_V17>	<1598>,[test2] CreateStreamObject end
+
+2026-12-26 17:26:07.523 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::ResetEventWaitHeader>	<2668>,Reset等待流头Event
+
+2026-12-26 17:26:07.523 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::ResetEventWaitData>	<2689>,Reset等待流数据Event
+
+2026-12-26 17:26:07.523 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::Open_V17>	<1604>,[test2] ResetEventWaitHeader end
+
+2026-12-26 17:26:07.523 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::Open_V17>	<1609>,[test2] InitP2PSetp end
+
+2026-12-26 17:26:07.523 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::BuildStreamV17Param>	<2201>,[test] stStreamInfoV17.iRecordType = [0]
+
+2026-12-26 17:26:07.523 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::BuildStreamV17Param>	<2202>,[test] stStreamInfoV17.iFinterval = [0]
+
+2026-12-26 17:26:07.524 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::BuildStreamV17Param>	<2206>,[test2],strStreamToken = []
+
+2026-12-26 17:26:07.524 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::Open_V17>	<1616>,[test2] BuildStreamV17Param end
+
+2026-12-26 17:26:07.524 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::Open_V17>	<1624>,[test2] bP2PV3Ver end
+
+2026-12-26 17:26:07.524 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::Open_V17>	<1649>,[test] m_pStreamBaseLock Lock
+
+2026-12-26 17:26:07.524 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::Open_V17>	<1669>,[test] m_pStreamBaseLock unLock
+
+2026-12-26 17:26:07.524 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::Open_V17>	<1672>,[test2] StartGetObjectForStream start
+
+2026-12-26 17:26:07.525 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::ReleaseStreamObject>	<2146>,[test] m_pStreamBaseLock Lock
+
+2026-12-26 17:26:07.525 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::ReleaseStreamObject>	<2161>,[test] m_pStreamBaseLock unLock
+
+2026-12-26 17:26:07.525 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::PrepareStreamObject>	<2522>,[test] m_pStreamBaseLock Lock
+
+2026-12-26 17:26:07.533 [0x00001038] INFO  PLUG - [22392] NS   INFO 	<CDevInfoMgr::CheckDevNetType>	<337>,CheckDevNetType:
+
+2026-12-26 17:26:07.533 [0x00001038] INFO  PLUG - [22392] NS   INFO 	<COperationCodeMgr::getOperationCodeAndKey>	<305>,get Device HDsign Info!
+
+2026-12-26 17:26:07.534 [0x00001038] INFO  PLUG - [22392] CASCLT INFO 	<SendDataToDev>	<462>,SendDataToDev devip:192.168.1.15 devport:9010 CmdType:0X3003, timeout:500
+
+2026-12-26 17:26:07.537 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:EzrtcVtduLog set_log_callback 11111
+
+2026-12-26 17:26:07.537 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamViaVtdu::CreateSession>	<180>,RegisterEvent Session: 0, this: 0448D8A8
+
+2026-12-26 17:26:07.545 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::PrepareStreamObject>	<2537>,GetProtocolRtspInstance session:10000 streamType:2
+
+2026-12-26 17:26:07.545 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::PrepareStreamObject>	<2542>,[test] m_pStreamBaseLock unLock
+
+2026-12-26 17:26:07.545 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::StartGetObjectForStream>	<2554>,StartGetObjectForStream Session: 0, StreamSession: 10000, bReGetCode:0, bRetToken:0,bVTDURertyVtm:0,bSwitchVtm:0
+
+2026-12-26 17:26:07.546 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::StartGetObjectForStream>	<2558>,[test] m_pStreamBaseLock Lock
+
+2026-12-26 17:26:07.546 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamViaVtdu::GetStream>	<973>,tkTOkenInfo: m_strDevSerial = L52242588, m_iChannelNo = 2 m_iTkToenType = 4 
+
+2026-12-26 17:26:07.546 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamViaVtdu::Start>	<218>,signalStartTime = 372417280
+
+2026-12-26 17:26:07.546 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamViaVtdu::Start>	<469>,extensionParas=biz=5&vip=71878672, mPDSStrPtr:
+
+2026-12-26 17:26:07.546 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:set stream param channel 2
+
+2026-12-26 17:26:07.546 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTransUnitMgr::StartYSRealStream>	<268>,StartYSRealStream sessionid:0,SupportEcdh:0,keyVersion:0,key:0X0
+
+2026-12-26 17:26:07.547 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:set stream param stream type 2
+
+2026-12-26 17:26:07.547 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTransUnitMgr::StartYSRealStream>	<308>,Begin StartYSRealStream,iSessionId:0
+
+2026-12-26 17:26:07.547 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<FetchTokenCallback>	<115>,[test2],strToken = []
+
+2026-12-26 17:26:07.548 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTokenMgr::GetOneTokenEx>	<111>,内存中剩余token个数: 0
+
+2026-12-26 17:26:07.548 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTokenMgr::DoGetTokenEx>	<316>,the Authentication Server distribute token num: 10
+
+2026-12-26 17:26:07.549 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTimePrint::~CTimePrint>	<125>,Cost time <Get Tokens>: 0 ms
+
+2026-12-26 17:26:07.549 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<FetchTokenCallback>	<119>,FetchToken SessionId:0  iRet:0
+
+2026-12-26 17:26:07.549 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:start stream,url : ysproto://152.32.156.219:10554/live?dev=L52242588&chn=2&stream=2&cln=19&isp=0&auth=1&ssn=dv.aejy4219bqmfwsuz5gn2hpqr2vpk8eh43p8yc8lk-7ay1gucwo7-14mgw15-5btm6w1ifvtzl8biwyder-5&biz=5&vip=71878672&rnd=806069328&timestamp=1798286167550
+
+2026-12-26 17:26:07.555 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:etp disabled 152.32.156.219 10554
+
+2026-12-26 17:26:07.664 [0x000046f4] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:command req, tcp-send, pack_size=281, isEncrypt=0
+
+2026-12-26 17:26:07.763 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:got vtdu 123.58.203.113:7100
+
+2026-12-26 17:26:07.763 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:start stream,vtmkey 6b9bf68032cc1c2b4a25f244d51e623,url : ysproto://123.58.203.113:7100/live?dev=L52242588&chn=2&stream=2&cln=19&isp=0&auth=1&ssn=dv.aejy4219bqmfwsuz5gn2hpqr2vpk8eh43p8yc8lk-7ay1gucwo7-14mgw15-5btm6w1ifvtzl8biwyder-5&biz=5&vip=71878672&rnd=806069328&timestamp=1798286167550
+
+2026-12-26 17:26:07.768 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:etp disabled 123.58.203.113 7100
+
+2026-12-26 17:26:07.869 [0x00005114] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:command req, tcp-send, pack_size=313, isEncrypt=0
+
+2026-12-26 17:26:07.971 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:start_stream, ssn=streamssnindiacloud123.58.203.113502faaa000000398210167
+
+2026-12-26 17:26:07.971 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:recv stream header from tcp
+
+2026-12-26 17:26:07.971 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<PopRecvData>	<32>,stream dataType:1
+
+2026-12-26 17:26:07.972 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamBase::getStreamHeadCost>	<460>,signalStartTime = 372417280 curTime =372417706 headCost = 426
+
+2026-12-26 17:26:07.972 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<data_cbf_ex>	<119>,[10000]收到流头 WriteHeader.
+
+2026-12-26 17:26:07.972 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::SetEventWaitHeader>	<2658>,Set等待流头Event
+
+2026-12-26 17:26:07.972 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::CallRecvDataCBFunc>	<847>,Index:0, m_bGetStreaming:0, m_nStreamerVersion:2, eStreamWay:0, nStatus:0, nDataType:1, data callback pointer m_fDataCallBack is not NULL,stream header throw up
+
+2026-12-26 17:26:07.972 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::RecvDataCallBack>	<2687>,Session: 0, Version:2, StreamWay=0, DataLen:40, VTDU切换开始前, 保存流VTDU头信息
+
+2026-12-26 17:26:07.973 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::codeStreamHeadConvert>	<7763>,码流封装类型: 0X0
+
+2026-12-26 17:26:07.973 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::codeStreamHeadConvert>	<7764>,视频编码类型: 0X0
+
+2026-12-26 17:26:07.973 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::codeStreamHeadConvert>	<7765>,音频编码类型: 0X0
+
+2026-12-26 17:26:07.973 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::codeStreamHeadConvert>	<7781>,PS码流
+
+2026-12-26 17:26:07.973 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::StartPreview>	<2476>,Session: 0, DataType:1, DataLen:40, 流头上传上层
+
+2026-12-26 17:26:07.976 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:stream header:
+system format: 4
+video format: 256
+audio format: 8193
+audio channels: 0
+audio bits per sample: 0
+audio samples rate: 0
+audio bitrate: 0
+
+
+2026-12-26 17:26:07.976 [0x000018c4] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:command req, tcp-send, pack_size=65, isEncrypt=0
+
+2026-12-26 17:26:07.977 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:stream key 6b9bf68032cc1c2b4a25f244d51e623
+
+2026-12-26 17:26:07.977 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:result 0
+
+2026-12-26 17:26:07.977 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:start stream, res=0, vtmkey=6b9bf68032cc1c2b4a25f244d51e623
+
+2026-12-26 17:26:07.977 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:ClientPeer=010499F8 stop enter
+
+2026-12-26 17:26:08.035 [0x00001038] ERROR PLUG - [22392] CASCLT ERROR	<CMbedtlsClient::TCPConnect>	<426>,connect server or dev failed. ip:192.168.1.15 port:9010 errid:10060
+
+2026-12-26 17:26:08.035 [0x00001038] INFO  PLUG - [22392] CASCLT INFO 	<SendDataToDev>	<472>,TCPSendSSLMsg failed,iRet:-1
+
+2026-12-26 17:26:08.036 [0x00001038] ERROR PLUG - [22392] CASCLT ERROR	<CASClient_QueryBasicInfo>	<1938>,SendDataToDev failed. [QueryBasicInfoReq] devIP:192.168.1.15, devPort:9010, operationcode:ABCDEF***, key:E15A48***, serial:L52242588
+
+2026-12-26 17:26:08.036 [0x00001038] INFO  PLUG - [22392] NS   ERROR	<CCASClientUnitMgr::QueryBasicInfo>	<1020>,In function CCASClientUnitMgr::QueryBasicInfo, iErrorNo = 10201, iSubError = 4, iSslError = 0, iSysError = 10060
+
+2026-12-26 17:26:08.036 [0x00001038] INFO  PLUG - [22392] NS   ERROR	<JudgeDevDirect>	<1058>,get device info error
+
+2026-12-26 17:26:08.036 [0x00001038] INFO  PLUG - [22392] NS   INFO 	<CTimePrint::~CTimePrint>	<125>,Cost time <Direct connect status check cost>: 500 ms
+
+2026-12-26 17:26:08.036 [0x00001038] INFO  PLUG - [22392] NS   INFO 	<CDevInfoMgr::CheckDevNetType>	<377>,judge device is LAN direct connection!, serial:L52242588, LocalIP:192.168.1.15, LocalPort:9010, OperationCode:AB***, Key:E1***, lanCheckTimeout:500, bLan:0
+
+2026-12-26 17:26:08.037 [0x00001038] INFO  PLUG - [22392] CASCLT INFO 	<SendDataToDev>	<462>,SendDataToDev devip:122.164.13.212 devport:9010 CmdType:0X3003, timeout:800
+
+2026-12-26 17:26:08.082 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:ClientPeer=010499F8 stop leave
+
+2026-12-26 17:26:08.084 [0x000018c4] INFO  PLUG - [22392] NS   INFO 	<CStreamBase::getStreamDataCost>	<470>,signalStartTime = 372417280 curTime =372417819 dataCost = 539
+
+2026-12-26 17:26:08.085 [0x000018c4] INFO  PLUG - [22392] NS   INFO 	<data_cbf_ex>	<139>,[10000]Received stream data stream data.
+
+2026-12-26 17:26:08.085 [0x000018c4] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::SetEventWaitData>	<2679>,等待流数据Event
+
+2026-12-26 17:26:08.105 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:ClientApi start, res=0, 04488A10
+
+2026-12-26 17:26:08.106 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTransUnitMgr::StartYSRealStream>	<310>,End   StartYSRealStream,iSessionId:0, iRet:0
+
+2026-12-26 17:26:08.106 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamViaVtdu::Start>	<490>,signalStartTime = 372417280 curTime =372417840 signalCost = -7704193463754948048
+
+2026-12-26 17:26:08.106 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::StartGetObjectForStream>	<2598>,[test] m_pStreamBaseLock unLock
+
+2026-12-26 17:26:08.106 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::Open_V17>	<1772>,[test] m_pStreamBaseLock Lock
+
+2026-12-26 17:26:08.107 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::Open_V17>	<1781>,[test] m_pStreamBaseLock unLock
+
+2026-12-26 17:26:08.107 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::WaitGetStreamHeader>	<2341>,Session: 0, Begin Wait Stream Header
+
+2026-12-26 17:26:08.107 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::WaitGetStreamHeader>	<2364>,Session: 0, Wait TimeOut 8000
+
+2026-12-26 17:26:08.108 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::WaitGetStreamHeader>	<2399>,Session: 0, End Wait Stream Header, Recv Stream Header
+
+2026-12-26 17:26:08.108 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::WaitGetStreamData>	<2411>,Session: 0, Begin Wait Stream Data
+
+2026-12-26 17:26:08.108 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::WaitGetStreamData>	<2436>,Session: 0, End Wait Stream Data, Recv Stream Data
+
+2026-12-26 17:26:08.108 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTimePrint::~CTimePrint>	<125>,Cost time <1.7设备取流耗时>: 593 ms
+
+2026-12-26 17:26:08.109 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<SetSDKLastError>	<169>,设置SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:08.109 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CMessageCallBack::CallBackMessage>	<159>,ThreadPool Work
+
+2026-12-26 17:26:08.109 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<GetSDKLastError>	<175>,获取SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:08.109 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CMessageCallBack::CallBackMessage>	<159>,ThreadPool Work
+
+2026-12-26 17:26:08.110 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CMessageCallBack::CallBackMessage>	<159>,ThreadPool Work
+
+2026-12-26 17:26:08.110 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::SetPlayStartEvent>	<5753>,m_iBusinessType:0 m_bPlayCacheIng:0
+
+2026-12-26 17:26:08.110 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStatisticsMgr::SetComment>	<196>,统计数据中的comment字段, 
+
+2026-12-26 17:26:08.111 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::SetPlayStartEvent>	<5770>,[test] m_PreviewParamLock Lock
+
+2026-12-26 17:26:08.111 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::SetPlayStartEvent>	<5783>,[test] m_PreviewParamLock unLock
+
+2026-12-26 17:26:08.111 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<StreamClnLog>	<138>,StreamClnLoag:##########stream report:###############
+# result: 0
+# proxy result: -1
+# stream_key: 6b9bf68032cc1c2b4a25f244d51e623
+
+# vtm_ip: 152.32.156.219
+# vtm_port: 10554
+# vtm_domain_cost: -1
+# vtm_connect_cost: 107
+# vtm_rsp_cost: 207
+# vtm_ret: 0
+# vtm_timestamp: 1798286167550
+
+# vtdu_ip: 123.58.203.113
+# vtdu_port: 7100
+# vtdu_domain_cost: -1
+# vtdu_connect_cost: 99
+# vtdu_rsp_cost: 202
+# vtdu_ret: 0
+# vtdu_timestamp: 1798286167550
+
+# proxy_ip: 
+# proxy_port: 0
+# proxy_domain_cost: -1
+# proxy_connect_cost: -1
+# proxy_rsp_cost: -1
+# proxy_ret: -1
+# proxy_timestamp: -1
+
+# transfer_type: 0
+# lost_rate: 0
+# rtt: 0
+# jitter: 0
+# bandwidth: 0
+# bitrate: 0
+# framerate: 0
+# delay: 0
+# lag_slight_rate: 0
+# lag_middle_rate: 0
+# lag_serious_rate: 0
+#######################################
+
+2026-12-26 17:26:08.112 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CStreamViaVtdu::GetStatisticInfo>	<813>,NeedProxy:0ProxyRet:-1 ProxyFinRet:0  ProxyCost:-1, ProxyFailedCost:0
+
+2026-12-26 17:26:08.114 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::SetPlayStartEvent>	<5798>,SessionId:0, 取流成功统计上报: {"CltNatType":0,"DevNatType":0,"Err":0,"ErrDesc":"","InternetIp":"","OpId":"96430892-D2D0-4582-A970-5286531C1051","Ret":1,"Strategy":5,"TimeDetail":{"nettype":1750,"o":593,"o_gs":562,"o_p":31,"o_w":0,"time":2359},"Type":8,"VTDU_V17":{"ConnectProxyCost":0,"FinalErr":0,"GetTokenCost":0,"GetTokenErr":0,"P2PStatus":100,"ProxyCost":0,"ProxyDNSCost":0,"ProxyIP":"","ProxyPort":0,"ProxyTime":0,"ReStartCost":0,"ReStartErr":0,"RetryNum":1,"StartCost":562,"StartErr":0,"StreamKey":"6b9bf68032cc1c2b4a25f244d51e623","SwitchType":7,"UseProxy":0,"ViaProxy":0,"ViaVtdu":1,"VtduCost":202,"VtduDNSCost":0,"VtmDNSCost":0,"VtmRedirectCost":207,"VtmRedirectErr":0,"b":560,"c":426,"connectvtdutime":99,"connectvtmtime":107,"d":0,"e":539,"landirect":2,"needProxy":0,"resProxy":0,"reversedirect":0,"signalStartTime":"372417280","t":539,"tStart":372385578,"upnpdirect":2,"vtduIP":"123.58.203.113","vtduPort":7100,"vtmIP":"152.32.156.219","vtmPort":10554},"drtid":"","seq":0}
+
+
+2026-12-26 17:26:08.114 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CMessageCallBack::CallBackMessage>	<159>,ThreadPool Work
+
+2026-12-26 17:26:08.115 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::TaskStartPlay_V17>	<6932>,==========Session: 0, serial:L52242588, GetStream Success, GetStreamType::2 (2-1.7Vtdu 6-1.7Direct 7-1.7P2P 10-Pre_P2P 11-Direct_Reverse -1:Unkown)==========
+
+2026-12-26 17:26:08.115 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<GetSDKLastError>	<175>,获取SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:08.115 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CMessageCallBack::CallBackMessage>	<159>,ThreadPool Work
+
+2026-12-26 17:26:08.116 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CDevInfoMgr::DevSupportDirect>	<199>,L52242588设备存在直连的缓存信息, direct-status:0[-1-Unkown, 0-Unsupport, 1-Lan, 2-Upnp, 3-p2p], iNatType:0[10-LAN_NET,11-UPNP_NET,8-UNKNOW_NET]
+
+2026-12-26 17:26:08.116 [0x00002fdc] INFO  PLUG - [22392] CASCLT INFO 	<DeviceManager::isPreConnOK>	<1587>,isPreConn Can't Find Device, szKey:L52242588-2-1
+
+2026-12-26 17:26:08.116 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::TaskStartPlay_V17>	<7025>,TaskStartPlay_V17 end
+
+2026-12-26 17:26:08.117 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::Task_Do>	<3773>,delete OperTask.m_pObject
+
+2026-12-26 17:26:08.117 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::Task_Do>	<3777>,HPR_SetEvent m_OnceReConFinEvent
+
+2026-12-26 17:26:08.117 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CNetStream::Task_Do>	<3837>,return bRet
+
+2026-12-26 17:26:08.117 [0x00002fdc] INFO  PLUG - [22392] NS   INFO 	<CTask_Do::CommitTask>	<102>,Do Task end,  4488d08
+
+2026-12-26 17:26:08.132 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<CNetStreamMgr::AllocSession>	<500>,AllocSession start
+
+2026-12-26 17:26:08.132 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<CNetStreamMgr::AllocSession>	<506>,i = 1 can use as index
+
+2026-12-26 17:26:08.133 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<StreamSwitch::CleanStreamBuffer>	<63>,m_p2pBuffer.size():0, m_vtduBuffer.size:0 m_p2pSwitchBuffer.size =0
+
+2026-12-26 17:26:08.133 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<CTask_Do::Task_Start>	<40>,Create CommitTask thread success!
+
+2026-12-26 17:26:08.133 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<CNetStreamMgr::AllocSession>	<531>,AllocSession end pIndex = 1
+
+2026-12-26 17:26:08.134 [0x00003cf0] INFO  PLUG - [22392] CASCLT INFO 	<CGlobalInfo::SetP2PV3ConfigInfo>	<151>,Update P2PServer keyinfo, saltIndex:2, saltVer:0, key:[0X3D], LastUpdate:1
+
+2026-12-26 17:26:08.134 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<SetSDKLastError>	<169>,设置SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:08.135 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<CNetStreamMgr::StartPreConnection>	<1343>,预链接打洞开始, iIndex:1 szClientId:da.49k*** szDevInfo:{
+   "Channel" : 2,
+   "MaxChannel" : 8,
+   "P2PKeyVer" : 101,
+   "P2PLinkKey" : "387a70b8d76a618faece904047ca4dccc92f644ff18669536b360602f94f6d73",
+   "P2PSwitch" : 1,
+   "P2PVer" : 3,
+   "Serial" : "L52242588",
+   "StreamType" : 2,
+   "SupportNat34" : 0,
+   "devNATType" : 3
+}
+ sServerInfo:{
+   "casIP" : "3.7.168.199",
+   "casPort" : 6500,
+   "stunIP" : "165.154.102.251",
+   "stunPort" : 6002,
+   "userid" : "d505d14d31d6411ba96cda9390000348",
+   "vtmIP" : "yducvtm.ezvizlife.com",
+   "vtmPort" : 10554
+}
+
+
+2026-12-26 17:26:08.136 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<ParserJsonDeviceInfo>	<327>,[test] iRecprdType = [0]
+
+2026-12-26 17:26:08.136 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<ParserJsonDeviceInfo>	<338>,[test] iFinterval = [0]
+
+2026-12-26 17:26:08.136 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<ParserJsonDeviceInfo>	<345>,devInfo->iSupportSeek2Playback = 0
+
+2026-12-26 17:26:08.136 [0x00003cf0] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [yducvtm.ezvizlife.com]
+
+2026-12-26 17:26:08.139 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:152.32.156.219
+
+2026-12-26 17:26:08.139 [0x00003cf0] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [3.7.168.199]
+
+2026-12-26 17:26:08.139 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:3.7.168.199
+
+2026-12-26 17:26:08.139 [0x00003cf0] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [165.154.102.251]
+
+2026-12-26 17:26:08.139 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:165.154.102.251
+
+2026-12-26 17:26:08.140 [0x00003cf0] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [43.204.8.216]
+
+2026-12-26 17:26:08.140 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:43.204.8.216
+
+2026-12-26 17:26:08.140 [0x00003cf0] INFO  PLUG - [22392] NS   ERROR	<ParserJsonP2PServerInfo>	<948>,P2P ServerInfo ip:43.204.8.216
+
+2026-12-26 17:26:08.140 [0x00003c58] INFO  PLUG - [22392] NS   INFO 	<CTask_Do::CommitTask>	<95>,begin run task, 5d65548
+
+2026-12-26 17:26:08.140 [0x00003cf0] INFO  PLUG - [22392] NS   ERROR	<ParserJsonP2PServerInfo>	<959>,P2P ServerInfo port:6000
+
+2026-12-26 17:26:08.140 [0x00003cf0] INFO  PLUG - [22392] NS   ERROR	<GetIpAddress>	<981>,szIpOrDomain = [13.203.9.68]
+
+2026-12-26 17:26:08.140 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<GetIpAddress>	<1023>,szIpString:13.203.9.68
+
+2026-12-26 17:26:08.141 [0x00003cf0] INFO  PLUG - [22392] NS   ERROR	<ParserJsonP2PServerInfo>	<948>,P2P ServerInfo ip:13.203.9.68
+
+2026-12-26 17:26:08.141 [0x00003cf0] INFO  PLUG - [22392] NS   ERROR	<ParserJsonP2PServerInfo>	<959>,P2P ServerInfo port:6000
+
+2026-12-26 17:26:08.141 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<CNetStream::StartPreConnection>	<6311>,设备支持新P2P， 测试新P2P打洞, Session:1, serial:L52242588
+
+2026-12-26 17:26:08.141 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<CNetStream::DoPreconnectionWithRetry>	<10013>,Call DoPreconnectionWithRetry SessionId:1
+
+2026-12-26 17:26:08.141 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<CNetStream::SetupPreConnectionReconnectThread>	<6561>,Begin CreatePreConnectionReconnectThread SessionID:1
+
+2026-12-26 17:26:08.142 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<CNetStream::SetupPreConnectionReconnectThread>	<6567>,SetupPreConnectionReconnectThread start to wait m_hWaitP2PRes
+
+2026-12-26 17:26:08.153 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<DeviceManager::isPreConnOK>	<1587>,isPreConn Can't Find Device, szKey:L52242588-2-1
+
+2026-12-26 17:26:08.153 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<PreConnectionReconnectThread>	<332>,Session: 1, ==========NetStream开始预链接打洞==============
+
+2026-12-26 17:26:08.154 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<PreConnectionReconnectThread>	<341>,Session: 1, Quit:0, StopP2PReconnect:0, PrePunching:0, count:1, 尝试建立预链接
+
+2026-12-26 17:26:08.154 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<SetSDKLastError>	<169>,设置SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:08.154 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<CNetStream::SyncStartPreConnection>	<7043>,Session: 1, 设备序列号:L52242588, 开始预链接打洞
+
+2026-12-26 17:26:08.155 [0x0000639c] INFO  PLUG - [22392] NS   ERROR	<CStreamTrans::CloseWithPreConnection>	<1326>,m_iPrePlaySession <0 or Pre-Connection have not used, m_iPrePlaySession = -1
+
+2026-12-26 17:26:08.155 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::BuildStreamV17Param>	<2201>,[test] stStreamInfoV17.iRecordType = [0]
+
+2026-12-26 17:26:08.155 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::BuildStreamV17Param>	<2202>,[test] stStreamInfoV17.iFinterval = [0]
+
+2026-12-26 17:26:08.155 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::BuildStreamV17Param>	<2206>,[test2],strStreamToken = []
+
+2026-12-26 17:26:08.155 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<CStreamPreP2P::CreateSession>	<86>,CStreamPreP2P::CreateSession =0
+
+2026-12-26 17:26:08.155 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<CStreamTrans::SetupPreConnection>	<1107>,GetProtocolRtspInstance session:0 streamType:-1
+
+2026-12-26 17:26:08.155 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<CStreamPreP2P::SetupPreConnection>	<494>,P2P-Server Group:43.204.8.216:6000;13.203.9.68:6000
+
+2026-12-26 17:26:08.156 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CASClient_SetupPreConnection>	<4343>,StartPunch,Dev:[L52242588-2],P2PVer:3,SessionID:0,StreamType:2,SupportNAT34:0,DevType:1,PreConnType:0,MobileNetType:1
+
+2026-12-26 17:26:08.156 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<DeviceManager::RegisterDevice>	<1478>,DeviceManager RegisterDevice: L52242588, Channel: 2, bPreconn: 1, flag: 1
+
+2026-12-26 17:26:08.156 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<Device::SetPreConnStatus>	<913>,SetPreConnStatus Serial:L52242588, KeyChannel:2, Session:0, OldStatus:0, NewStatus:0
+
+2026-12-26 17:26:08.156 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<Device::SetPreConnStatus>	<913>,SetPreConnStatus Serial:L52242588, KeyChannel:2, Session:0, OldStatus:0, NewStatus:1
+
+2026-12-26 17:26:08.167 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<IsIPAvailable>	<71>,IsIPAvailable:1, IP:192.168.56.1
+
+2026-12-26 17:26:08.168 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<QueryLocalIp>	<105>,==============Get local Ip succeeded:192.168.56.1==============
+
+2026-12-26 17:26:08.168 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CTransferClient::InitP2PClient>	<2889>,InitP2PClient, Dev:[L52242588-2],GuessType:1,PreConnToDevice:1,CltIP:[192.168.56.1-10258]
+
+2026-12-26 17:26:08.168 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CCasP2PClient::InitStreamParams>	<1138>,Create P2P ID, DevSerial:L52242588, Flag:TDUyMjQyNTg4, encodelen:13, NewPID:TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.169 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CCasP2PClient::InitSocket>	<1215>,p2p socket created, socket:1836, sessionID:0, ClientPort:10258, setBuffret:0, bufsize:524288
+
+2026-12-26 17:26:08.169 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::StartPunch>	<123>,Step1:punch p2pv3,DevInfo:[L52242588-2],CltLocalIP:[192.168.56.1:10258],GuessType:1,Session:0,timeout:10 -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.169 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CCasP2PClient::StartRecvThread>	<2406>,StartRecvThread begin... - TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.170 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::BuildAndSendP2PSetupRequest>	<759>,P2PV3-Setup, NatType:0, LocalIP:[192.168.56.1:10258], AppIP:, PortGuessType:1, punchtimeout:10 -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.171 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::SendP2PServerGroup>	<2737>,send udp(iSocket:1836) to p2p server[43.204.8.216:6000] -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.171 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::SendP2PServerGroup>	<2737>,send udp(iSocket:1836) to p2p server[13.203.9.68:6000] -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.174 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<p2p_stream_recv_routine>	<246>,stream_recv_routine start...-TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.177 [0x00002a20] INFO  PLUG - [22392] CASCLT INFO 	<p2p_send_confirm_package>	<488>,stream_send_confirm_package start. -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.259 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<CV3Protocol::ParseMessage>	<232>,p2pv3 ParseMessage, cmd:0XB03, rspseq:0, mask:0X92, bufLen:92, headerLen:12, bodyLen:80, is2BLen:1, encrypt:1, expand:0, fromdev:0, saltVer:0, saltIndex:2
+
+2026-12-26 17:26:08.260 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::HandleUdpData>	<1999>,HandleUdpData recv fastest p2pserver end, PeerIP:43.204.8.216 -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.260 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::HandleUdpData>	<2013>,Recv P2P Server Setup response, DevNatType:3, DevNatInfo:[122.164.13.212:53482], DevUPNP:[:0], DevInnerInfo:[192.168.1.15:53482], addr[43.204.8.216:6000], req_sock:1836, rsp_sock:1836, -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.261 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::SendP2PSetupRequest>	<993>,P2P_V3 收到Server P2PSetup响应, Seq:0, -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.261 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<CV3Protocol::ParseMessage>	<232>,p2pv3 ParseMessage, cmd:0XB03, rspseq:0, mask:0X92, bufLen:92, headerLen:12, bodyLen:80, is2BLen:1, encrypt:1, expand:0, fromdev:0, saltVer:0, saltIndex:2
+
+2026-12-26 17:26:08.261 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<msg_cbf_v17>	<160>,msg_cbf_v17 sessionid:0 opt:10, iErrId:0
+
+2026-12-26 17:26:08.261 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::HandleUdpData>	<2013>,Recv P2P Server Setup response, DevNatType:3, DevNatInfo:[122.164.13.212:53482], DevUPNP:[:0], DevInnerInfo:[192.168.1.15:53482], addr[13.203.9.68:6000], req_sock:1836, rsp_sock:1836, -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.261 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<msg_cbf_v17>	<180>,V17 STREAM_STATISTICS step:0 res:1 ms:90
+
+2026-12-26 17:26:08.262 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::StartPunch>	<144>,Step2:Setup success,cnt:0,dnt:3,DevNatIP:[122.164.13.212:53482],DevUPNPIP:[:0],DevInner:[192.168.1.15:53482],cost:91 -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.262 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CCasP2PClient::HandleNETLost>	<2747>,HandleNETLost, cnt:0,dnt:3,nettype:1,ContinuePunch:1,ForceStop:0,OpenNetLost:0 -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.320 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<CV3Protocol::ParseMessage>	<232>,p2pv3 ParseMessage, cmd:0XC06, rspseq:0, mask:0X92, bufLen:92, headerLen:12, bodyLen:80, is2BLen:1, encrypt:1, expand:0, fromdev:0, saltVer:0, saltIndex:2
+
+2026-12-26 17:26:08.321 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::HandleUdpData>	<2092>,NOTIFYSETUP recv,rsp-timeout:16, 13.203.9.68:6000 -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.321 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<CV3Protocol::ParseMessage>	<232>,p2pv3 ParseMessage, cmd:0XC06, rspseq:0, mask:0X92, bufLen:92, headerLen:12, bodyLen:80, is2BLen:1, encrypt:1, expand:0, fromdev:0, saltVer:0, saltIndex:2
+
+2026-12-26 17:26:08.321 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::HandleUdpData>	<2092>,NOTIFYSETUP recv,rsp-timeout:16, 43.204.8.216:6000 -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.518 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::HandleUdpData>	<2078>,Recv Device Punch Response Package, addr[122.164.13.212:53482], req_sock:1836, rsp_sock:1836, -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.519 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<CCasP2PClient::HandlePunchRspPackage>	<1804>,update dev pu address with punch packet response: 122.164.13.212 : 53482
+
+2026-12-26 17:26:08.519 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<CCasP2PClient::HandlePunchRspPackage>	<1809>,Confirm hole punching success address: 122.164.13.212:53482 -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.519 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<p2p_stream_recv_routine>	<313>,Hole punching success, using UDT to get preview video data, and quit thread. Using UDT thread to receive data -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.519 [0x00004340] INFO  PLUG - [22392] CASCLT INFO 	<p2p_stream_recv_routine>	<317>,Turn on link status checking thread  -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.523 [0x00002558] INFO  PLUG - [22392] CASCLT INFO 	<p2p_connection_status_check_routine>	<48>,connection_status_check_routine start. -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.568 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CCasP2PClient::OptimizeConnectionTracking>	<1522>,punch succeed. OptimizeConnectionTracking stop. -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.569 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::CTPunchOnNatOther>	<1512>,CTPunchOnNatOther begin... - TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.569 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<msg_cbf_v17>	<160>,msg_cbf_v17 sessionid:0 opt:10, iErrId:0
+
+2026-12-26 17:26:08.569 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<msg_cbf_v17>	<180>,V17 STREAM_STATISTICS step:3 res:1 ms:308
+
+2026-12-26 17:26:08.570 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::StartPunch>	<200>,Step3:Punch success,DevPuInfo:[122.164.13.212:53482],PunchType:3 cost:400 -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.570 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CCasP2PClient::StartHeartThread>	<2438>,StarHeartBeat begin... - TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.576 [0x00003320] INFO  PLUG - [22392] CASCLT INFO 	<p2p_keeplive_routine>	<561>,keeplive_routine thread start... -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.578 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CCasP2PClient::CreateUDTSocket>	<2134>,[UDT Step:] udt socket create -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.578 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CCasP2PClient::CreateUDTSocket>	<2151>,Create UDT server socket of L52242588 with MTU 1500
+
+2026-12-26 17:26:08.586 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CCasP2PClient::CreateUDTSocket>	<2172>,hik: create udt, udp socket is 1836, -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.593 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CCasP2PClient::CreateUDTSocket>	<2182>,[UDT Step:] udt ready on m_socket port -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.599 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CCasP2PClient::CreateUDTSocket>	<2194>,[UDT Step:] begin to listen -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.600 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CP2PV3Client::StartPunch>	<217>,Step4:CreateUDT Success, cmdsocket:15712735, cost:430 -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.600 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<CTransferClient::SetupPreConnectionEx>	<2130>,打洞成功, dev:[L52242588-2], mode:3
+
+2026-12-26 17:26:08.600 [0x0000639c] INFO  PLUG - [22392] CASCLT INFO 	<Device::SetPreConnStatus>	<913>,SetPreConnStatus Serial:L52242588, KeyChannel:2, Session:0, OldStatus:1, NewStatus:2
+
+2026-12-26 17:26:08.600 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<SetSDKLastError>	<169>,设置SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:08.600 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<SetSDKLastError>	<169>,设置SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:08.601 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<CNetStream::SyncStartPreConnection>	<7072>,Session: 1, ========L52242588-2. 预链接建立成功=========
+
+2026-12-26 17:26:08.601 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<PreConnectionReconnectThread>	<376>,Session: 1, ==========NetStream预链接链接成功==============
+
+2026-12-26 17:26:08.602 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<GetSDKLastError>	<175>,获取SDK的错误码:0, SDK句柄:23
+
+2026-12-26 17:26:08.602 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<CNetStream::CollectAllPreConnInfo>	<10003>,pre-connect punch data report,get SDK last error:0, Pre-Connect ID:TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.602 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<CPreConnStat::GetStatJson>	<96>,预链接打洞数据上报组json时的r字段值:0, 预链接ID:TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.602 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<PreConnectionReconnectThread>	<427>,Session: 1, 预链接上报: {"casIP":"43.204.8.216","casPort":6000,"clientType":9,"cnt":0,"desc":"","devSerial":"L52242588","deviceIP":"122.164.13.212","devicePort":53482,"devinnerIP":"192.168.1.15","devinnerPort":53482,"dnt":3,"punchType":3,"r":0,"r1":0,"r3":0,"retryCount":0,"stunIP":"","stunPort":0,"t1":90,"t3":308,"tid":"TDUyMjQyNTg422026122617260860733","upnpIP":"","upnpPort":0,"ver":3}
+
+
+2026-12-26 17:26:08.603 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<CMessageCallBack::CallBackMessage>	<159>,ThreadPool Work
+
+2026-12-26 17:26:08.604 [0x000060c8] INFO  PLUG - [22392] CASCLT INFO 	<p2p_stream_recv_udt_routine>	<819>,stream_recv_udt_routine thread start -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.695 [0x000060c8] INFO  PLUG - [22392] CASCLT INFO 	<p2p_stream_recv_udt_routine>	<829>,[UDT Step]: accept a new udt socket, id:15712734, -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.702 [0x0000264c] INFO  PLUG - [22392] CASCLT INFO 	<p2p_stream_udt_single_service>	<715>,stream_udt_single_service start -TDUyMjQyNTg422026122617260860733
+
+2026-12-26 17:26:08.839 [0x00001038] ERROR PLUG - [22392] CASCLT ERROR	<CMbedtlsClient::TCPConnect>	<426>,connect server or dev failed. ip:122.164.13.212 port:9010 errid:10060
+
+2026-12-26 17:26:08.839 [0x00001038] INFO  PLUG - [22392] CASCLT INFO 	<SendDataToDev>	<472>,TCPSendSSLMsg failed,iRet:-1
+
+2026-12-26 17:26:08.840 [0x00001038] ERROR PLUG - [22392] CASCLT ERROR	<CASClient_QueryBasicInfo>	<1938>,SendDataToDev failed. [QueryBasicInfoReq] devIP:122.164.13.212, devPort:9010, operationcode:ABCDEF***, key:E15A48***, serial:L52242588
+
+2026-12-26 17:26:08.840 [0x00001038] INFO  PLUG - [22392] NS   ERROR	<CCASClientUnitMgr::QueryBasicInfo>	<1020>,In function CCASClientUnitMgr::QueryBasicInfo, iErrorNo = 10201, iSubError = 4, iSslError = 0, iSysError = 10060
+
+2026-12-26 17:26:08.840 [0x00001038] INFO  PLUG - [22392] NS   ERROR	<JudgeDevDirect>	<1058>,get device info error
+
+2026-12-26 17:26:08.840 [0x00001038] INFO  PLUG - [22392] NS   INFO 	<CTimePrint::~CTimePrint>	<125>,Cost time <Direct connect status check cost>: 813 ms
+
+2026-12-26 17:26:08.840 [0x00001038] INFO  PLUG - [22392] NS   INFO 	<CDevInfoMgr::CheckDevNetType>	<403>,Check device UPNP connect status, serial:L52242588, NatIP:122.164.13.212, NatPort:9010, OperationCode:AB***, Key:E1***, UpnpCheckTimeout:800, bUPNP:0
+
+2026-12-26 17:26:08.840 [0x00001038] INFO  PLUG - [22392] NS   INFO 	<CTimePrint::~CTimePrint>	<125>,Cost time <check device network status cost>: 1313 ms
+
+2026-12-26 17:26:10.808 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::StartGetLocalInfo>	<426>,CS Client Local_IP:0.0.0.0_0.0.0.0
+
+2026-12-26 17:26:10.809 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::StartGetLocalInfo>	<432>,CS Client NetType:3
+
+2026-12-26 17:26:10.810 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::StartGetLocalInfo>	<437>,start to report nat type: 3, ret: 0
+
+2026-12-26 17:26:10.810 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CMessageCallBack::CallBackMessage>	<159>,ThreadPool Work
+
+2026-12-26 17:26:10.810 [0x00003c7c] INFO  PLUG - [22392] CASCLT INFO 	<CGlobalInfo::SetClientNatType>	<88>,SetCltNatType OldNatType:0, NewNatType:3
+
+2026-12-26 17:26:10.810 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::StartGetLocalInfo>	<459>,CS Client Internet_IP: 49.207.184.81
+
+2026-12-26 17:26:10.810 [0x00003c7c] INFO  PLUG - [22392] NS   INFO 	<CStunInfoMgr::Task_StartGetLocalInfo>	<369>,End query CS Client Internet Info
+
+2026-12-26 17:26:11.621 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<CNetStream::SetupPreConnectionReconnectThread>	<6569>,SetupPreConnectionReconnectThread finished waiting m_hWaitP2PRes
+
+2026-12-26 17:26:11.622 [0x0000639c] INFO  PLUG - [22392] NS   INFO 	<PreConnectionReconnectThread>	<456>,Session: 1, PreConnectionReconnectThread End
+
+2026-12-26 17:26:11.622 [0x00003cf0] INFO  PLUG - [22392] NS   INFO 	<CNetStream::DoPreconnectionWithRetry>	<10034>,DoPreconnectionWithRetry return result:0
+
+2026-12-26 17:26:11.623 [0x00003798] INFO  PLUG - [22392] NS   INFO 	<CTask_Do::CommitTask>	<100>,Do Task,  402d188
+
+2026-12-26 17:26:11.625 [0x00003798] INFO  PLUG - [22392] NS   INFO 	<CNetStreamMgr::StartDeviceSwitch>	<1533>,是否针对设备打洞:1, L52242588, 2
+
+2026-12-26 17:26:11.625 [0x00003798] INFO  PLUG - [22392] NS   ERROR	<CNetStreamMgr::StartDeviceSwitch>	<1537>,[test] m_StreamLock lock
+
+2026-12-26 17:26:11.626 [0x00003798] INFO  PLUG - [22392] NS   ERROR	<CNetStreamMgr::StartDeviceSwitch>	<1556>,[test] m_StreamLock unlock
+
+2026-12-26 17:26:11.626 [0x00003798] INFO  PLUG - [22392] NS   INFO 	<CNetStream::CreateSwitchTask>	<10297>,[test] m_PreviewParamLock Lock
+
+2026-12-26 17:26:11.626 [0x00003798] INFO  PLUG - [22392] NS   INFO 	<CNetStream::CreateSwitchTask>	<10314>,[test] m_PreviewParamLock unLock
+
+2026-12-26 17:26:11.627 [0x00003798] INFO  PLUG - [22392] NS   INFO 	<CTask_Do::CommitTask>	<102>,Do Task end,  402d188
+

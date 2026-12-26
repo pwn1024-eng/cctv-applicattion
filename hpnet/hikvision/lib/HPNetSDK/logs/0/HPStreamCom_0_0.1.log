@@ -1572,3 +1572,22 @@
 2026-12-26T17:25:52.035+05:30   INFO HPCom [0x00006898] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
 2026-12-26T17:25:52.036+05:30   INFO HPCom [0x00002720] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{35D801EE-F163-4662-951E-62D51A821E2D}],iMsgType[91],iErrorCode[0]
 2026-12-26T17:25:52.036+05:30   INFO HPCom [0x00002720] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{35D801EE-F163-4662-951E-62D51A821E2D}],iMsgType[116],iErrorCode[0]
+2026-12-26T17:26:04.350+05:30   DEBUG HPCom [0x00005c08] [HPStreamCom::CGlobalMgr::init(129)] cmd line AuthAddr=https://open.ezvizlife.com;Platform=https://iindiaopen.ezvizlife.com;CmdPort=24444;DataPort=24445;LogID=0;hprocesCmdLine:;pid=0;guid={AB7C488B-BFB1-4646-A68B-A278813D0329}
+2026-12-26T17:26:04.366+05:30   INFO HPCom [0x00005c08] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1052
+2026-12-26T17:26:04.429+05:30   INFO HPCom [0x00002be8] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0xfe2010] socket=1052
+2026-12-26T17:26:04.430+05:30   ERROR HPCom [0x00002be8] [HPStreamCom::CTaskMgr::cmdCallBack(169)] Parse main process cmd failed! data = {"method":"registerRet,", ''code":"ok"} 
+2026-12-26T17:26:04.435+05:30   ERROR HPCom [0x00002be8] [HPStreamCom::CTaskMgr::cmdCallBack(173)] Parse main process cmd success! data = {"accessToken":"da.49khhwstc2gml4pnazx6v98z75lz0ojs-6bhyb3atzx-0e3z96l-254pzvrcf","appKey":"431dca6939ff4d18bf88a33bc8d0404d","method":"cmd","params":{"data":{"channel":2,"serial":"L52242588","streamtype":1,"transform":1},"subCmd":"startPreview"},"pid":22392,"uuid":"PREVIEW_1"}
+ 
+2026-12-26T17:26:04.435+05:30   INFO HPCom [0x00002be8] [HPStreamCom::CTaskMgr::cmdCallBack(187)] Post task!task_count[0]
+2026-12-26T17:26:04.812+05:30   DEBUG HPCom [0x00006ba4] [HPStreamCom::CGlobalMgr::setLogLevel(301)] setLogLevel succeed.[-1]
+2026-12-26T17:26:04.855+05:30   INFO HPCom [0x00006ba4] [HPStreamCom::CTCPClient::connect(86)] Create Socket success, sock:1396
+2026-12-26T17:26:04.855+05:30   INFO HPCom [0x00006ba4] [HPStreamCom::CSessionBase::start(42)] CSessionBase::session[0x1044fc8] start, m_dataClient addr[0x1044fe0]
+2026-12-26T17:26:04.856+05:30   DEBUG HPCom [0x00006ba4] [HPStreamCom::CPreviewSession::startRealPlay(315)] start preview, session[0x1044fc8], Handle[1], serialNo[L52242588], channel[2], transform[1], streamType[1]
+2026-12-26T17:26:04.898+05:30   INFO HPCom [0x00003d0c] [HPStreamCom::CTCPClient::recvDataThread(147)] begin recvDataThread pThis[0x1044fe0] socket=1396
+2026-12-26T17:26:07.974+05:30   DEBUG HPCom [0x00002fdc] [HPStreamCom::CSystemTransform::creatSTTask(41)] media_fourcc = 0x484b4d49, media_version = 0x101, system_format = 0x101, video_format = 0x4, audio_format = 0x100, audio_channels = 0x2001, audio_samplesrate = 0
+2026-12-26T17:26:07.975+05:30   ERROR HPCom [0x00002fdc] [HPStreamCom::CPreviewSession::previewDataCallBack(246)] creatSTTask success, Handle[1]
+2026-12-26T17:26:08.112+05:30   INFO HPCom [0x000051f8] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{DA91B0D0-A028-46a1-A863-79D227300E45}],iMsgType[3],iErrorCode[0]
+2026-12-26T17:26:08.112+05:30   DEBUG HPCom [0x00006ba4] [HPStreamCom::CPreviewSession::startRealPlay(426)] start preview success, Handle[1], serialNo[L52242588], channel[2], session[{DA91B0D0-A028-46a1-A863-79D227300E45}]
+2026-12-26T17:26:08.112+05:30   INFO HPCom [0x00006ba4] [HPStreamCom::CPreviewMgr::startRealPlay(35)] preview count is [1]
+2026-12-26T17:26:08.116+05:30   INFO HPCom [0x000051f8] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{DA91B0D0-A028-46a1-A863-79D227300E45}],iMsgType[91],iErrorCode[0]
+2026-12-26T17:26:08.117+05:30   INFO HPCom [0x000051f8] [HPStreamCom::CPreviewSession::previewMessageHandler(190)] Handle[1], serialNo[L52242588], channel[2],szSessionId[{DA91B0D0-A028-46a1-A863-79D227300E45}],iMsgType[116],iErrorCode[0]
