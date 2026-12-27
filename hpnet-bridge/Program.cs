@@ -47,27 +47,41 @@ app.MapPost("/stream", async (HttpContext context, StreamRequest input) =>
     if (!string.IsNullOrWhiteSpace(ffmpegPath)) args.AddRange(["--ffmpeg", ffmpegPath]);
     args.AddRange(["--out", output]);
     if (input.Transcode) args.Add("--transcode");
-    var process = StartWorker(args, redirectOutput: true, input.SafeKey);
-    var stdoutTask = process.StandardOutput.ReadToEndAsync();
-    var stderrTask = process.StandardError.ReadToEndAsync();
-    using var registration = context.RequestAborted.Register(() => Kill(process));
-    try
+    const int maxNoVideoRetries = 3;
+    for (var attempt = 1; attempt <= maxNoVideoRetries; attempt++)
     {
-        await process.WaitForExitAsync(context.RequestAborted);
-        var workerError = await stderrTask;
-        _ = await stdoutTask;
-        if (process.ExitCode == 0) return (IResult)Results.Ok(new { ok = true });
-        var safeError = Regex.Replace(workerError.Trim(), @"rtsp://\S+", "rtsp://<redacted>");
-        app.Logger.LogError("HPNet stream worker exited with code {ExitCode}: {WorkerError}", process.ExitCode,
-            string.IsNullOrWhiteSpace(safeError) ? "no stderr output" : safeError);
-        return (IResult)Results.Problem($"HPNet worker exited with code {process.ExitCode}; see Windows bridge console.", statusCode: 502);
+        using var process = StartWorker(args, redirectOutput: true, input.SafeKey);
+        var stdoutTask = process.StandardOutput.ReadToEndAsync();
+        var stderrTask = process.StandardError.ReadToEndAsync();
+        using var registration = context.RequestAborted.Register(() => Kill(process));
+        try
+        {
+            await process.WaitForExitAsync(context.RequestAborted);
+            var workerError = await stderrTask;
+            _ = await stdoutTask;
+            if (process.ExitCode == 0) return (IResult)Results.Ok(new { ok = true });
+
+            var safeError = Regex.Replace(workerError.Trim(), @"rtsp://\S+", "rtsp://<redacted>");
+            var noVideo = safeError.Contains("no video from the device", StringComparison.OrdinalIgnoreCase);
+            if (noVideo && attempt < maxNoVideoRetries)
+            {
+                app.Logger.LogWarning("HPNet worker received no video; restarting stream attempt {Attempt}/{MaxAttempts}.",
+                    attempt, maxNoVideoRetries);
+                await Task.Delay(TimeSpan.FromSeconds(2), context.RequestAborted);
+                continue;
+            }
+
+            app.Logger.LogError("HPNet stream worker exited with code {ExitCode}: {WorkerError}", process.ExitCode,
+                string.IsNullOrWhiteSpace(safeError) ? "no stderr output" : safeError);
+            return (IResult)Results.Problem($"HPNet worker exited with code {process.ExitCode}; see Windows bridge console.", statusCode: 502);
+        }
+        catch (OperationCanceledException)
+        {
+            Kill(process);
+            return (IResult)Results.StatusCode(499);
+        }
     }
-    catch (OperationCanceledException)
-    {
-        Kill(process);
-        return (IResult)Results.StatusCode(499);
-    }
-    finally { process.Dispose(); }
+    return (IResult)Results.Problem("HPNet worker could not start a video stream.", statusCode: 502);
 });
 
 app.Run("http://0.0.0.0:8765");
