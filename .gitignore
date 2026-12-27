@@ -21,5 +21,6 @@ recordings/
 recordings-store/
 
 # Hikvision SDK runtime logs
-hpnet/hikvision/lib/HPNetSDK/hlog2.intlog
+hpnet/hikvision/lib/HPNetSDK/HPStreamCom/hlog2.intlog
 hpnet/hikvision/lib/HPNetSDK/logs/
+hpnet/hikvision/lib/HPNetSDK/HPStreamCom/logs/
