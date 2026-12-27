@@ -260,7 +260,9 @@ static class Program
             ? "-c:v libx264 -preset veryfast -tune zerolatency -profile:v baseline -pix_fmt yuv420p -g 30"
             : "-c:v copy";
 
-        var queue = new BlockingCollection<byte[]>(4000);
+        // The SDK callback can deliver several small MPEG chunks per frame. Keep enough
+        // headroom for short FFmpeg/RTSP stalls without declaring the stream dead.
+        var queue = new BlockingCollection<byte[]>(12000);
         long lastData = Environment.TickCount64;
         bool overflow = false;
         // FFmpeg guesses the audio codec (wrongly) when it meets audio before the stream map, so nothing is
@@ -327,7 +329,10 @@ static class Program
             try
             {
                 var stdin = ffmpeg.StandardInput.BaseStream;
-                foreach (var chunk in queue.GetConsumingEnumerable()) { stdin.Write(chunk, 0, chunk.Length); stdin.Flush(); }
+                // BaseStream is already buffered by the pipe. Flushing every SDK chunk
+                // turns a burst of small chunks into a synchronous pipe write and makes
+                // the callback queue overflow even when FFmpeg can keep up overall.
+                foreach (var chunk in queue.GetConsumingEnumerable()) stdin.Write(chunk, 0, chunk.Length);
             }
             catch (IOException) { }   // FFmpeg closed its input: the main loop sees it exit
         }) { IsBackground = true };

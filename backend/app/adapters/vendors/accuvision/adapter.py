@@ -316,7 +316,13 @@ class AccuvisionAdapter(DeviceAdapter):
                     channels.append(Channel(ch, f"Channel {ch}", streams, online=True))
         async with self._client(secret) as client:
             for channel in channels:
-                name = await self._channel_name(client, target, api_port, channel.channel_no)
+                # Channel names are optional metadata. A recorder may reject or time out
+                # on one OSD request even though its private-protocol streams are valid;
+                # never let that remove every discovered channel from the report.
+                try:
+                    name = await self._channel_name(client, target, api_port, channel.channel_no)
+                except Exception:
+                    name = None
                 if name:
                     channel.name = name
         return channels

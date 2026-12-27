@@ -19,3 +19,7 @@ dist/
 tools/
 recordings/
 recordings-store/
+
+# Hikvision SDK runtime logs
+hpnet/hikvision/lib/HPNetSDK/hlog2.intlog
+hpnet/hikvision/lib/HPNetSDK/logs/
