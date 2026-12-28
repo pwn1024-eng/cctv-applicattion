@@ -1,0 +1,38 @@
+# Run only on the Windows server, in Windows-container mode.
+services:
+  hpnet-bridge:
+    image: cctv-hpnet-bridge:local
+    platform: windows/amd64
+    build:
+      context: .
+      dockerfile: hpnet-bridge/Dockerfile.windows
+    environment:
+      HPNET_WORKER_PATH: 'C:\app\worker\hpnet-worker.exe'
+      HPNET_SDK_DIR: 'C:\app\sdk'
+      HPNET_AK_FILE: 'C:\run\secrets\ak.txt'
+      HPNET_SK_FILE: 'C:\run\secrets\sk.txt'
+      HPNET_DOMAIN: ${HPNET_DOMAIN:?Set HPNET_DOMAIN}
+      HPNET_BRIDGE_TOKEN: ${HPNET_BRIDGE_TOKEN:?Set HPNET_BRIDGE_TOKEN}
+      HPNET_PUBLISH_TOKEN: ${HPNET_PUBLISH_TOKEN:?Set HPNET_PUBLISH_TOKEN}
+      HPNET_PUBLISH_HOST: ${HPNET_PUBLISH_HOST:?Set Ubuntu server Tailscale IP}
+      HPNET_PUBLISH_PORT: ${HPNET_PUBLISH_PORT:-18554}
+      HPNET_FFMPEG_PATH: 'C:\tools\ffmpeg.exe'
+    ports:
+      - target: 8765
+        published: "8765"
+        host_ip: ${HPNET_BIND_IP:?Set Windows server Tailscale IP}
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: ${HPNET_AK_HOST_FILE:?Set path to the host AK file}
+        target: C:/run/secrets/ak.txt
+        read_only: true
+      - type: bind
+        source: ${HPNET_SK_HOST_FILE:?Set path to the host SK file}
+        target: C:/run/secrets/sk.txt
+        read_only: true
+      - type: bind
+        source: ${HPNET_FFMPEG_HOST_FILE:?Set path to host ffmpeg.exe}
+        target: C:/tools/ffmpeg.exe
+        read_only: true
+    restart: unless-stopped

@@ -1,0 +1,26 @@
+# Windows-only HPNet bridge and worker image.
+# Build with the repository root as the Docker context.
+FROM mcr.microsoft.com/dotnet/sdk:10.0-windowsservercore-ltsc2022 AS build
+SHELL ["powershell", "-Command", "$ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue';"]
+WORKDIR C:/src
+
+COPY hpnet-bridge/hpnet-bridge.csproj hpnet-bridge/NuGet.Config ./hpnet-bridge/
+COPY hpnet/hpnet-worker.csproj hpnet/NuGet.Config ./hpnet/
+RUN dotnet restore hpnet-bridge/hpnet-bridge.csproj
+RUN dotnet restore hpnet/hpnet-worker.csproj -r win-x64
+
+COPY hpnet-bridge/ ./hpnet-bridge/
+COPY hpnet/Program.cs ./hpnet/
+RUN dotnet publish hpnet-bridge/hpnet-bridge.csproj -c Release -r win-x64 --self-contained false --no-restore -o C:/out/bridge
+RUN dotnet publish hpnet/hpnet-worker.csproj -c Release -r win-x64 --self-contained false --no-restore -o C:/out/worker
+
+FROM mcr.microsoft.com/dotnet/aspnet:10.0-windowsservercore-ltsc2022
+WORKDIR C:/app
+RUN powershell -NoProfile -Command "New-Item -ItemType Directory -Force C:/tools,C:/run/secrets | Out-Null"
+COPY --from=build C:/out/bridge/ C:/app/bridge/
+COPY --from=build C:/out/worker/ C:/app/worker/
+COPY hpnet/hikvision/lib/HPNetSDK/ C:/app/sdk/
+
+ENV ASPNETCORE_URLS=http://0.0.0.0:8765
+EXPOSE 8765/tcp
+ENTRYPOINT ["dotnet", "C:\\app\\bridge\\hpnet-bridge.dll"]

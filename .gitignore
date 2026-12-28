@@ -3,6 +3,7 @@ backend/.env
 frontend/.env
 secrets/
 hpnet-bridge/.env
+hpnet-bridge/.env.docker
 hpnet-bridge/bin/
 hpnet-bridge/obj/
 hpnet/bin/

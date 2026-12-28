@@ -2,6 +2,11 @@
 .env
 secrets/
 backend/.env
+hpnet-bridge/.env*
+hpnet-bridge/bin/
+hpnet-bridge/obj/
+hpnet/bin/
+hpnet/obj/
 backend/.venv/
 backend/**/__pycache__/
 backend/**/*.pyc
@@ -21,3 +26,5 @@ tools/
 recordings/
 recordings-store/
 hpnet/hikvision/_scratch_pdf/
+hpnet/hikvision/lib/HPNetSDK/logs/
+hpnet/hikvision/lib/HPNetSDK/HPStreamCom/logs/

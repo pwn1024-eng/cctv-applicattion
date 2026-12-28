@@ -139,6 +139,27 @@ docker compose -f docker-compose.yml -f docker-compose.hpnet.yml up -d --build
 
 Use both Compose files for later operations too. Permit TCP 18554 only from the Windows PC's Tailscale IP in the server firewall/tailnet policy. The application's normal public ports do not need to change. Check `http://<windows-tailscale-ip>:8765/health` from the Ubuntu server and inspect `docker compose logs --tail=100 backend mediamtx` while testing a Hik-Partner device. The bridge requires its bearer token; MediaMTX publish authentication accepts `HPNET_PUBLISH_TOKEN` only on enabled Hik-Partner paths.
 
+#### Run the HPNet bridge as a Windows Docker container
+
+The Windows server must have Docker configured for **Windows containers** and be compatible with the Windows Server Core LTSC 2022 base image in `hpnet-bridge/Dockerfile.windows`. The image contains the bridge, .NET worker, and repository HPNet SDK. FFmpeg and the AK/SK files are mounted from the Windows host rather than copied into the image.
+
+On the Windows server, copy the project (including `hpnet/hikvision/lib/HPNetSDK`), install FFmpeg, and put the AK/SK files in a protected directory. From the project root, create the private Compose environment file:
+
+```powershell
+Copy-Item .\hpnet-bridge\.env.docker.example .\hpnet-bridge\.env.docker
+```
+
+Edit `hpnet-bridge/.env.docker` with the Windows server's Tailscale IP, absolute host paths to `ak.txt`, `sk.txt`, and `ffmpeg.exe`, the Ubuntu server's Tailscale IP, and the matching bridge/publish tokens from the Ubuntu configuration. Then build and start:
+
+```powershell
+docker info --format '{{.OSType}}'
+docker compose --env-file .\hpnet-bridge\.env.docker -f .\docker-compose.hpnet-bridge.windows.yml config -q
+docker compose --env-file .\hpnet-bridge\.env.docker -f .\docker-compose.hpnet-bridge.windows.yml up -d --build
+docker compose --env-file .\hpnet-bridge\.env.docker -f .\docker-compose.hpnet-bridge.windows.yml ps
+```
+
+`docker info` must report `windows`. Allow inbound TCP 8765 on Windows Firewall only from the Ubuntu server's Tailscale IP; do not expose the bridge publicly. Confirm from Ubuntu with `curl http://<windows-tailscale-ip>:8765/health`, then open a Hik-Partner camera and inspect the bridge container logs. Keep using the same `--env-file` and Compose file for later operations. If the Windows Server/container image version is incompatible, change both Dockerfile base-image tags to a supported matching LTSC version before building.
+
 ### Public static IP (temporary HTTP)
 
 For the current port-81 HTTP setup, set the project-root `.env` to `PUBLIC_HOST=49.207.184.81`, `HTTP_PORT=81`, and `SITE_ADDRESS=:80`; set `COOKIE_SECURE=false` and `CORS_ORIGINS=http://49.207.184.81:81` in `backend/.env`. Create router forwards: TCP 81 to the server LAN address on port 81, and UDP 8189 to that server on port 8189. Allow those ports in the host/provider firewall. Test from outside the office network (for example, a phone with Wi-Fi disabled) at `http://49.207.184.81:81`. Do not forward database, backend, or MediaMTX API ports. HTTP is unencrypted and exposes sign-in/session traffic; use Tailscale for private access or configure HTTPS on a domain before public use. Recreate MediaMTX after changing `PUBLIC_HOST`.
